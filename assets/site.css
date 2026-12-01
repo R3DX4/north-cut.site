@@ -1,0 +1,13 @@
+body{margin:0;background:#fff;color:#000}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.hero-cut{animation:cut-draw 900ms cubic-bezier(.7,0,.2,1) 150ms both}
+@keyframes cut-draw{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@media (prefers-reduced-motion:reduce){.hero-cut{animation:none}}
+#nc-banner{position:fixed;left:16px;right:16px;bottom:16px;max-width:560px;background:#000;color:#fff;padding:20px 22px;font:400 15px/1.5 Inter,Arial,sans-serif;z-index:1000;box-shadow:0 0 0 2px #fff}
+#nc-banner p{margin:0 0 14px}
+#nc-banner a{font-weight:600}
+#nc-banner .nc-row{display:flex;flex-wrap:wrap;gap:10px}
+#nc-banner button{font:600 15px Inter,Arial,sans-serif;padding:12px 20px;min-height:44px;cursor:pointer;border:2px solid #fff}
+#nc-banner .nc-yes{background:#fff;color:#000}
+#nc-banner .nc-no{background:#000;color:#fff}
