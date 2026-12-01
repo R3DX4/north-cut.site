@@ -11,3 +11,29 @@ a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offs
 #nc-banner button{font:600 15px Inter,Arial,sans-serif;padding:12px 20px;min-height:44px;cursor:pointer;border:2px solid #fff}
 #nc-banner .nc-yes{background:#fff;color:#000}
 #nc-banner .nc-no{background:#000;color:#fff}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+[id]{scroll-margin-top:16px}
+img,svg{max-width:100%}
+@media (pointer:coarse){nav a,footer a{display:inline-block;padding:12px 4px;min-height:44px;box-sizing:border-box}}
+@media (max-width:600px){
+header + section{padding-top:48px !important;padding-bottom:72px !important}
+#uslugi,#pakiety{padding-top:72px !important;padding-bottom:72px !important}
+#portfolio{padding-top:72px !important;padding-bottom:72px !important}
+nav{gap:4px 16px !important}
+.hero-cut{width:190px !important;right:-20px !important;top:0 !important;height:8px !important}
+#nc-banner{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));padding:16px 18px;font-size:14px}
+}
+
+.nc-form{max-width:720px;margin-top:64px;display:grid;gap:20px}
+.nc-form label{display:grid;gap:8px;font:600 14px/1.2 Inter,Arial,sans-serif}
+.nc-grid{display:grid;gap:20px;grid-template-columns:1fr 1fr}
+.nc-form input,.nc-form select,.nc-form textarea{width:100%;box-sizing:border-box;font:400 16px/1.4 Inter,Arial,sans-serif;color:#fff;background:#000;border:2px solid #fff;border-radius:0;padding:14px 16px;min-height:48px;color-scheme:dark}
+.nc-form textarea{resize:vertical}
+.nc-form input:focus-visible,.nc-form select:focus-visible,.nc-form textarea:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.nc-form button{justify-self:start;font:600 16px Inter,Arial,sans-serif;background:#fff;color:#000;border:2px solid #fff;padding:14px 28px;min-height:48px;cursor:pointer}
+.nc-form button:disabled{opacity:.6;cursor:wait}
+.nc-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.nc-note{margin:0;font-size:13px;line-height:1.5;opacity:.85}
+#nc-form-status{margin:0;font-size:15px;min-height:1.5em}
+@media (max-width:600px){.nc-grid{grid-template-columns:1fr}.nc-form{margin-top:40px}}
