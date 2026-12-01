@@ -37,3 +37,18 @@ nav{gap:4px 16px !important}
 .nc-note{margin:0;font-size:13px;line-height:1.5;opacity:.85}
 #nc-form-status{margin:0;font-size:15px;min-height:1.5em}
 @media (max-width:600px){.nc-grid{grid-template-columns:1fr}.nc-form{margin-top:40px}}
+
+#nc-banner{left:0;right:0;bottom:0;max-width:none;box-sizing:border-box;padding:12px 16px calc(12px + env(safe-area-inset-bottom));font-size:13px;line-height:1.45;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;box-shadow:none;border-top:2px solid #fff}
+#nc-banner p{margin:0;flex:1 1 280px}
+#nc-banner .nc-row{flex:0 0 auto;gap:8px}
+#nc-banner button{font-size:14px;padding:8px 16px;min-height:40px}
+@media (max-width:600px){#nc-banner{left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));font-size:12.5px}#nc-banner .nc-row{width:100%}#nc-banner button{flex:1 1 0;padding:8px 10px}}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:48px 40px}
+.svc{border-top:2px solid #000;padding-top:20px}
+.svc h3{margin:0 0 12px;font:700 28px/1.1 'Space Grotesk',Arial,sans-serif;letter-spacing:-0.03em}
+.svc p{margin:0 0 16px;font-size:17px;line-height:1.6}
+.svc h4{margin:0 0 8px;font:600 15px/1.3 Inter,Arial,sans-serif}
+.svc ul{margin:0 0 16px;padding-left:20px;font-size:16px;line-height:1.55}
+.svc li{margin:0 0 6px}
+.svc .who{font-size:15px;opacity:.85}
+.svc .more{font-weight:600;font-size:16px}
