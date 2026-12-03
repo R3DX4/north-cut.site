@@ -1,0 +1,284 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body><title>Pier Booking</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: Northcut language. White canvas, black type, one red. Big sharp headline, black booking panel as the only dark object, wide quiet sections. */
+:root{
+  --bg:#FFFFFF; --ink:#0A0A0A; --muted:#6B6B6B; --line:#E4E4E4;
+  --red:#E31937; --red-ink:#FFFFFF; --panel:#0A0A0A; --panel-ink:#FFFFFF; --panel-muted:#9A9A9A; --panel-line:#2A2A2A; --panel-field:#161616;
+  --f-display:'Space Grotesk','Inter',system-ui,sans-serif; --f-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0A0A0A; --ink:#F5F5F5; --muted:#9A9A9A; --line:#262626;
+  --red:#FF2D4B; --panel:#F5F5F5; --panel-ink:#0A0A0A; --panel-muted:#666666; --panel-line:#D9D9D9; --panel-field:#FFFFFF; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0A0A0A; --ink:#F5F5F5; --muted:#9A9A9A; --line:#262626;
+  --red:#FF2D4B; --panel:#F5F5F5; --panel-ink:#0A0A0A; --panel-muted:#666666; --panel-line:#D9D9D9; --panel-field:#FFFFFF; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--f-body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1280px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance}
+h1{font-size:clamp(46px,8.4vw,116px);font-weight:600;line-height:.95;letter-spacing:-.045em}
+h2{font-size:clamp(34px,5.4vw,72px);font-weight:600;line-height:1;letter-spacing:-.04em}
+h3{font-size:22px;font-weight:500;letter-spacing:-.02em;line-height:1.2}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:24px}
+.logo{font:600 26px var(--f-display);letter-spacing:-.04em;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo i{display:block;width:18px;height:4px;background:var(--red)}
+.links{display:flex;gap:32px;align-items:center;font-size:14px;font-weight:500}
+.links a{text-decoration:none}.links a:hover{color:var(--red)}
+.btn{display:inline-block;border:0;border-radius:2px;cursor:pointer;font:500 14px var(--f-body);letter-spacing:.01em;padding:14px 28px;background:var(--red);color:var(--red-ink);text-decoration:none;text-align:center}
+.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.btn:hover{filter:brightness(.92)}
+.btn:disabled{opacity:.35;cursor:not-allowed;filter:none}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:end;padding-block:72px 112px}
+.hero .lead{font-size:19px;color:var(--muted);max-width:440px;margin:32px 0 36px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.tag{font:500 13px var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:28px}
+/* booking panel */
+.panel{background:var(--panel);color:var(--panel-ink);padding:32px}
+.ph{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:20px;border-bottom:1px solid var(--panel-line)}
+.ph b{font:600 20px var(--f-display);letter-spacing:-.02em}.ph span{font-size:12px;color:var(--panel-muted);letter-spacing:.06em;text-transform:uppercase}
+.lbl{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--panel-muted);margin:24px 0 10px;font-weight:500}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font:500 14px var(--f-body);background:transparent;color:var(--panel-ink);border:1px solid var(--panel-line);border-radius:2px;padding:9px 14px;cursor:pointer}
+.chip small{opacity:.55;margin-left:6px;font-size:12px}
+.chip[aria-pressed="true"]{border-color:var(--red);background:var(--red);color:var(--red-ink)}
+.chip:hover:not([aria-pressed="true"]){border-color:var(--panel-ink)}
+.days{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x proximity}
+.day{flex:none;width:56px;scroll-snap-align:start;text-align:center;background:transparent;color:var(--panel-ink);border:1px solid var(--panel-line);border-radius:2px;padding:9px 0;cursor:pointer;font:500 11px var(--f-body);letter-spacing:.06em;text-transform:uppercase}
+.day b{display:block;font:600 22px/1.15 var(--f-display);letter-spacing:-.03em;text-transform:none}
+.day[aria-pressed="true"]{border-color:var(--red);background:var(--red);color:var(--red-ink)}
+.day:disabled{opacity:.25;cursor:not-allowed}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:6px;min-height:42px}
+.slot{font:500 14px var(--f-body);font-variant-numeric:tabular-nums;background:transparent;color:var(--panel-ink);border:1px solid var(--panel-line);border-radius:2px;padding:9px 0;cursor:pointer}
+.slot:hover:not([aria-pressed="true"]){border-color:var(--panel-ink)}
+.slot[aria-pressed="true"]{border-color:var(--red);background:var(--red);color:var(--red-ink)}
+.empty{grid-column:1/-1;font-size:14px;color:var(--panel-muted)}
+.field{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.field input{width:100%;font:400 15px var(--f-body);padding:12px;border:1px solid var(--panel-line);border-radius:2px;background:var(--panel-field);color:var(--panel-ink)}
+.field input::placeholder{color:var(--panel-muted)}
+.sum{margin-top:28px;display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}
+.sum span{font-size:14px;color:var(--panel-muted);min-width:0}
+.done{padding:40px 8px 24px}
+.done h3{font:600 44px/1 var(--f-display);letter-spacing:-.04em;margin:20px 0 12px}
+.done .bar{width:48px;height:4px;background:var(--red)}
+.done p{color:var(--panel-muted);margin-bottom:28px}
+.done .btn.line{color:var(--panel-ink);box-shadow:inset 0 0 0 1px var(--panel-ink)}
+/* sections */
+section{padding-block:112px 0}
+.head{max-width:760px;margin-bottom:64px}
+.head p{color:var(--muted);font-size:19px;margin-top:20px;max-width:520px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}
+.cols.four{grid-template-columns:repeat(4,minmax(0,1fr));gap:40px}
+.col::before{content:"";display:block;width:32px;height:4px;background:var(--red);margin-bottom:24px}
+.col p{color:var(--muted);margin-top:12px;font-size:15px}
+.stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;padding-block:48px;border-block:1px solid var(--line)}
+.stat b{display:block;font:600 clamp(48px,7vw,96px)/1 var(--f-display);letter-spacing:-.05em}
+.stat span{color:var(--muted);font-size:15px}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--ink)}
+.plan{padding:32px 32px 40px;display:flex;flex-direction:column;gap:20px;border-right:1px solid var(--line)}
+.plan:last-child{border-right:0}
+.plan.dark{background:var(--panel);color:var(--panel-ink)}
+.plan.dark .price small,.plan.dark ul{color:var(--panel-muted)}
+.price{font:600 clamp(48px,6vw,80px)/1 var(--f-display);letter-spacing:-.05em}
+.price small{font:400 15px var(--f-body);letter-spacing:0;color:var(--muted)}
+.plan ul{margin:0;padding:0;list-style:none;color:var(--muted);font-size:15px;display:grid;gap:10px;flex:1}
+.plan li::before{content:"";display:inline-block;width:10px;height:2px;background:var(--red);margin-right:12px;vertical-align:middle}
+.plan .btn.line{align-self:flex-start}
+.plan.dark .btn.line{color:var(--panel-ink);box-shadow:inset 0 0 0 1px var(--panel-ink)}
+details{border-top:1px solid var(--line);padding-block:24px}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font:500 22px var(--f-display);letter-spacing:-.02em;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--red);font-size:26px;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{color:var(--muted);margin-top:12px;max-width:600px}
+.final{padding-block:160px 120px;text-align:left}
+.final h2{font-size:clamp(44px,8vw,120px);line-height:.95;max-width:900px;margin-bottom:40px}
+footer{border-top:1px solid var(--line);padding-block:28px 48px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:960px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:56px;padding-block:32px 80px}
+  .cols,.cols.four,.stat,.plans{grid-template-columns:minmax(0,1fr)}
+  .cols,.cols.four{gap:40px}.stat{gap:32px}
+  .plan{border-right:0;border-bottom:1px solid var(--line)}
+  section{padding-block:80px 0}.final{padding-block:96px 72px}
+  .links a:not(.btn){display:none}
+}
+@media (max-width:460px){.field{grid-template-columns:1fr}.panel{padding:22px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+
+<div class="wrap">
+  <nav>
+    <a class="logo" href="#top" aria-label="pier home">pier<i></i></a>
+    <div class="links"><a href="#how">How it works</a><a href="#plans">Pricing</a><a href="#faq">FAQ</a><a class="btn" href="#plans">Start free</a></div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div>
+      <p class="tag">Online booking for small studios</p>
+      <h1>Book the hour. Skip the calls.</h1>
+      <p class="lead">Pier shows clients only the times you are really free. They pick one, you get the booking. Nothing else to answer.</p>
+      <div class="cta"><a class="btn" href="#plans">Create your page</a><a class="btn line" href="#how">How it works</a></div>
+    </div>
+
+    <div class="panel" id="widget" aria-live="polite">
+      <div id="form">
+        <div class="ph"><b>Mira Hair Studio</b><span>Demo · Wrocław</span></div>
+        <div class="lbl" style="margin-top:20px">Service</div>
+        <div class="chips" id="svc"></div>
+        <div class="lbl">Day</div>
+        <div class="days" id="days"></div>
+        <div class="lbl">Time</div>
+        <div class="slots" id="slots"></div>
+        <div class="lbl">Your details</div>
+        <div class="field">
+          <input id="name" type="text" placeholder="Name" autocomplete="name" aria-label="Name">
+          <input id="email" type="email" placeholder="Email" autocomplete="email" aria-label="Email">
+        </div>
+        <div class="sum"><span id="summary">Choose a service, day and time.</span><button class="btn" id="go" type="button" disabled>Confirm</button></div>
+      </div>
+      <div id="ok" class="done" hidden>
+        <div class="bar"></div>
+        <h3>Booked.</h3>
+        <p id="okText"></p>
+        <button class="btn line" id="again" type="button">Book another time</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="stat">
+    <div><b>2 min</b><span>to set your opening hours</span></div>
+    <div><b>0</b><span>apps or accounts for clients</span></div>
+    <div><b>24 h</b><span>reminder before every visit</span></div>
+  </div>
+
+  <section id="how">
+    <div class="head"><h2>Live in an afternoon.</h2><p>From empty calendar to a link in your Instagram bio.</p></div>
+    <div class="cols">
+      <div class="col"><h3>Set your hours</h3><p>Add services, how long each takes, and the days you work. Breaks and days off block themselves out.</p></div>
+      <div class="col"><h3>Share one link</h3><p>Put it on your profile, your door or a QR code. Clients see free slots for the service they choose.</p></div>
+      <div class="col"><h3>Get the booking</h3><p>It lands in your calendar. The client gets a confirmation and a reminder the day before.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="head"><h2>Made for people who work with their hands.</h2></div>
+    <div class="cols four">
+      <div class="col"><h3>Service-aware slots</h3><p>A 90-minute colour never gets squeezed into a 30-minute gap.</p></div>
+      <div class="col"><h3>Calendar sync</h3><p>Google and Apple calendars stay in step, so a dentist visit blocks the page too.</p></div>
+      <div class="col"><h3>Reminders</h3><p>SMS and email, 24 hours and 2 hours ahead, with a one-tap reschedule link.</p></div>
+      <div class="col"><h3>Deposits</h3><p>Ask for a small card payment on longer sessions. Refund rules are yours.</p></div>
+    </div>
+  </section>
+
+  <section id="plans">
+    <div class="head"><h2>One chair or ten.</h2><p>Unlimited clients on every plan. Cancel any time.</p></div>
+    <div class="plans">
+      <div class="plan"><h3>Solo</h3><div class="price">€0<small> /mo</small></div><ul><li>1 calendar</li><li>Email confirmations</li><li>Page on pier.example</li></ul><a class="btn line" href="#top">Start free</a></div>
+      <div class="plan"><h3>Studio</h3><div class="price">€12<small> /mo</small></div><ul><li>Up to 5 team members</li><li>SMS and email reminders</li><li>Calendar sync</li><li>Your own domain</li></ul><a class="btn" href="#top">Try 30 days free</a></div>
+      <div class="plan dark"><h3>Clinic</h3><div class="price">€29<small> /mo</small></div><ul><li>Unlimited team members</li><li>Deposits and refunds</li><li>Waiting list</li><li>Priority support</li></ul><a class="btn line" href="#top">Talk to us</a></div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="head"><h2>Questions.</h2></div>
+    <details><summary>Do my clients need an account?</summary><p>No. They pick a time, type a name and an email, and that is all.</p></details>
+    <details><summary>Can I block lunch or a day off?</summary><p>Yes. Breaks repeat weekly, and single days close in two taps.</p></details>
+    <details><summary>What if a client needs to cancel?</summary><p>Every confirmation has a cancel and reschedule link. You choose how late it works.</p></details>
+    <details><summary>Is this a real product?</summary><p>No. Pier is a fictional company made for a design portfolio. The booking above is a working demo, and nothing is stored or sent.</p></details>
+  </section>
+
+  <section class="final">
+    <h2>Your next client is already looking for a free hour.</h2>
+    <a class="btn" href="#top">Create your page</a>
+  </section>
+
+  <footer><span>Pier. Fictional brand, concept by Northcut Studio.</span><span>pier.example</span></footer>
+</div>
+
+<script>
+(function(){
+  var SERVICES=[{n:'Haircut',m:30,p:'€35'},{n:'Colour',m:90,p:'€95'},{n:'Beard trim',m:30,p:'€20'},{n:'Cut + colour',m:120,p:'€120'}];
+  var OPEN=9*60, CLOSE=18*60, STEP=30;
+  var WD=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'], MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var st={svc:0,day:null,slot:null};
+  var $=function(id){return document.getElementById(id)};
+  var now=new Date(), today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  var days=[];
+  for(var i=0;days.length<14;i++){var d=new Date(today);d.setDate(today.getDate()+i);days.push(d)}
+  function busy(d,t){
+    var k=d.getDate()*131+d.getMonth()*17+(t/STEP)*29;
+    return ((k*k+k)%7)<2 || (t>=13*60&&t<13.5*60);
+  }
+  function hhmm(t){var h=Math.floor(t/60),m=t%60;return (h<10?'0':'')+h+':'+(m<10?'0':'')+m}
+  function free(d){
+    var dur=SERVICES[st.svc].m, out=[], isToday=d.getTime()===today.getTime(), nowMin=now.getHours()*60+now.getMinutes()+30;
+    for(var t=OPEN;t+dur<=CLOSE;t+=STEP){
+      if(isToday&&t<nowMin)continue;
+      var ok=true;for(var u=t;u<t+dur;u+=STEP){if(busy(d,u)){ok=false;break}}
+      if(ok)out.push(t);
+    }
+    return out;
+  }
+  function renderSvc(){
+    var el=$('svc');el.innerHTML='';
+    SERVICES.forEach(function(s,i){
+      var b=document.createElement('button');b.type='button';b.className='chip';
+      b.setAttribute('aria-pressed',i===st.svc);b.innerHTML=s.n+'<small>'+s.m+' min</small>';
+      b.onclick=function(){st.svc=i;st.slot=null;renderSvc();renderDays();renderSlots();upd()};
+      el.appendChild(b);
+    });
+  }
+  function renderDays(){
+    var el=$('days');el.innerHTML='';
+    days.forEach(function(d,i){
+      var b=document.createElement('button');b.type='button';b.className='day';
+      var closed=d.getDay()===0||free(d).length===0;b.disabled=closed;
+      b.setAttribute('aria-pressed',st.day===i);
+      b.innerHTML=WD[d.getDay()]+'<b>'+d.getDate()+'</b>'+MON[d.getMonth()];
+      b.setAttribute('aria-label',WD[d.getDay()]+' '+d.getDate()+' '+MON[d.getMonth()]+(closed?', unavailable':''));
+      b.onclick=function(){st.day=i;st.slot=null;renderDays();renderSlots();upd()};
+      el.appendChild(b);
+    });
+    if(st.day===null||el.children[st.day].disabled){
+      st.day=null;
+      for(var i=0;i<days.length;i++){if(!el.children[i].disabled){st.day=i;el.children[i].setAttribute('aria-pressed','true');break}}
+    }
+  }
+  function renderSlots(){
+    var el=$('slots');el.innerHTML='';
+    if(st.day===null){el.innerHTML='<p class="empty">No free days in the next two weeks.</p>';return}
+    var fs=free(days[st.day]);
+    if(!fs.length){el.innerHTML='<p class="empty">Nothing free this day for that service.</p>';return}
+    fs.forEach(function(t){
+      var b=document.createElement('button');b.type='button';b.className='slot';b.textContent=hhmm(t);
+      b.setAttribute('aria-pressed',st.slot===t);
+      b.onclick=function(){st.slot=t;renderSlots();upd()};
+      el.appendChild(b);
+    });
+  }
+  function label(){
+    var d=days[st.day],s=SERVICES[st.svc];
+    return s.n+', '+WD[d.getDay()]+' '+d.getDate()+' '+MON[d.getMonth()]+' at '+hhmm(st.slot);
+  }
+  function valid(){return $('name').value.trim().length>1&&/^\S+@\S+\.\S+$/.test($('email').value)}
+  function upd(){
+    var ready=st.day!==null&&st.slot!==null;
+    $('summary').textContent=ready?label()+' · '+SERVICES[st.svc].p:'Choose a service, day and time.';
+    $('go').disabled=!(ready&&valid());
+  }
+  $('name').addEventListener('input',upd);$('email').addEventListener('input',upd);
+  $('go').onclick=function(){
+    if($('go').disabled)return;
+    $('okText').textContent=label()+' at Mira Hair Studio. A confirmation would go to '+$('email').value+'.';
+    $('form').hidden=true;$('ok').hidden=false;
+  };
+  $('again').onclick=function(){st.slot=null;$('form').hidden=false;$('ok').hidden=true;renderDays();renderSlots();upd()};
+  renderSvc();renderDays();renderSlots();upd();
+})();
+</script>
+</body></html>
