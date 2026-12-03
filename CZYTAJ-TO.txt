@@ -1,13 +1,10 @@
-NORTHCUT: DODANIE PORTFOLIO (reszta strony bez zmian)
-=====================================================
-1. Skopiuj folder portfolio/ do głównego katalogu repozytorium northcut.io.
-   Powstaną adresy: northcut.io/portfolio/halv/  i  northcut.io/portfolio/pier/
-   (Jeśli w repozytorium jest już folder portfolio, wrzuć do niego tylko halv i pier.)
-2. Otwórz index.html, znajdź sekcję #portfolio ("Wybrane prace").
-   Usuń 6 kafelków "Miejsce na projekt [NAZWA PROJEKTU]" i wklej w ich miejsce
-   zawartość pliku portfolio-snippet.html. Nagłówka sekcji nie ruszaj.
-3. Commit i push. Po minucie, dwóch zmiany są na żywo.
-4. Wersja EN (northcut.io/en/): wklej ten sam snippet, zmieniając teksty:
-   Identyfikacja -> Identity, Strona www -> Website, opisy po angielsku.
-Strony halv i pier są samodzielne i nie zmieniają niczego poza folderem portfolio/.
-Do poprawy: Halv, strona 21 (auto) nie powinna być pokazywana, dopóki nie zostanie poprawiona.
+NORTHCUT: PORTFOLIO (gotowe pliki do nadpisania)
+================================================
+  index.html       strona PL, zmieniona tylko w sekcji #portfolio (Halv, Pier, CrunchFit zamiast 6 pustych kafelków)
+  en/index.html    strona EN, ta sama zmiana po angielsku
+  portfolio/       halv/ (galeria księgi znaku), pier/ (demo + zdjęcia + PDF), crunchfit/ (zdjęcie)
+
+Wgrywanie na GitHubie (Add file > Upload files, potem Commit changes):
+  przeciągnij index.html, folder en i folder portfolio (nadpiszą stare pliki).
+Po 1-2 minutach odśwież stronę przez Ctrl+Shift+R.
+CrunchFit na razie bez podstrony (kafelek nie jest linkiem).
