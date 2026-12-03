@@ -1,10 +1,10 @@
 NORTHCUT: PORTFOLIO (gotowe pliki do nadpisania)
 ================================================
-  index.html       strona PL, zmieniona tylko w sekcji #portfolio (Halv, Pier, CrunchFit zamiast 6 pustych kafelków)
-  en/index.html    strona EN, ta sama zmiana po angielsku
-  portfolio/       halv/ (galeria księgi znaku), pier/ (demo + zdjęcia + PDF), crunchfit/ (zdjęcie)
+  index.html       strona PL: sekcja #portfolio z kafelkami Halv Meble, Pier, CrunchFit
+  en/index.html    strona EN: to samo po angielsku
+  portfolio/       halv/ (galeria), pier/ (demo + zdjęcia + PDF), crunchfit/ (strona z reklamą wideo 15 s i 3 zdjęciami)
 
 Wgrywanie na GitHubie (Add file > Upload files, potem Commit changes):
   przeciągnij index.html, folder en i folder portfolio (nadpiszą stare pliki).
 Po 1-2 minutach odśwież stronę przez Ctrl+Shift+R.
-CrunchFit na razie bez podstrony (kafelek nie jest linkiem).
+Wideo ma ok. 4 MB (1080x1440, MP4), więc GitHub Pages przyjmie je bez problemu.

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CrunchFit: reklama wideo i zdjęcia | Northcut</title>
+<meta name="description" content="Koncept kampanii dla fikcyjnej marki przekąsek CrunchFit: reklama wideo 15 s i sesja zdjęciowa. Projekt portfolio Northcut Studio.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500&display=swap">
+<style>
+:root{--bg:#fff;--ink:#0a0a0a;--muted:#6b6b6b;--line:#e4e4e4;--red:#e31937}
+@media (prefers-color-scheme:dark){:root{--bg:#0a0a0a;--ink:#f5f5f5;--muted:#9a9a9a;--line:#262626;--red:#ff2d4b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+.wrap{max-width:1280px;margin:0 auto;padding:48px 20px 96px}
+.back{display:inline-block;margin-bottom:48px;color:var(--muted);font-size:14px;text-decoration:none}.back:hover{color:var(--red)}
+.tag{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0 0 20px}
+h1{font:600 clamp(44px,8vw,112px)/.96 'Space Grotesk',Inter,sans-serif;letter-spacing:-.045em;margin:0 0 24px}
+.lead{color:var(--muted);max-width:620px;font-size:18px;margin:0 0 8px}
+.note{color:var(--muted);font-size:13px;margin:0 0 64px}
+.top{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:48px;align-items:end;margin-bottom:96px}
+video{display:block;width:100%;height:auto;aspect-ratio:3/4;background:#000}
+.meta{display:grid;gap:24px;font-size:15px}
+.meta h2{font:600 22px 'Space Grotesk',Inter,sans-serif;letter-spacing:-.02em;margin:0 0 4px}
+.meta p{margin:0;color:var(--muted);max-width:44ch}
+.meta dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 24px;border-top:1px solid var(--line);padding-top:20px}
+.meta dt{color:var(--muted)}.meta dd{margin:0}
+h2.s{font:600 clamp(28px,4vw,48px)/1 'Space Grotesk',Inter,sans-serif;letter-spacing:-.04em;margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.grid img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+@media (max-width:860px){.top{grid-template-columns:minmax(0,1fr);gap:32px;margin-bottom:64px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a class="back" href="/#portfolio">← Northcut</a>
+  <p class="tag">Northcut Studio · Projekt koncepcyjny</p>
+  <h1>CrunchFit</h1>
+  <p class="lead">Reklama wideo i sesja zdjęciowa dla fikcyjnej marki zdrowych krakersów. Czarne tło i żółta typografia w filmie, żółte tło i zieleń w zdjęciach.</p>
+  <p class="note">Marka i produkt są fikcyjne. Zdjęcia i wideo wygenerowano z użyciem AI.</p>
+
+  <section class="top">
+    <video controls playsinline preload="metadata" poster="poster.jpg" aria-label="Reklama CrunchFit, 15 sekund"><source src="crunchfit-ad.mp4" type="video/mp4"></video>
+    <div class="meta">
+      <div><h2>Reklama 15 s</h2><p>Pionowa reklama na TikToka i Instagram Reels: odsłonięcie produktu, rozpadający się napis FIT i latające krakersy, zakończenie packshotem.</p></div>
+      <dl><dt>Format</dt><dd>Wideo pionowe, z dźwiękiem</dd><dt>Zakres</dt><dd>Scenariusz, wideo, zdjęcia produktowe</dd><dt>Narzędzia</dt><dd>Narzędzia AI, kontrola i selekcja: człowiek</dd></dl>
+    </div>
+  </section>
+
+  <h2 class="s">Sesja zdjęciowa</h2>
+  <div class="grid">
+    <img src="foto-2.jpg" alt="CrunchFit: modelka w zielonej koszuli polo trzyma srebrny worek krakersów pod brodą na żółtym tle" loading="lazy" width="1200" height="1600">
+    <img src="foto-1.jpg" alt="CrunchFit: modelka w zielonym polo i białych spodniach trzyma worek krakersów na piersi" loading="lazy" width="1200" height="1600">
+    <img src="foto-3.jpg" alt="CrunchFit: modelka w przysiadzie przy ustach trzyma worek krakersów, żółte tło" loading="lazy" width="1200" height="1600">
+  </div>
+</main>
+</body>
+</html>
