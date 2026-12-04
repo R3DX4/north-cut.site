@@ -1,10 +1,20 @@
-NORTHCUT: PORTFOLIO (gotowe pliki do nadpisania)
-================================================
-  index.html       strona PL: sekcja #portfolio z kafelkami Halv Meble, Pier, CrunchFit
-  en/index.html    strona EN: to samo po angielsku
-  portfolio/       halv/ (galeria), pier/ (demo + zdjęcia + PDF), crunchfit/ (strona z reklamą wideo 15 s i 3 zdjęciami)
+NORTHCUT: AKTUALIZACJA STRONY (grudzień 2026)
+=============================================
+Co jest w paczce:
+  index.html       strona PL: szybsza animacja w czarnym boxie (8 znaków),
+                   przewijany pasek prac pod boxem, nowe kafelki w "Wybranych pracach"
+  en/index.html    to samo po angielsku
+  portfolio/
+    sesje/         NOWE: sesje zdjęciowe FORMA (10 zdjęć) i SKOV (5 zdjęć)
+    brzask/        NOWE: one-page fikcyjnej marki kombuchy Brzask
+    forma/         NOWE: brand book FORMA (14 stron + PDF do pobrania)
+    halv/ pier/ crunchfit/   bez zmian treści (wgraj razem, żeby nic nie zginęło)
 
-Wgrywanie na GitHubie (Add file > Upload files, potem Commit changes):
-  przeciągnij index.html, folder en i folder portfolio (nadpiszą stare pliki).
-Po 1-2 minutach odśwież stronę przez Ctrl+Shift+R.
-Wideo ma ok. 4 MB (1080x1440, MP4), więc GitHub Pages przyjmie je bez problemu.
+Wgrywanie na GitHubie:
+  1. Otwórz repozytorium strony > Add file > Upload files.
+  2. Przeciągnij: index.html, folder en i folder portfolio. Stare pliki zostaną nadpisane.
+  3. Kliknij Commit changes.
+  4. Po 1-2 minutach odśwież northcut.io przez Ctrl+Shift+R.
+
+Nie usuwaj folderu assets ani innych plików, których nie ma w tej paczce.
+Wszystkie marki, produkty i osoby są fikcyjne (zaznaczone na stronach).

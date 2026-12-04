@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sesje zdjęciowe | Northcut</title>
+<meta name="description" content="Koncepcyjne sesje zdjęciowe Northcut Studio: odzież sportowa FORMA i streetwear SKOV.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500&display=swap">
+<style>
+:root{--bg:#fff;--ink:#0a0a0a;--muted:#6b6b6b;--line:#e4e4e4;--red:#e31937}
+@media (prefers-color-scheme:dark){:root{--bg:#0a0a0a;--ink:#f5f5f5;--muted:#9a9a9a;--line:#262626;--red:#ff2d4b}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+.wrap{max-width:1280px;margin:0 auto;padding:48px 20px 96px}
+.back{display:inline-block;margin-bottom:48px;color:var(--muted);font-size:14px;text-decoration:none}.back:hover{color:var(--red)}
+.tag{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0 0 20px}
+h1{font:600 clamp(44px,8vw,112px)/.96 'Space Grotesk',Inter,sans-serif;letter-spacing:-.045em;margin:0 0 24px}
+.lead{color:var(--muted);max-width:620px;font-size:18px;margin:0 0 8px}
+.note{color:var(--muted);font-size:13px;margin:0 0 40px}
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 80px;padding:0;list-style:none}
+.jump a{display:inline-block;padding:8px 16px;font-size:14px;text-decoration:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.jump a:hover{box-shadow:inset 0 0 0 1px var(--ink)}
+section{margin:0 0 96px;scroll-margin-top:24px}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-top:1px solid var(--line);padding-top:20px;margin:0 0 28px}
+.sh h2{font:600 clamp(28px,4vw,48px)/1 'Space Grotesk',Inter,sans-serif;letter-spacing:-.04em;margin:0}
+.sh p{margin:0;color:var(--muted);max-width:52ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;list-style:none;margin:0;padding:0}
+.grid button{all:unset;display:block;width:100%;cursor:zoom-in;background:var(--line)}
+.grid button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.grid img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+dialog{border:0;padding:0;background:transparent;width:min(96vw,1100px);max-width:96vw}
+dialog::backdrop{background:rgba(0,0,0,.88)}
+dialog img{width:100%;height:auto;max-height:84vh;object-fit:contain;display:block}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#fff;font-size:14px;padding:12px 0;flex-wrap:wrap}
+.bar button{all:unset;cursor:pointer;padding:8px 16px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)}
+.bar button:focus-visible{outline:2px solid var(--red)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a class="back" href="/#portfolio">← Northcut</a>
+  <p class="tag">Northcut Studio · Projekty koncepcyjne</p>
+  <h1>Sesje zdjęciowe</h1>
+  <p class="lead">Kampanie zdjęciowe dwóch fikcyjnych marek odzieżowych: FORMA (odzież sportowa dla kobiet) i SKOV (streetwear). Plener nad morzem, bieżnia, miasto i studio, ze stałą obsadą modeli.</p>
+  <p class="note">Marki, produkty i osoby są fikcyjne. Zdjęcia wygenerowano z użyciem AI, a wybór i kontrolę jakości wykonał człowiek.</p>
+  <ul class="jump"><li><a href="#forma">FORMA</a></li><li><a href="#skov">SKOV</a></li><li><a href="/portfolio/forma/">FORMA: brand book →</a></li></ul>
+  <div id="sets"></div>
+</main>
+<dialog id="lb" aria-label="Podgląd zdjęcia">
+  <img id="im" alt="">
+  <div class="bar"><button id="pv" type="button">← Poprzednie</button><span id="cp"></span><button id="nx" type="button">Następne →</button><button id="cl" type="button">Zamknij</button></div>
+</dialog>
+<script>
+(function(){
+  var S=[
+    {id:'forma',t:'FORMA',d:'Odzież sportowa dla kobiet w kolorach mokki i szałwii. Bieżnia nad morzem, plener, studio i pilates.',
+     p:[['forma-1.jpg','Roześmiana modelka w brązowym komplecie na bieżni nad morzem'],['forma-2.jpg','Portret po treningu nad morzem, top w kolorze szałwii'],['forma-3.jpg','Podciąganie na drążku nad morzem'],['forma-4.jpg','Trening z gumą na molo, komplet w kolorze szałwii'],['forma-5.jpg','Zdjęcie z fleszem, brązowy komplet'],['forma-6.jpg','Spacer po nadmorskiej promenadzie'],['forma-7.jpg','Z kettlebellem w betonowym wnętrzu'],['forma-8.jpg','W studiu pilates'],['forma-9.jpg','Przerwa na wodę na macie'],['forma-10.jpg','Bieg nad morzem o zachodzie słońca']]},
+    {id:'skov',t:'SKOV',d:'Streetwear w kopenhaskim stylu: bluzy oversize w szarym melanżu i czerni. Molo, bieżnia i miasto.',
+     p:[['skov-1.jpg','Portret w jasnej bluzie na nadmorskim molo'],['skov-2.jpg','Przy drążku nad morzem'],['skov-3.jpg','Szara bluza i rower na ulicy'],['skov-4.jpg','Uśmiech po treningu na bieżni'],['skov-5.jpg','Czarna bluza na ulicy, zdjęcie czarno-białe']]}
+  ];
+  var root=document.getElementById('sets'),all=[],lb=document.getElementById('lb'),im=document.getElementById('im'),cp=document.getElementById('cp'),cur=0;
+  S.forEach(function(s){
+    var sec=document.createElement('section');sec.id=s.id;
+    sec.innerHTML='<div class="sh"><h2>'+s.t+'</h2><p>'+s.d+'</p></div>';
+    var ul=document.createElement('ul');ul.className='grid';
+    s.p.forEach(function(p){
+      var i=all.length;all.push(p);
+      var li=document.createElement('li'),b=document.createElement('button'),a=document.createElement('img');
+      b.type='button';b.dataset.i=i;b.setAttribute('aria-label','Powiększ: '+p[1]);
+      a.src='img/'+p[0];a.alt=p[1];a.loading='lazy';a.width=1200;a.height=1600;
+      b.appendChild(a);li.appendChild(b);ul.appendChild(li);
+    });
+    sec.appendChild(ul);root.appendChild(sec);
+  });
+  function show(i){cur=(i+all.length)%all.length;im.src='img/'+all[cur][0];im.alt=all[cur][1];cp.textContent=all[cur][1]}
+  root.addEventListener('click',function(e){var b=e.target.closest('button');if(b){show(+b.dataset.i);lb.showModal()}});
+  document.getElementById('pv').onclick=function(){show(cur-1)};
+  document.getElementById('nx').onclick=function(){show(cur+1)};
+  document.getElementById('cl').onclick=function(){lb.close()};
+  lb.addEventListener('click',function(e){if(e.target===lb)lb.close()});
+  document.addEventListener('keydown',function(e){if(!lb.open)return;if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+})();
+</script>
+</body>
+</html>
