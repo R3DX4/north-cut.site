@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TAST × NORDVEK | Concept by Northcut</title>
+<meta name="description" content="TAST × NORDVEK: a concept collaboration collection of field-ready controllers, keyboards and carry. Store concept designed and coded by Northcut Studio. No real orders.">
+<link rel="canonical" href="https://northcut.io/portfolio/tast/nordvek/">
+<meta property="og:title" content="TAST × NORDVEK"><meta property="og:description" content="Field gear translated into a desk language. Concept collection by Northcut Studio."><meta property="og:image" content="https://northcut.io/portfolio/tast/nordvek/media/campaign-1.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d0d0d;--paper:#ffffff;--mute:#717171;--line:#e2e2e2;--moss:#3f4a35}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}button,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.disp{font-family:Anton,'Archivo Black',Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.9}
+.cap{font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ann{background:var(--ink);color:#fff;text-align:center;padding:9px 16px}
+header{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--line)}
+.hd{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:60px;padding:0 24px}
+.hd nav{display:flex;gap:22px}.hd nav a{text-decoration:none}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font-size:28px}
+.logo i{width:17px;height:17px;border:2.5px solid currentColor;border-radius:4px;box-shadow:inset 0 -5px 0 -2.5px currentColor}
+.hd .r{display:flex;justify-content:flex-end}
+.hd .r button{background:none;border:0;cursor:pointer}
+.sub{display:flex;gap:22px;overflow-x:auto;padding:10px 24px;border-top:1px solid var(--line);white-space:nowrap}
+.sub a{text-decoration:none;color:var(--mute)}.sub a[aria-current]{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
+@media (max-width:760px){.hd nav{display:none}.hd{grid-template-columns:auto 1fr;padding:0 16px}.sub{padding:10px 16px}}
+.intro{padding:72px 24px 40px;display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:end}
+.intro h1{margin:0;font-size:clamp(56px,10vw,168px);letter-spacing:-.005em}
+.intro h1 span{color:var(--mute)}
+.intro .tl{margin:0 0 14px;font-size:20px;line-height:1.35;max-width:26ch}
+.intro p{margin:0;color:var(--mute);max-width:46ch}
+@media (max-width:860px){.intro{grid-template-columns:1fr;padding:48px 16px 32px}}
+.film{position:relative;background:#0b0b0b;aspect-ratio:16/9;max-height:88vh;width:100%;overflow:hidden}
+.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.film button{position:absolute;right:16px;bottom:16px;background:rgba(255,255,255,.92);border:0;padding:9px 14px;cursor:pointer}
+.film .lbl{position:absolute;left:16px;bottom:16px;color:#fff;mix-blend-mode:difference}
+.tabs{display:flex;gap:6px 24px;flex-wrap:wrap;list-style:none;margin:0;padding:40px 24px 16px}
+.tabs button{background:none;border:0;cursor:pointer;padding:4px 0;font-size:15px;color:var(--mute)}
+.tabs button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-underline-offset:6px}
+.bar{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin:0 24px;padding:12px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.bar .l{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+.bar label{display:flex;gap:8px;align-items:center}
+.bar select{border:0;background:none;cursor:pointer;font-size:13px}
+.bar .clr{background:none;border:0;cursor:pointer;text-decoration:underline;color:var(--mute);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px 16px;list-style:none;margin:0;padding:32px 24px 96px}
+@media (max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}}@media (max-width:700px){.grid{grid-template-columns:repeat(2,1fr);padding:24px 16px 64px;gap:28px 10px}.bar{margin:0 16px}.tabs{padding:32px 16px 12px}}
+.card{display:block;width:100%;background:none;border:0;padding:0;text-align:left;cursor:pointer}
+.card .ph{display:block;position:relative;aspect-ratio:1/1;overflow:hidden}
+.card .ph svg{position:absolute;inset:0;width:100%;height:100%;transition:opacity .4s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.card .ph .b{opacity:0;transform:scale(1.04)}
+.card:hover .ph .a,.card:focus-visible .ph .a{opacity:0}.card:hover .ph .b,.card:focus-visible .ph .b{opacity:1;transform:none}
+.card .nm{display:block;margin-top:10px}.card .pr{display:block;color:var(--mute)}
+.card .tg{position:absolute;left:0;top:0;background:var(--ink);color:#fff;padding:5px 8px}
+.camp{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:#fff}
+.camp figure{margin:0;position:relative;aspect-ratio:4/5;overflow:hidden;background:#111}
+.camp img{width:100%;height:100%;object-fit:cover;display:block}
+.camp figcaption{position:absolute;left:16px;bottom:16px;color:#fff;mix-blend-mode:difference}
+.camp .w{grid-column:1/-1;aspect-ratio:16/7}
+@media (max-width:700px){.camp{grid-template-columns:1fr}.camp .w{aspect-ratio:4/3}}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:32px;padding:96px 24px;border-bottom:1px solid var(--line)}
+.story h2{margin:0;font-size:clamp(40px,6vw,88px)}
+.story p{margin:0 0 14px;max-width:52ch;font-size:16px}
+@media (max-width:760px){.story{grid-template-columns:1fr;padding:64px 16px}}
+footer{padding:48px 24px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;color:var(--mute)}
+/* quick view + bag */
+.qv{border:0;padding:0;width:min(1060px,96vw);max-width:96vw;max-height:92vh}
+.qv::backdrop{background:rgba(0,0,0,.5)}
+.qv .w{display:grid;grid-template-columns:1.1fr 1fr}
+.qv .ph{position:relative;min-height:500px;background:#f4f4f4}.qv .ph svg{position:absolute;inset:0;width:100%;height:100%}
+.qv .d{padding:40px;display:flex;flex-direction:column;gap:16px}
+.qv h2{margin:0;font-size:48px}
+.qv dl{margin:0;border-top:1px solid var(--line)}.qv dl div{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0;font-size:13px}.qv dt{color:var(--mute)}
+.x{position:absolute;right:14px;top:14px;z-index:2;background:#fff;border:1px solid var(--ink);width:40px;height:40px;cursor:pointer}
+.btn{display:inline-flex;justify-content:center;padding:14px 22px;border:1px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.note{font-size:12px;color:var(--mute);border:1px solid var(--line);padding:10px 12px;margin:0}
+@media (max-width:760px){.qv .w{grid-template-columns:1fr}.qv .ph{min-height:320px}.qv .d{padding:24px}}
+#bag{position:fixed;top:0;right:0;bottom:0;z-index:60;width:min(420px,100vw);background:#fff;border-left:1px solid var(--ink);transform:translateX(102%);transition:transform .45s cubic-bezier(.77,0,.18,1);display:flex;flex-direction:column}
+#bag.open{transform:none}
+#bag .h{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;border-bottom:1px solid var(--line)}
+#bag ul{list-style:none;margin:0;padding:0 24px;flex:1;overflow:auto}
+#bag li{display:grid;grid-template-columns:72px 1fr auto;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+#bag li .t{position:relative;aspect-ratio:1;background:#f4f4f4}#bag li .t svg{position:absolute;inset:0;width:100%;height:100%}
+#bag .f{padding:20px 24px;border-top:1px solid var(--ink);display:grid;gap:12px}
+#bag .rm{background:none;border:0;padding:0;cursor:pointer;color:var(--mute);text-decoration:underline;font-size:12px}
+#scrim{position:fixed;inset:0;z-index:55;background:rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:opacity .35s}#scrim.on{opacity:1;pointer-events:auto}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,160%);z-index:70;background:var(--ink);color:#fff;padding:12px 18px;font-size:13px;transition:transform .35s}.toast.on{transform:translate(-50%,0)}.toast:not(.on){visibility:hidden}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="sr" href="#products">Skip to products</a>
+<div class="ann cap">Concept collection by Northcut Studio — no real orders or payments</div>
+<header>
+  <div class="hd">
+    <nav aria-label="Main" class="cap"><a href="../#shop">Shop</a><a href="../#cats">Categories</a><a href="../#journal">Journal</a></nav>
+    <a class="logo disp" href="../" aria-label="TAST home"><i aria-hidden="true"></i>TAST</a>
+    <div class="r cap"><button type="button" id="bagBtn" aria-controls="bag" aria-expanded="false">Bag (<span id="cnt">0</span>)</button></div>
+  </div>
+  <nav class="sub cap" aria-label="Collections"><a href="../#shop">Collection 01</a><a href="./" aria-current="page">TAST × NORDVEK</a><a href="../#edit">Night Shift</a><a href="../#journal">Journal</a></nav>
+</header>
+
+<main>
+<section class="intro" aria-labelledby="h1">
+  <h1 id="h1" class="disp">TAST <span>×</span><br>NORDVEK</h1>
+  <div>
+    <p class="tl">Field gear translated into a desk language.</p>
+    <p>A capsule with NORDVEK, a fictional outdoor equipment label. Moss and black colourways, rubberised grips, ripstop carry and a keyboard that does not mind cold hands.</p>
+  </div>
+</section>
+
+<section class="film" aria-label="Collection film">
+  <video id="film" src="media/film.mp4" poster="media/film-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+  <span class="lbl cap" aria-hidden="true">Film — TAST × NORDVEK</span>
+  <button type="button" id="filmBtn" class="cap" aria-pressed="false">Pause</button>
+</section>
+
+<section id="products" aria-labelledby="ph">
+  <h2 id="ph" class="sr">Products</h2>
+  <ul class="tabs" id="tabs" aria-label="Category"></ul>
+  <div class="bar cap">
+    <div class="l">
+      <label>Sort <select id="sort"><option value="new">Newest</option><option value="hi">Price high</option><option value="lo">Price low</option></select></label>
+      <label>Colour <select id="col"><option value="">All</option><option>Moss</option><option>Carbon</option><option>Clay</option></select></label>
+      <button type="button" class="clr" id="clr">Clear</button>
+    </div>
+    <span id="res" aria-live="polite"></span>
+  </div>
+  <ul class="grid" id="grid"></ul>
+</section>
+
+<section class="camp" aria-label="Campaign">
+  <figure class="w"><img src="media/campaign-1.jpg" alt="TAST × NORDVEK campaign: Pad 01 in Moss on wet granite" loading="lazy"><figcaption class="cap">01 — Granite</figcaption></figure>
+  <figure><img src="media/campaign-2.jpg" alt="TAST 65 in Moss on a ripstop field sleeve" loading="lazy"><figcaption class="cap">02 — Field desk</figcaption></figure>
+  <figure><img src="media/campaign-3.jpg" alt="TAST Pocket in Clay held in a gloved hand" loading="lazy"><figcaption class="cap">03 — Cold hands</figcaption></figure>
+</section>
+
+<section class="story" aria-labelledby="st">
+  <h2 id="st" class="disp">Built for<br>the outside in.</h2>
+  <div>
+    <p>NORDVEK makes equipment for long days in bad weather. TAST makes tools for long nights at the desk. The capsule borrows the first and builds the second: moss rubber, taped seams, cord pulls and a matte finish that does not show fingerprints.</p>
+    <p class="cap" style="color:var(--mute)">NORDVEK is a fictional brand created for this concept.</p>
+  </div>
+</section>
+</main>
+<footer class="cap"><span>© 2026 TAST × NORDVEK — concept by <a href="/">Northcut Studio</a></span><a href="/#portfolio">← Back to Northcut</a></footer>
+
+<div id="scrim"></div>
+<aside id="bag" aria-label="Shopping bag" aria-hidden="true">
+  <div class="h"><b class="disp" style="font-size:30px">Bag</b><button type="button" id="bagX" class="cap" style="background:none;border:0;cursor:pointer">Close ✕</button></div>
+  <ul id="bagList"></ul>
+  <div class="f"><div style="display:flex;justify-content:space-between"><span>Subtotal</span><b id="sub">$0</b></div><button class="btn" type="button" id="co">Checkout</button><p class="note">Concept store: checkout is disabled. No orders or payments are processed.</p></div>
+</aside>
+<dialog class="qv" id="qv" aria-labelledby="qvT">
+  <button class="x" type="button" id="qvX" aria-label="Close">✕</button>
+  <div class="w"><div class="ph" id="qvPh"></div>
+    <div class="d"><p class="cap" id="qvC" style="margin:0"></p><h2 class="disp" id="qvT"></h2><p id="qvP" style="margin:0;font-size:17px"></p><p id="qvD" style="margin:0"></p><p class="cap" style="margin:0">Colour: <span id="qvCol"></span></p><button class="btn" type="button" id="qvAdd">Add to bag</button><dl id="qvS"></dl><p class="note">Concept product. Specifications are illustrative.</p></div>
+  </div>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../draw.js"></script>
+<script>
+(function(){
+var T=window.TAST,draw=T.draw;
+var P=[
+ {id:'nv-pad',n:'Pad 01 NORDVEK',cat:'controllers',d:'pad',pr:119,c:'Moss',alt:'Carbon',t:'New',ds:'Pad 01 with moss rubberised grips, a matte shell and a cord-pull lanyard loop.',sp:[['Grips','Rubberised, textured'],['Sticks','Hall-effect'],['Battery','Up to 30 h'],['Edition','TAST × NORDVEK']]},
+ {id:'nv-pad-c',n:'Pad 01 NORDVEK',cat:'controllers',d:'pad',pr:119,c:'Clay',alt:'Carbon',t:'',ds:'The same capsule controller in Clay, with black face buttons.',sp:[['Grips','Rubberised, textured'],['Sticks','Hall-effect'],['Battery','Up to 30 h'],['Edition','TAST × NORDVEK']]},
+ {id:'nv-65',n:'TAST 65 NORDVEK',cat:'keyboards',d:'kb',pr:229,c:'Moss',alt:'Carbon',t:'New',ds:'TAST 65 in a moss powder-coated case with a ripstop dust cover.',sp:[['Layout','65%, 68 keys'],['Case','Powder-coated aluminium'],['Extras','Ripstop dust cover'],['Edition','TAST × NORDVEK']]},
+ {id:'nv-pocket',n:'Pocket Field',cat:'handhelds',d:'pocket',pr:259,c:'Clay',alt:'Moss',t:'',ds:'TAST Pocket with a glove-friendly d-pad and a splash-resistant shell.',sp:[['Screen','3.5"'],['Shell','Splash-resistant'],['Battery','Up to 8 h'],['Edition','TAST × NORDVEK']]},
+ {id:'nv-sleeve',n:'Field Sleeve',cat:'carry',d:'sleeve',pr:69,c:'Moss',alt:'Carbon',t:'',ds:'A padded ripstop sleeve for a 65% keyboard or a handheld, with taped seams.',sp:[['Material','Recycled ripstop'],['Fits','65% keyboards, Pocket'],['Closure','Cord pull'],['Edition','TAST × NORDVEK']]},
+ {id:'nv-mat',n:'Desk Mat Topo',cat:'accessories',d:'mat',pr:45,c:'Carbon',alt:'Moss',t:'',ds:'A stitched-edge desk mat with a tonal contour-line print.',sp:[['Size','90 × 40 cm'],['Base','Natural rubber'],['Edge','Stitched'],['Edition','TAST × NORDVEK']]},
+ {id:'nv-cable',n:'Coiled Cable Moss',cat:'accessories',d:'cable',pr:39,c:'Moss',alt:'Carbon',t:'',ds:'Braided coiled USB-C cable in moss with a black aviator connector.',sp:[['Length','1.5 m'],['Sleeve','Braided'],['Connector','Aviator'],['Edition','TAST × NORDVEK']]},
+ {id:'nv-caps',n:'Keycaps Topo',cat:'accessories',d:'caps',pr:69,c:'Moss',alt:'Clay',t:'',ds:'Doubleshot PBT keycaps in moss and clay, with a contour-line Escape key.',sp:[['Material','Doubleshot PBT'],['Profile','Cherry'],['Keys','142'],['Edition','TAST × NORDVEK']]}
+];
+var byId={};P.forEach(function(p){byId[p.id]=p});
+var CATS=[['all','All'],['controllers','Controllers'],['keyboards','Keyboards'],['handhelds','Handhelds'],['carry','Carry'],['accessories','Accessories']];
+var usd=function(n){return '$'+n};
+var tabs=document.getElementById('tabs'),grid=document.getElementById('grid'),cat='all',sort='new',col='';
+tabs.innerHTML=CATS.map(function(c){return '<li><button type="button" data-c="'+c[0]+'" aria-pressed="'+(c[0]==='all')+'">'+c[1]+'</button></li>'}).join('');
+function render(){var l=P.filter(function(p){return (cat==='all'||p.cat===cat)&&(!col||p.c===col)});
+ if(sort==='hi')l.sort(function(a,b){return b.pr-a.pr});if(sort==='lo')l.sort(function(a,b){return a.pr-b.pr});
+ grid.innerHTML=l.map(function(p){return '<li><button class="card" type="button" data-open="'+p.id+'" aria-label="'+p.n+', '+p.c+', '+usd(p.pr)+'"><span class="ph">'+draw(p,p.c).replace('<svg','<svg class="a"')+draw(p,p.c,true).replace('<svg','<svg class="b"')+(p.t?'<span class="tg cap">'+p.t+'</span>':'')+'</span><span class="nm">'+p.n+' — '+p.c+'</span><span class="pr">'+usd(p.pr)+'</span></button></li>'}).join('')||'<li style="grid-column:1/-1;color:var(--mute)">No products match these filters.</li>';
+ document.getElementById('res').textContent='Show '+l.length+' results';}
+tabs.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;cat=b.dataset.c;tabs.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});render()});
+document.getElementById('sort').onchange=function(){sort=this.value;render()};
+document.getElementById('col').onchange=function(){col=this.value;render()};
+document.getElementById('clr').onclick=function(){cat='all';sort='new';col='';document.getElementById('sort').value='new';document.getElementById('col').value='';tabs.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.c==='all')});render()};
+render();
+// film pause (WCAG 2.2.2)
+var v=document.getElementById('film'),fb=document.getElementById('filmBtn');
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();fb.textContent='Play';fb.setAttribute('aria-pressed','true')}
+fb.onclick=function(){if(v.paused){v.play();fb.textContent='Pause';fb.setAttribute('aria-pressed','false')}else{v.pause();fb.textContent='Play';fb.setAttribute('aria-pressed','true')}};
+// quick view
+var qv=document.getElementById('qv'),qp;
+document.addEventListener('click',function(e){var b=e.target.closest('[data-open]');if(!b)return;qp=byId[b.dataset.open];
+ document.getElementById('qvPh').innerHTML=draw(qp,qp.c);document.getElementById('qvC').textContent='TAST × NORDVEK';document.getElementById('qvT').textContent=qp.n;
+ document.getElementById('qvP').textContent=usd(qp.pr);document.getElementById('qvD').textContent=qp.ds;document.getElementById('qvCol').textContent=qp.c;
+ document.getElementById('qvS').innerHTML=qp.sp.map(function(s){return '<div><dt>'+s[0]+'</dt><dd style="margin:0">'+s[1]+'</dd></div>'}).join('');qv.showModal()});
+document.getElementById('qvX').onclick=function(){qv.close()};qv.addEventListener('click',function(e){if(e.target===qv)qv.close()});
+// bag (in-memory per session; no checkout)
+var bag=[];try{bag=JSON.parse(sessionStorage.getItem('tast-nv-bag')||'[]')}catch(e){}
+function save(){try{sessionStorage.setItem('tast-nv-bag',JSON.stringify(bag))}catch(e){}}
+function paint(){var n=0,s=0;bag.forEach(function(x){n+=x.q;s+=x.q*byId[x.id].pr});document.getElementById('cnt').textContent=n;document.getElementById('sub').textContent=usd(s);
+ document.getElementById('bagList').innerHTML=bag.length?bag.map(function(x,i){var p=byId[x.id];return '<li><div class="t">'+draw(p,p.c)+'</div><div>'+p.n+'<div style="color:var(--mute);font-size:12px">'+p.c+' · Qty '+x.q+'</div></div><div style="text-align:right">'+usd(p.pr*x.q)+'<br><button class="rm" type="button" data-r="'+i+'">Remove</button></div></li>'}).join(''):'<li style="display:block;border:0;padding:32px 0;color:var(--mute)">Your bag is empty.</li>';}
+document.getElementById('bagList').addEventListener('click',function(e){var b=e.target.closest('[data-r]');if(b){bag.splice(+b.dataset.r,1);save();paint()}});
+var bg=document.getElementById('bag'),sc=document.getElementById('scrim'),bb=document.getElementById('bagBtn');
+function op(){bg.classList.add('open');sc.classList.add('on');bg.setAttribute('aria-hidden','false');bb.setAttribute('aria-expanded','true');document.getElementById('bagX').focus()}
+function cl(){bg.classList.remove('open');sc.classList.remove('on');bg.setAttribute('aria-hidden','true');bb.setAttribute('aria-expanded','false');bb.focus()}
+bb.onclick=op;document.getElementById('bagX').onclick=cl;sc.onclick=cl;document.addEventListener('keydown',function(e){if(e.key==='Escape'&&bg.classList.contains('open'))cl()});
+document.getElementById('qvAdd').onclick=function(){var it=bag.filter(function(x){return x.id===qp.id})[0];if(it)it.q++;else bag.push({id:qp.id,q:1});save();paint();qv.close();op()};
+var tt;document.getElementById('co').onclick=function(){var t=document.getElementById('toast');t.textContent='Concept store: checkout is disabled. Nothing was ordered or charged.';t.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){t.classList.remove('on')},2600)};
+paint();
+})();
+</script>
+</body>
+</html>

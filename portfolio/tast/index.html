@@ -1,0 +1,726 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TAST — Tools for play | Concept by Northcut</title>
+<meta name="description" content="TAST is a concept e-commerce store for controllers, mechanical keyboards, consoles and single-board computers. Designed and coded by Northcut Studio. No real orders.">
+<link rel="canonical" href="https://northcut.io/portfolio/tast/">
+<meta property="og:title" content="TAST — Tools for play"><meta property="og:description" content="Concept e-commerce store by Northcut Studio."><meta property="og:image" content="https://northcut.io/portfolio/tast/cover.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d0d0d;--paper:#f3f1ec;--tile:#e7e4de;--mute:#6f6d68;--line:#d3d0c9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body.lock{overflow:hidden}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.disp{font-family:Anton,'Archivo Black',Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.005em;line-height:.88}
+.cap{font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+/* grain */
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ---------- TAST OS: modern prompt layer ---------- */
+:root{--mono:'JetBrains Mono','IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;--acid:#c8ff3d}
+.w9{background:var(--paper);color:var(--ink);border:1px solid var(--ink);box-shadow:6px 6px 0 var(--ink);font:12px/1.5 var(--mono)}
+.w9 button,.w9 input{font-family:var(--mono)}
+.tb{display:flex;align-items:center;justify-content:space-between;gap:8px;height:30px;padding:0 6px 0 10px;background:var(--ink);color:var(--paper);font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;user-select:none}
+.tb .ic{display:inline-block;width:7px;height:7px;background:var(--acid);margin-right:9px;vertical-align:1px}
+.tbb{display:flex;gap:4px}
+.tbb button{width:20px;height:20px;padding:0;background:none;color:var(--paper);border:1px solid rgba(243,241,236,.35);cursor:pointer;font:12px/1 var(--mono)}
+.tbb button:hover{background:var(--paper);color:var(--ink)}
+.tbb button[aria-hidden=true]{display:none}
+.bv{background:var(--paper);color:var(--ink);border:1px solid var(--ink);padding:7px 12px;cursor:pointer;font:12px var(--mono)}
+.bv:hover,.bv.dn,.bv[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+kbd{font:11px var(--mono);border:1px solid currentColor;padding:1px 5px;opacity:.75}
+/* boot: terminal */
+#ld{position:fixed;inset:0;z-index:100;background:#0b0b0b;color:#e9e6df;cursor:progress;font:14px/1.7 var(--mono);display:grid;grid-template-rows:auto 1fr auto;padding:28px 24px;transition:transform .8s cubic-bezier(.77,0,.18,1)}
+#ld.out{transform:translateY(-100%)}
+#ld .top{display:flex;justify-content:space-between;color:#7d7a74;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+#ld .term{white-space:pre-wrap}
+#ld .p{color:var(--acid)}
+#ld .m{color:#7d7a74}
+#ld .cur{display:inline-block;width:.6em;height:1.1em;background:var(--acid);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+#ld .ctr{align-self:center;justify-self:center;width:min(620px,100%);display:grid;gap:28px}
+#ld .term{margin:0;min-height:13.6em;border:1px solid #2a2a2a;padding:18px 20px;background:#0f0f0f}
+#ld .bot{display:grid;grid-template-columns:1fr auto;align-items:end;gap:20px}
+#ld .lbl{color:#7d7a74;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+#ld .bar{height:1px;background:#2a2a2a;margin-top:12px}#ld .bar i{display:block;height:1px;width:0;background:var(--acid);transition:width .15s linear}
+#ld .pc{font:400 clamp(64px,10vw,120px)/.8 Anton,Impact,sans-serif;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+#ld .pc small{font:500 13px var(--mono);vertical-align:top;margin-left:6px;color:#7d7a74}
+/* windows on the store */
+.qv.w9{padding:0;max-height:90vh;overflow:hidden}
+.qv.w9 .ph{background:var(--tile)}
+.qv.w9 .concept{font-family:var(--mono)}
+#cart.w9{z-index:78;top:auto;bottom:56px;right:12px;height:min(560px,calc(100vh - 80px));width:min(400px,calc(100vw - 24px));transform:translateY(calc(100% + 80px))}
+#cart.w9.open{transform:none}
+#cart.w9 .f{border-top:1px solid var(--ink)}
+/* dock */
+body{padding-bottom:44px}
+#task{position:fixed;left:0;right:0;bottom:0;z-index:80;height:44px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;padding:0 10px;background:var(--ink);color:var(--paper);font:12px var(--mono)}
+#task button{font:12px var(--mono);color:inherit;background:none;border:0;cursor:pointer}
+#task .os{display:flex;align-items:center;gap:8px;letter-spacing:.08em;text-transform:uppercase;padding:6px 8px}
+#task .os i{width:8px;height:8px;background:var(--acid)}
+#task .pr{justify-self:center;width:min(560px,100%);display:flex;align-items:center;gap:10px;border:1px solid rgba(243,241,236,.25);padding:7px 10px;text-align:left;color:#b9b6af}
+#task .pr:hover{border-color:var(--paper);color:var(--paper)}
+#task .pr span{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#task .pr b{color:var(--acid);font-weight:500}
+#task .tray{display:flex;align-items:center;gap:14px;padding:0 6px}
+#task .eq{display:inline-flex;gap:2px;align-items:end;height:12px;margin-right:6px}#task .eq i{width:2px;height:4px;background:currentColor}
+#task.playing .eq i{background:var(--acid);animation:eq .8s ease-in-out infinite}#task.playing .eq i:nth-child(2){animation-delay:-.3s}#task.playing .eq i:nth-child(3){animation-delay:-.55s}
+@keyframes eq{50%{height:12px}}
+@media (max-width:640px){#task .os span,#task .pr kbd{display:none}#task{gap:6px}}
+/* command palette */
+#cmd{border:0;padding:0;width:min(660px,94vw);margin-top:16vh;max-height:70vh}
+#cmd::backdrop{background:rgba(13,13,13,.45);backdrop-filter:blur(2px)}
+#cmd .in{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--ink)}
+#cmd .in b{color:var(--ink);font-weight:700}
+#cmd input{flex:1;border:0;background:none;font:16px var(--mono);color:var(--ink);min-width:0}
+#cmd input:focus{outline:none}
+#cmd ul{list-style:none;margin:0;padding:6px;max-height:46vh;overflow:auto}
+#cmd li.h{padding:10px 10px 4px;color:var(--mute);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+#cmd li[role=option]{display:flex;justify-content:space-between;gap:12px;padding:9px 10px;cursor:pointer}
+#cmd li[role=option] span:last-child{color:var(--mute)}
+#cmd li[aria-selected=true]{background:var(--ink);color:var(--paper)}#cmd li[aria-selected=true] span:last-child{color:var(--acid)}
+#cmd .ft{display:flex;gap:16px;padding:10px 16px;border-top:1px solid var(--line);color:var(--mute);font-size:11px}
+#cmd .empty{padding:18px 10px;color:var(--mute)}
+/* TASTamp */
+#amp{position:fixed;left:12px;bottom:56px;z-index:75;width:300px;display:none;background:var(--ink);color:var(--paper);border-color:var(--ink);box-shadow:6px 6px 0 var(--acid)}
+#amp.on{display:block}
+#amp .tb{cursor:move;border-bottom:1px solid #2a2a2a}
+#amp .lcd{padding:12px}
+#amp .row{display:flex;justify-content:space-between;color:#8d8a84;font-size:11px}
+#amp #ampTime{color:var(--paper);font:400 34px/1 Anton,Impact,sans-serif}
+#amp .tt{overflow:hidden;white-space:nowrap;margin:8px 0 6px}
+#amp .tt span{display:inline-block;padding-left:100%;animation:amp 10s linear infinite}
+@keyframes amp{to{transform:translateX(-100%)}}
+#amp canvas{display:block;width:100%;height:40px}
+#amp .ctl{display:flex;gap:4px;padding:0 12px 10px;align-items:center}
+#amp .ctl .bv{background:none;color:var(--paper);border-color:#3a3a3a;padding:4px 9px}
+#amp .ctl .bv:hover,#amp .ctl .bv.dn{background:var(--paper);color:var(--ink)}
+#amp input[type=range]{flex:1;accent-color:var(--acid)}
+#amp .pl{margin:0;padding:6px;list-style:none;border-top:1px solid #2a2a2a}
+#amp .pl button{display:block;width:100%;text-align:left;background:none;border:0;color:#b9b6af;font:12px var(--mono);padding:5px 6px;cursor:pointer}
+#amp .pl button[aria-current=true]{color:var(--acid)}
+/* shutdown + error */
+#bye{position:fixed;inset:0;z-index:110;background:#0b0b0b;color:#e9e6df;display:none;align-content:center;padding:32px;font:14px/1.8 var(--mono);cursor:pointer;white-space:pre-wrap}
+#bye.on{display:grid}#bye .p{color:var(--acid)}
+.err{border:0;padding:0;width:min(420px,92vw)}
+.err::backdrop{background:rgba(13,13,13,.35)}
+.err .bd{display:flex;gap:14px;padding:18px 16px 8px;align-items:flex-start}
+.err .ico{flex:none;width:28px;height:28px;background:var(--ink);color:var(--acid);display:grid;place-items:center;font:700 16px var(--mono)}
+.err .ft{display:flex;justify-content:flex-end;padding:8px 16px 16px}
+/* top */
+.ann{background:var(--ink);color:var(--paper);overflow:hidden;white-space:nowrap;height:32px;display:flex;align-items:center}
+.ann div{display:inline-flex;gap:48px;padding-left:48px;animation:mq 28s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:64px;padding:0 24px}
+.hd nav{display:flex;gap:24px}.hd nav a{text-decoration:none;white-space:nowrap}.hd nav a:hover{text-decoration:underline}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font-size:30px}
+.logo i{width:18px;height:18px;border:2.5px solid currentColor;border-radius:4px;box-shadow:inset 0 -5px 0 -2.5px currentColor}
+.hd .r{display:flex;justify-content:flex-end;gap:20px}
+.hd .r button{background:none;border:0;cursor:pointer;padding:6px 0}
+@media (max-width:760px){.hd{grid-template-columns:auto 1fr;height:auto;padding:10px 16px;row-gap:6px}.hd nav{order:3;grid-column:1/-1;gap:18px;overflow-x:auto;padding-bottom:4px}.logo{justify-self:start}}
+
+/* hero */
+.hero{position:relative;background:var(--ink);color:var(--paper);min-height:calc(100svh - 96px);overflow:hidden;display:grid}
+.hero .big{position:absolute;left:-1vw;right:0;bottom:-3vw;font-size:39vw;color:#1c1c1c;user-select:none;white-space:nowrap}
+.hero .img{position:absolute;inset:6% 0 14% 0;display:grid;place-items:center}
+.hero .img svg{width:min(78vw,760px);height:auto;filter:drop-shadow(0 50px 60px rgba(0,0,0,.6));animation:fl 7s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-14px) rotate(-1.5deg)}}
+.hero .meta{position:relative;align-self:end;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;padding:32px 24px}
+.hero h1{margin:0;font-size:clamp(48px,8vw,128px)}
+.hero p{margin:0 0 12px;max-width:32ch;color:#bdbab3}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border:1px solid currentColor;text-decoration:none;background:none;cursor:pointer;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.btn.f{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.hero .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+
+/* sections */
+.sec{padding:96px 24px}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin:0 0 32px}
+.sh h2{margin:0;font-size:clamp(44px,7vw,104px)}
+.cats{display:grid;grid-template-columns:repeat(5,1fr);gap:2px}
+.cats button{all:unset;cursor:pointer;background:var(--tile);aspect-ratio:3/4;display:flex;flex-direction:column;justify-content:space-between;padding:16px;position:relative;overflow:hidden}
+.cats button svg{position:absolute;inset:18% 4% 12%;width:92%;height:70%;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.cats button:hover svg{transform:scale(1.07)}
+.cats b{position:relative;font-size:clamp(22px,2.6vw,36px)}
+.cats button:focus-visible{outline:2px solid var(--ink);outline-offset:-4px}
+@media (max-width:900px){.cats{grid-template-columns:repeat(2,1fr)}.cats button:last-child{grid-column:span 2;aspect-ratio:auto;height:220px}}
+
+.tools{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:14px 0;margin:0 0 24px}
+.fl{display:flex;flex-wrap:wrap;gap:4px 20px;list-style:none;margin:0;padding:0}
+.fl button{background:none;border:0;cursor:pointer;padding:6px 0;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.fl button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-underline-offset:6px}
+.tools select{background:none;border:0;font:inherit;font-size:12px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px 2px;list-style:none;margin:0;padding:0}
+@media (max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}}@media (max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}}
+.card{display:block;width:100%;background:none;border:0;padding:0;text-align:left;cursor:pointer}
+.card .ph{position:relative;aspect-ratio:4/5;background:var(--tile);overflow:hidden}
+.card .ph svg{position:absolute;inset:0;width:100%;height:100%;transition:opacity .45s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.card .ph .b{opacity:0;transform:scale(1.04)}
+.card:hover .ph .a,.card:focus-visible .ph .a{opacity:0}
+.card:hover .ph .b,.card:focus-visible .ph .b{opacity:1;transform:none}
+.card .tg{position:absolute;left:12px;top:12px}
+.card .in{display:flex;justify-content:space-between;gap:12px;padding:12px 4px 0}
+.card .in span:first-child{text-transform:uppercase;letter-spacing:.04em;font-weight:500}
+.card .sw{display:flex;gap:6px;padding:8px 4px 0}
+.card .sw i{width:10px;height:10px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)}
+
+.edit{display:grid;grid-template-columns:1.2fr 1fr;background:var(--ink);color:var(--paper)}
+.edit .l{position:relative;min-height:640px;background:#151515;overflow:hidden}
+.edit .l svg{position:absolute;inset:0;width:100%;height:100%}
+.edit .r{padding:64px 40px;display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.edit h2{margin:0;font-size:clamp(64px,9vw,148px)}
+.edit p{color:#bdbab3;max-width:40ch}
+.edit .btn{color:var(--paper)}
+@media (max-width:860px){.edit{grid-template-columns:1fr}.edit .l{min-height:420px}}
+.mq2{overflow:hidden;white-space:nowrap;border-bottom:1px solid var(--ink);padding:20px 0}
+.mq2 div{display:inline-flex;gap:40px;font-size:clamp(56px,9vw,140px);animation:mq 40s linear infinite}
+.mq2 span.o{color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+
+.jr{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.jr article{border-top:1px solid var(--ink);padding-top:16px}
+.jr .ph{aspect-ratio:3/2;background:var(--tile);margin:0 0 16px;position:relative;overflow:hidden}
+.jr .ph svg{position:absolute;inset:0;width:100%;height:100%}
+.jr h3{margin:6px 0 8px;font:500 20px/1.25 Inter,sans-serif;letter-spacing:-.01em}
+.jr p{margin:0;color:var(--mute)}
+@media (max-width:860px){.jr{grid-template-columns:1fr}}
+
+.nl{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;border-top:1px solid var(--ink)}
+.nl h2{margin:0;font-size:clamp(44px,6vw,88px)}
+.nl form{display:flex;border-bottom:1px solid var(--ink)}
+.nl input{flex:1;background:none;border:0;padding:16px 0;font:inherit;font-size:16px;min-width:0}
+.nl input:focus{outline:none}.nl form:focus-within{border-bottom-width:2px}
+.nl button{background:none;border:0;cursor:pointer;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.nl .st{min-height:22px;margin:10px 0 0;font-size:13px;color:var(--mute)}
+@media (max-width:760px){.nl{grid-template-columns:1fr}}
+
+footer{overflow:hidden;background:var(--ink);color:var(--paper);padding:64px 24px 24px}
+footer .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-bottom:72px}
+footer ul{list-style:none;margin:12px 0 0;padding:0;color:#bdbab3;display:grid;gap:6px}
+footer .huge{font-size:54vw;line-height:.78;margin:0 -1vw;color:var(--paper)}
+footer .bt{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:24px;color:#8d8a84;font-size:12px}
+@media (max-width:760px){footer .cols{grid-template-columns:1fr 1fr}}
+
+/* quick view + cart */
+.qv{border:0;padding:0;width:min(1100px,96vw);max-width:96vw;max-height:92vh;background:var(--paper);color:var(--ink)}
+.qv::backdrop{background:rgba(13,13,13,.6)}
+.qv .w{display:grid;grid-template-columns:1.1fr 1fr}
+.qv .ph{background:var(--tile);position:relative;min-height:520px}
+.qv .ph svg{position:absolute;inset:0;width:100%;height:100%}
+.qv .th{position:absolute;left:12px;bottom:12px;display:flex;gap:6px}
+.qv .th button{width:56px;height:56px;background:var(--paper);border:1px solid var(--line);padding:0;cursor:pointer}
+.qv .th button[aria-pressed=true]{border-color:var(--ink)}
+.qv .th svg{position:static;width:100%;height:100%}
+.qv .d{padding:40px;display:flex;flex-direction:column;gap:18px;overflow:auto;max-height:92vh}
+.qv h2{margin:0;font-size:56px}
+.qv .pr{font-size:18px}
+.qv .opts{display:flex;gap:8px;flex-wrap:wrap}
+.qv .opts button{border:1px solid var(--line);background:none;padding:10px 14px;cursor:pointer;display:flex;align-items:center;gap:8px;font-size:13px}
+.qv .opts button[aria-pressed=true]{border-color:var(--ink)}
+.qv .opts i{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)}
+.qv dl{margin:0;border-top:1px solid var(--line)}
+.qv dl div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:9px 0;font-size:13px}
+.qv dt{color:var(--mute)}
+.x{position:absolute;right:14px;top:14px;z-index:2;background:var(--paper);border:1px solid var(--ink);width:40px;height:40px;cursor:pointer;font-size:18px}
+@media (max-width:760px){.qv .w{grid-template-columns:1fr}.qv .ph{min-height:340px}.qv .d{padding:24px;max-height:none}}
+#cart{position:fixed;top:0;right:0;bottom:0;z-index:60;width:min(440px,100vw);background:var(--paper);border-left:1px solid var(--ink);transform:translateX(102%);transition:transform .5s cubic-bezier(.77,0,.18,1);display:flex;flex-direction:column}
+#cart.open{transform:none}
+#scrim{position:fixed;inset:0;z-index:55;background:rgba(13,13,13,.45);opacity:0;pointer-events:none;transition:opacity .4s}
+#scrim.on{opacity:1;pointer-events:auto}
+#cart .h{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line)}
+#cart .h b{font-size:34px}
+#cart .h button{background:none;border:0;cursor:pointer;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+#cart ul{list-style:none;margin:0;padding:0 24px;overflow:auto;flex:1}
+#cart li{display:grid;grid-template-columns:84px 1fr auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+#cart li .t{background:var(--tile);aspect-ratio:4/5;position:relative}#cart li .t svg{position:absolute;inset:0;width:100%;height:100%}
+#cart .q{display:inline-flex;border:1px solid var(--line);margin-top:8px}
+#cart .q button{width:30px;height:30px;background:none;border:0;cursor:pointer}
+#cart .q span{width:28px;display:grid;place-items:center;font-size:13px}
+#cart .rm{background:none;border:0;cursor:pointer;font-size:12px;color:var(--mute);text-decoration:underline;padding:0}
+#cart .f{padding:20px 24px;border-top:1px solid var(--ink);display:grid;gap:12px}
+#cart .f .sum{display:flex;justify-content:space-between;font-size:16px}
+#cart .note{font-size:12px;color:var(--mute);margin:0}
+#cart .empty{padding:40px 0;color:var(--mute)}
+.toast:not(.on){visibility:hidden}.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);z-index:70;background:var(--ink);color:var(--paper);padding:14px 20px;font-size:13px;transition:transform .4s}
+.toast.on{transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+.concept{background:#fff8;border:1px solid var(--line);padding:10px 14px;font-size:12px;color:var(--mute)}
+@media (max-width:760px){.hero .img{inset:2% 0 50% 0}.hero .img svg{width:88vw}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* ================= GAMER THEME — LIGHT (white, black type, acid accent) ================= */
+:root{--ink:#0b0b0b;--paper:#ffffff;--tile:#f3f3f1;--mute:#62625f;--line:#e2e2df;--acid:#c8ff3d;--k:#ffffff}
+body{background-color:#fff;background-image:linear-gradient(rgba(0,0,0,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.035) 1px,transparent 1px);background-size:100% 56px,56px 100%}
+body::after{opacity:.04}
+::selection{background:var(--acid);color:#000}
+:focus-visible{outline:2px solid #000;outline-offset:3px}
+.cap{font-family:var(--mono);letter-spacing:.1em}
+.mk{background:linear-gradient(transparent 58%,var(--acid) 58%,var(--acid) 92%,transparent 92%);padding:0 .04em}
+.chip{background:var(--acid);color:#000;padding:2px 7px}
+/* top */
+.ann{background:var(--acid);color:#000;font-weight:500;border-bottom:1px solid #000}
+header{background:rgba(255,255,255,.88);border-bottom:1px solid #000}
+.hd nav a{font-family:var(--mono)}.hd nav a:hover{background:var(--acid);text-decoration:none}
+.logo i{border-color:#000;background:var(--acid);box-shadow:none}
+.hd .r button{font-family:var(--mono)}
+/* hero */
+.hero{background:transparent;color:var(--ink);border-bottom:1px solid #000}
+.hero::before{content:'';position:absolute;left:50%;top:44%;width:min(90vw,940px);aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(200,255,61,.75),rgba(200,255,61,.28) 38%,transparent 66%);pointer-events:none}
+.hero::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.025) 0 1px,transparent 1px 3px);pointer-events:none}
+.hero .big{color:transparent;-webkit-text-stroke:1.5px rgba(0,0,0,.09)}
+.hero .img svg{filter:drop-shadow(0 40px 50px rgba(0,0,0,.28))}
+.hero h1 .a{color:#000;background:linear-gradient(transparent 58%,var(--acid) 58%,var(--acid) 92%,transparent 92%)}
+.hero p{color:var(--mute)}
+.hero .btn{background:var(--acid);color:#000;border:1px solid #000;font-family:var(--mono);box-shadow:4px 4px 0 #000;transition:transform .15s,box-shadow .15s}
+.hero .btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #000}
+.hud{position:absolute;inset:24px;pointer-events:none;z-index:1;font:11px/1.8 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#4a4a48}
+.hud i{position:absolute;width:22px;height:22px;border:0 solid #000}
+.hud i:nth-child(1){left:0;top:0;border-width:2px 0 0 2px}.hud i:nth-child(2){right:0;top:0;border-width:2px 2px 0 0}
+.hud i:nth-child(3){left:0;bottom:0;border-width:0 0 2px 2px}.hud i:nth-child(4){right:0;bottom:0;border-width:0 2px 2px 0}
+.hud .tl{position:absolute;left:34px;top:4px}.hud .tr{position:absolute;right:34px;top:4px;text-align:right}
+.hud b{color:#000;font-weight:500;background:var(--acid);padding:0 5px}
+.hud .dot{display:inline-block;width:8px;height:8px;background:var(--acid);border:1px solid #000;margin-right:8px;animation:blink 1.2s steps(1) infinite}
+.scan{position:absolute;left:0;right:0;height:140px;top:-140px;background:linear-gradient(180deg,transparent,rgba(200,255,61,.35),transparent);animation:scan 5.5s linear infinite;pointer-events:none}
+@keyframes scan{to{top:100%}}
+.ret{position:absolute;left:50%;top:44%;width:140px;height:140px;transform:translate(-50%,-50%);pointer-events:none;opacity:.35}
+.ret::before,.ret::after{content:'';position:absolute;background:#000}
+.ret::before{left:50%;top:0;bottom:0;width:1px;-webkit-mask:linear-gradient(#000 0 35%,transparent 35% 65%,#000 65%)}
+.ret::after{top:50%;left:0;right:0;height:1px;-webkit-mask:linear-gradient(90deg,#000 0 35%,transparent 35% 65%,#000 65%)}
+@media (max-width:760px){.hud .tr,.ret{display:none}.hud{inset:12px}}
+/* headings */
+.sh h2::before{content:'';display:inline-block;width:.3em;height:.3em;background:var(--acid);border:2px solid #000;margin-right:.18em;vertical-align:.16em}
+.sh .cap{color:var(--mute)}
+/* categories */
+.cats{gap:8px}
+.cats button{background:radial-gradient(circle at 50% 58%,#fff,#efefec 72%);border:1px solid #000;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,18px 100%,0 calc(100% - 18px));transition:background .3s}
+.cats button:hover{background:radial-gradient(circle at 50% 58%,#f1ffd0,#e9f6c8 72%)}
+.cats button .cap{background:var(--acid);color:#000;padding:2px 7px;align-self:flex-start;position:relative}
+.cats b{color:#000}
+/* shop toolbar */
+.tools{border-top:1px solid #000;border-bottom:1px solid var(--line)}
+.fl{gap:6px}
+.fl button{font-family:var(--mono);border:1px solid #000;padding:7px 12px;color:#000;background:#fff}
+.fl button:hover{background:#f1ffd0}
+.fl button[aria-pressed=true]{background:var(--acid);border-color:#000;color:#000;text-decoration:none;box-shadow:3px 3px 0 #000}
+.tools select{font-family:var(--mono);color:#000;background:#fff}
+/* product cards */
+.grid{gap:14px}
+.card .ph{background:radial-gradient(circle at 50% 58%,#fff,#efefec 74%);border:1px solid #d6d6d2;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%);transition:border-color .25s,background .25s}
+.card .ph::before,.card .ph::after{content:'';position:absolute;z-index:2;width:16px;height:16px;border:0 solid #000;opacity:0;transition:opacity .25s,transform .25s}
+.card .ph::before{left:10px;bottom:10px;border-width:0 0 2px 2px;transform:translate(6px,-6px)}
+.card .ph::after{right:10px;top:26px;border-width:2px 2px 0 0;transform:translate(-6px,6px)}
+.card:hover .ph,.card:focus-visible .ph{border-color:#000;background:radial-gradient(circle at 50% 58%,#f4ffdc,#eaf5cc 74%)}
+.card:hover .ph::before,.card:hover .ph::after,.card:focus-visible .ph::before,.card:focus-visible .ph::after{opacity:1;transform:none}
+.card .tg{background:var(--acid);color:#000;padding:4px 8px;font-family:var(--mono);border:1px solid #000}
+.card .in span:first-child{font-family:var(--mono);font-size:13px}
+.card .in span:last-child{font-family:var(--mono);font-weight:600;background:var(--acid);padding:0 6px;height:fit-content}
+/* editorial */
+.edit{background:#fff;color:#000;border-top:1px solid #000;border-bottom:1px solid #000}
+.edit .l{background:radial-gradient(circle at 40% 55%,#efffc4,#f3f3f1 70%);border-right:1px solid #000}
+.edit h2{color:#000}.edit h2 em{font-style:normal;background:linear-gradient(transparent 58%,var(--acid) 58%,var(--acid) 92%,transparent 92%)}
+.edit p{color:var(--mute)}
+.edit .btn{color:#000;background:var(--acid);border:1px solid #000;font-family:var(--mono);box-shadow:4px 4px 0 #000}
+.edit .cap{color:#000}
+.mq2{background:var(--acid);border-top:1px solid #000;border-bottom:1px solid #000}
+.mq2 span:not(.o){color:#000}
+.mq2 span.o{-webkit-text-stroke:1.5px #000}
+/* journal + newsletter */
+.jr article{border-top:1px solid #000}
+.jr .ph{background:radial-gradient(circle at 50% 55%,#fff,#efefec 74%);border:1px solid #d6d6d2}
+.jr .cap{background:var(--acid);color:#000;display:inline-block;padding:2px 7px}
+.nl{border-top:1px solid #000}
+.nl form{border-bottom:2px solid #000}
+.nl input{color:#000}.nl input::placeholder{color:#8a8a86}
+.nl button{color:#000;font-family:var(--mono);background:var(--acid);padding:8px 12px;margin:6px 0}
+/* footer */
+footer{background:#f3f3f1;color:#000;border-top:1px solid #000}
+footer .huge{color:transparent;-webkit-text-stroke:1.5px rgba(0,0,0,.25)}
+footer ul{color:var(--mute)}
+footer .bt{color:var(--mute)}
+/* buttons + windows */
+.btn.f{background:var(--acid);color:#000;border:1px solid #000;font-family:var(--mono)}
+.w9{background:#fff;color:#000;border:1px solid #000;box-shadow:6px 6px 0 var(--acid),6px 6px 0 1px #000}
+.tb{background:#fff;color:#000;border-bottom:1px solid #000}
+.tb .ic{background:var(--acid);outline:1px solid #000}
+.tbb button{color:#000;border-color:#000}.tbb button:hover{background:var(--acid);color:#000}
+.bv{background:#fff;color:#000;border-color:#000}.bv:hover,.bv.dn{background:var(--acid);color:#000}
+.qv.w9 .ph{background:radial-gradient(circle at 50% 55%,#f4ffdc,#efefec 74%);border-right:1px solid #000}
+.qv.w9 .d{background:#fff}
+.qv .th button{background:#fff;border-color:#d6d6d2}.qv .th button[aria-pressed=true]{border-color:#000}
+.qv .opts button{border-color:#000;background:#fff}.qv .opts button[aria-pressed=true]{background:var(--acid);color:#000;border-color:#000}
+.qv .pr{font-family:var(--mono);font-weight:600}
+.qv .pr::before{content:'';display:inline-block;width:10px;height:10px;background:var(--acid);border:1px solid #000;margin-right:8px}
+.qv dl,.qv dl div{border-color:var(--line)}
+.concept,.qv.w9 .concept{background:#f7ffe6;border-color:#000;color:#000}
+#cart.w9 .f{border-top-color:#000}
+#cart li{border-bottom-color:var(--line)}#cart li .t{background:radial-gradient(circle,#fff,#efefec 74%)}
+#cart .q{border-color:#000}
+#cart.w9:not(.open){visibility:hidden;transition:transform .5s cubic-bezier(.77,0,.18,1),visibility 0s .5s}
+.toast{background:var(--acid);color:#000;font-family:var(--mono);border:1px solid #000}
+/* dock */
+#task{background:#fff;color:#000;border-top:1px solid #000}
+#task .os i{background:var(--acid);outline:1px solid #000}
+#task .pr{border-color:#000;color:#555}
+#task .pr:hover{background:#f7ffe6;color:#000}
+#task .pr b{background:var(--acid);color:#000;padding:0 5px}
+#task.playing .eq i{background:#000}
+/* prompt */
+#cmd::backdrop{background:rgba(255,255,255,.55);backdrop-filter:blur(3px)}
+#cmd .in{border-bottom-color:#000}
+#cmd .in b{background:var(--acid);color:#000;padding:0 6px}
+#cmd li[aria-selected=true]{background:var(--acid);color:#000}#cmd li[aria-selected=true] span:last-child{color:#000}
+#cmd .ft{border-top-color:var(--line)}
+/* TASTamp */
+#amp{background:#fff;color:#000;box-shadow:6px 6px 0 var(--acid),6px 6px 0 1px #000}
+#amp .tb{border-bottom:1px solid #000}
+#amp #ampTime{color:#000}
+#amp .row{color:var(--mute)}
+#amp .ctl .bv{background:#fff;color:#000;border-color:#000}
+#amp .ctl .bv:hover,#amp .ctl .bv.dn{background:var(--acid)}
+#amp input[type=range]{accent-color:#000}
+#amp .pl{border-top:1px solid #000}
+#amp .pl button{color:#444}
+#amp .pl button[aria-current=true]{background:var(--acid);color:#000}
+/* boot + shutdown: light terminal */
+#ld{background:#fff;color:#000}
+#ld .top{color:var(--mute)}
+#ld .term{background:#fff;border:1px solid #000;box-shadow:6px 6px 0 var(--acid),6px 6px 0 1px #000}
+#ld .p{color:#000;background:var(--acid);padding:0 4px}
+#ld .m{color:#6a6a66}
+#ld .cur{background:#000}
+#ld .lbl{color:var(--mute)}
+#ld .bar{height:6px;background:#efefec;border:1px solid #000}#ld .bar i{height:100%;background:var(--acid)}
+#ld .pc{color:#000}#ld .pc small{color:var(--mute)}
+#bye{background:#fff;color:#000}#bye .p{background:var(--acid);color:#000;padding:0 4px}
+.err .ico{background:var(--acid);color:#000;border:1px solid #000}
+</style>
+</head>
+<body class="lock">
+<div id="ld" role="dialog" aria-label="Loading TAST OS" aria-live="polite">
+  <div class="top"><span>TAST OS 26.1 — Collection 01</span><span>Esc to skip</span></div>
+  <div class="ctr">
+    <div class="term" id="term"></div>
+    <div class="bot"><div><div class="lbl" id="ldl">Booting</div><div class="bar"><i id="ldb"></i></div></div><div class="pc" id="pc">000<small>%</small></div></div>
+  </div>
+  <div aria-hidden="true"></div>
+</div>
+
+<a class="sr" href="#shop">Skip to products</a>
+<div class="ann cap" aria-label="Announcements"><div><span>Concept store by Northcut Studio — no real orders or payments</span><span>Free shipping over €150 (concept)</span><span>Collection 01: Tools for play</span><span>Concept store by Northcut Studio — no real orders or payments</span><span>Free shipping over €150 (concept)</span><span>Collection 01: Tools for play</span></div></div>
+<header>
+  <div class="hd">
+    <nav aria-label="Main" class="cap"><a href="#shop">Shop</a><a href="#cats">Categories</a><a href="nordvek/">× NORDVEK</a><a href="#edit">Campaign</a><a href="#journal">Journal</a></nav>
+    <a class="logo disp" href="#top" aria-label="TAST home"><i aria-hidden="true"></i>TAST</a>
+    <div class="r cap"><button type="button" id="cartBtn" aria-controls="cart" aria-expanded="false">Bag (<span id="cnt">0</span>)</button></div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+  <div class="big disp" aria-hidden="true">TAST</div>
+  <div class="scan" aria-hidden="true"></div><div class="ret" aria-hidden="true"></div><div class="img" id="heroImg"></div>
+  <div class="hud" aria-hidden="true"><i></i><i></i><i></i><i></i><div class="tl"><span class="dot"></span>P1 // ready<br>Pad 01 · Carbon</div><div class="tr">Latency <b>1 ms</b><br>Polling <b>1000 Hz</b><br>Battery <b>30 h</b></div></div>
+  <div class="meta">
+    <div><p class="cap"><span class="chip">Collection 01</span> Tools for play</p><h1 id="h1" class="disp">Built for<br>the <span class="a">hands.</span></h1></div>
+    <div><p>Controllers, mechanical keyboards, consoles and single-board computers. Designed in monochrome, made to be used every day.</p><a class="btn" href="#shop">Shop the collection →</a></div>
+  </div>
+</section>
+
+<section class="sec" id="cats" aria-labelledby="cats-h">
+  <div class="sh"><h2 id="cats-h" class="disp">Categories</h2><p class="cap">05 categories</p></div>
+  <div class="cats" id="catGrid"></div>
+</section>
+
+<section class="sec" id="shop" aria-labelledby="shop-h" style="padding-top:0">
+  <div class="sh"><h2 id="shop-h" class="disp">Shop all</h2><p class="cap" id="count" aria-live="polite"></p></div>
+  <div class="tools">
+    <ul class="fl" id="filters" aria-label="Filter by category"></ul>
+    <label class="cap">Sort <select id="sort"><option value="feat">Featured</option><option value="lo">Price, low to high</option><option value="hi">Price, high to low</option><option value="az">Name, A–Z</option></select></label>
+  </div>
+  <ul class="grid" id="grid"></ul>
+</section>
+
+<section class="edit" id="edit" aria-labelledby="edit-h">
+  <div class="l" id="editImg"></div>
+  <div class="r">
+    <p class="cap">Campaign — Night Shift</p>
+    <div><h2 id="edit-h" class="disp">Type<br>after<br><em>dark.</em></h2><p>TAST 65 in Carbon: gasket-mounted, hot-swap, PBT keycaps with side-printed legends. Built for long sessions, quiet nights and clean desks.</p></div>
+    <button class="btn" type="button" data-open="kb65">View TAST 65 →</button>
+  </div>
+</section>
+
+<div class="mq2 disp" aria-hidden="true"><div><span>Play</span><span class="o">Build</span><span>Type</span><span class="o">Repeat</span><span>Play</span><span class="o">Build</span><span>Type</span><span class="o">Repeat</span></div></div>
+
+<section class="sec" id="journal" aria-labelledby="jr-h">
+  <div class="sh"><h2 id="jr-h" class="disp">Journal</h2><p class="cap">Notes from the desk</p></div>
+  <div class="jr" id="jr"></div>
+</section>
+
+<section class="sec nl" aria-labelledby="nl-h">
+  <h2 id="nl-h" class="disp">First to<br>the drop.</h2>
+  <div>
+    <p>Get a note when Collection 02 lands. One email per drop, nothing else.</p>
+    <form id="nl" novalidate><label class="sr" for="nlm">Email</label><input id="nlm" type="email" placeholder="Email address" autocomplete="email" required><button type="submit">Sign up →</button></form>
+    <p class="st" id="nls" role="status"></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="cols">
+    <div><p class="cap">Shop</p><ul><li>Controllers</li><li>Keyboards</li><li>Consoles</li><li>Single-board</li><li>Accessories</li></ul></div>
+    <div><p class="cap">Help</p><ul><li>Shipping</li><li>Returns</li><li>Warranty</li><li>Contact</li></ul></div>
+    <div><p class="cap">About</p><ul><li>Studio</li><li>Journal</li><li>Stockists</li></ul></div>
+    <div><p class="cap">Concept</p><ul><li>TAST is a fictional brand.</li><li>Store design and code by <a href="/">Northcut Studio</a>.</li><li>No real products, orders or payments.</li></ul></div>
+  </div>
+  <div class="huge disp" aria-hidden="true">TAST</div>
+  <div class="bt"><span>© 2026 TAST — concept</span><a href="/#portfolio">← Back to Northcut</a></div>
+</footer>
+
+<div id="scrim"></div>
+<aside id="cart" class="w9" aria-label="Shopping bag" aria-hidden="true">
+  <div class="tb"><span><i class="ic" aria-hidden="true"></i>bag</span><span class="tbb"><button type="button" tabindex="-1" aria-hidden="true">_</button><button type="button" id="cartClose" aria-label="Close bag">×</button></span></div>
+  <ul id="cartList"></ul>
+  <div class="f">
+    <div class="sum"><span>Subtotal</span><b id="sub">€0</b></div>
+    <button class="btn f" type="button" id="checkout">Checkout</button>
+    <p class="note" id="coNote">Concept store: checkout is disabled. No orders or payments are processed.</p>
+  </div>
+</aside>
+
+<dialog class="qv w9" id="qv" aria-labelledby="qvT">
+  <div class="tb"><span><i class="ic" aria-hidden="true"></i><span id="qvTB">Properties</span></span><span class="tbb"><button type="button" tabindex="-1" aria-hidden="true">_</button><button type="button" tabindex="-1" aria-hidden="true">□</button><button type="button" id="qvX" aria-label="Close">×</button></span></div>
+  <div class="w">
+    <div class="ph" id="qvPh"><div class="th" id="qvTh"></div></div>
+    <div class="d">
+      <p class="cap" id="qvC"></p>
+      <h2 class="disp" id="qvT"></h2>
+      <p class="pr" id="qvP"></p>
+      <p id="qvD"></p>
+      <div><p class="cap" style="margin:0 0 8px">Colour: <span id="qvCol"></span></p><div class="opts" id="qvO"></div></div>
+      <button class="btn f" type="button" id="qvAdd">Add to bag</button>
+      <dl id="qvS"></dl>
+      <p class="concept">Concept product. Specifications are illustrative.</p>
+    </div>
+  </div>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<nav id="task" aria-label="TAST OS dock">
+  <button type="button" class="os" id="osBtn" aria-label="Open command prompt"><i aria-hidden="true"></i><span>TAST OS</span></button>
+  <button type="button" class="pr" id="prBtn" aria-haspopup="dialog"><b>›</b><span id="prHint">search products or type a command</span><kbd>⌘K</kbd></button>
+  <div class="tray"><button type="button" id="ampTray" aria-label="Open TASTamp player"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>tastamp</button><span id="clock">12:00</span></div>
+</nav>
+<dialog id="cmd" class="w9" aria-label="Command prompt">
+  <div class="tb"><span><i class="ic" aria-hidden="true"></i>prompt</span><span class="tbb"><button type="button" id="cmdX" aria-label="Close">×</button></span></div>
+  <div class="in"><b aria-hidden="true">›</b><input id="cmdIn" type="text" role="combobox" aria-expanded="true" aria-controls="cmdList" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="try: pad, keyboard, play music, open bag"></div>
+  <ul id="cmdList" role="listbox" aria-label="Results"></ul>
+  <div class="ft"><span>↑↓ select</span><span>↵ run</span><span>esc close</span></div>
+</dialog>
+<section id="amp" class="w9" aria-label="TASTamp music player">
+  <div class="tb" id="ampBar"><span><i class="ic" aria-hidden="true"></i>tastamp</span><span class="tbb"><button type="button" id="ampMin" aria-label="Minimise player">–</button><button type="button" id="ampX" aria-label="Close player">×</button></span></div>
+  <div class="lcd">
+    <div class="row"><span id="ampTime">00:00</span><span>chip · 44.1 kHz</span></div>
+    <div class="tt" aria-live="off"><span id="ampTitle">1. TAST — Night Shift (chip mix)</span></div>
+    <canvas id="ampVis" width="276" height="40" aria-hidden="true"></canvas>
+  </div>
+  <div class="ctl">
+    <button type="button" class="bv" id="ampPrev" aria-label="Previous track">⏮</button>
+    <button type="button" class="bv" id="ampPlay" aria-label="Play">▶</button>
+    <button type="button" class="bv" id="ampStop" aria-label="Stop">■</button>
+    <button type="button" class="bv" id="ampNext" aria-label="Next track">⏭</button>
+    <label class="sr" for="ampVol">Volume</label><input id="ampVol" type="range" min="0" max="100" value="60">
+  </div>
+  <ul class="pl" id="ampPl"></ul>
+</section>
+<div id="bye" role="dialog" aria-label="Session ended" tabindex="-1"></div>
+<dialog class="err w9" id="err" aria-labelledby="errT">
+  <div class="tb"><span id="errT"><i class="ic" aria-hidden="true"></i>checkout</span><span class="tbb"><button type="button" id="errX" aria-label="Close">×</button></span></div>
+  <div class="bd"><span class="ico" aria-hidden="true">!</span><p style="margin:0">Checkout is disabled.<br><br>TAST is a concept store by Northcut Studio. No orders are placed and no payments are processed.</p></div>
+  <div class="ft"><button type="button" class="bv" id="errOk" style="min-width:76px">OK</button></div>
+</dialog>
+<script src="draw.js"></script>
+<script>
+(function(){
+var T=window.TAST,COL=T.COL,ACC=T.ACC,D=T.D,wrap=T.wrap,draw=T.draw;
+// ---------- data ----------
+var P=[
+ {id:'pad01',n:'TAST Pad 01',cat:'controllers',d:'pad',pr:89,c:['Carbon','Bone','Concrete'],tag:'New',ds:'A wireless controller with hall-effect sticks, a low-latency 2.4 GHz dongle and textured grips. Pairs with consoles, PC and the TAST Box.',sp:[['Connectivity','2.4 GHz, Bluetooth, USB-C'],['Sticks','Hall-effect'],['Battery','Up to 30 h'],['Weight','228 g']]},
+ {id:'pad01p',n:'TAST Pad 01 Pro',cat:'controllers',d:'pad',pr:139,c:['Carbon','Fog'],tag:'',ds:'Everything in Pad 01 plus two remappable back paddles, trigger stops and a charging dock in the box.',sp:[['Connectivity','2.4 GHz, Bluetooth, USB-C'],['Extras','Back paddles, trigger stops'],['Battery','Up to 32 h'],['In the box','Charging dock']]},
+ {id:'kb65',n:'TAST 65',cat:'keyboards',d:'kb',pr:169,c:['Carbon','Bone'],tag:'Campaign',ds:'A compact 65% mechanical keyboard: gasket-mounted, hot-swap sockets and PBT keycaps with side-printed legends.',sp:[['Layout','65%, 68 keys'],['Mount','Gasket'],['Switches','Hot-swap, 5-pin'],['Connectivity','USB-C, 2.4 GHz, Bluetooth']]},
+ {id:'kbtkl',n:'TAST TKL',cat:'keyboards',d:'kb',o:{tkl:1},pr:199,c:['Concrete','Carbon'],tag:'',ds:'Tenkeyless layout in a heavy aluminium case. Built for desks that need a little more room to work.',sp:[['Layout','TKL, 87 keys'],['Case','Aluminium'],['Switches','Hot-swap, 5-pin'],['Connectivity','USB-C']]},
+ {id:'box',n:'TAST Box',cat:'consoles',d:'box',pr:349,c:['Carbon','Bone'],tag:'New',ds:'A small-form-factor console for retro and indie libraries. Quiet, cool and small enough to disappear under a TV.',sp:[['Storage','256 GB'],['Output','4K HDMI'],['Ports','2× USB-A, USB-C, Ethernet'],['Size','18 × 14 × 4 cm']]},
+ {id:'pocket',n:'TAST Pocket',cat:'consoles',d:'pocket',pr:229,c:['Bone','Carbon','Concrete'],tag:'',ds:'A handheld with a bright 3.5" screen, a proper d-pad and a battery that outlasts a long train ride.',sp:[['Screen','3.5", 640 × 480'],['Battery','Up to 8 h'],['Storage','64 GB + microSD'],['Weight','198 g']]},
+ {id:'core',n:'TAST Core',cat:'single-board',d:'core',pr:79,c:['Carbon','Concrete'],tag:'',ds:'A credit-card-sized single-board computer with a 40-pin header, dual displays and gigabit Ethernet. For builders, tinkerers and home labs.',sp:[['CPU','Quad-core, 64-bit'],['Memory','4 GB / 8 GB'],['I/O','40-pin header, 2× micro-HDMI'],['Network','Gigabit Ethernet, Wi-Fi']]},
+ {id:'shell',n:'Core Shell',cat:'single-board',d:'shell',pr:29,c:['Carbon','Bone','Concrete'],tag:'',ds:'A ventilated enclosure for TAST Core, with passive cooling and access to every port.',sp:[['Material','Aluminium'],['Cooling','Passive'],['Fits','TAST Core'],['Mounting','VESA, wall']]},
+ {id:'caps',n:'Keycap Set 01',cat:'accessories',d:'caps',pr:59,c:['Bone','Carbon'],tag:'',ds:'Doubleshot PBT keycaps in a cherry-height profile. Covers 65%, TKL and full-size boards.',sp:[['Material','Doubleshot PBT'],['Profile','Cherry'],['Keys','142'],['Compatibility','MX-style stems']]},
+ {id:'cable',n:'Coiled Cable',cat:'accessories',d:'cable',pr:35,c:['Carbon','Bone'],tag:'',ds:'A braided, coiled USB-C cable with an aviator connector. Clean on the desk, easy to unplug.',sp:[['Length','1.5 m'],['Connectors','USB-C to USB-A/C'],['Sleeve','Braided'],['Coil','15 cm']]},
+ {id:'dock',n:'Pad Dock',cat:'accessories',d:'dock',pr:39,c:['Carbon','Fog'],tag:'',ds:'A weighted charging dock for Pad 01 and Pad 01 Pro. Magnetic contacts, no cables to plug in.',sp:[['Fits','Pad 01, Pad 01 Pro'],['Charging','Magnetic contacts'],['Input','USB-C'],['Weight','310 g']]}
+];
+var CATS=[['controllers','Controllers'],['keyboards','Keyboards'],['consoles','Consoles'],['single-board','Single-board'],['accessories','Accessories']];
+var byId={};P.forEach(function(p){byId[p.id]=p});
+var eur=function(n){return '€'+n.toFixed(0)};
+// ---------- TAST OS boot (terminal) ----------
+var ld=document.getElementById('ld'),term=document.getElementById('term'),ended=false,skip=false;
+function done(){if(ended)return;ended=true;ld.classList.add('out');document.body.classList.remove('lock');setTimeout(function(){ld.remove()},850);try{sessionStorage.setItem('tast-ld','1')}catch(e){}}
+var seen=false;try{seen=sessionStorage.getItem('tast-ld')==='1'}catch(e){}
+if(seen||matchMedia('(prefers-reduced-motion: reduce)').matches){ended=true;ld.remove();document.body.classList.remove('lock')}else{
+  var CMD=[['boot --collection 01',[['[ ok ]','kernel tast-core 26.1'],['[ ok ]','input: pad-01, pad-01-pro'],['[ ok ]','input: tast-65, tast-tkl'],['[ ok ]','display: box, pocket'],['[ ok ]','gpio: core, core-shell']]],['mount ./nordvek',[['[ ok ]','capsule tast × nordvek']]],['open store',[]]];
+  var pc=document.getElementById('pc'),bar=document.getElementById('ldb'),lbl=document.getElementById('ldl'),total=0,dn=0;
+  CMD.forEach(function(c){total+=c[0].length+c[1].length*4});
+  function prog(){var p=Math.min(100,Math.round(dn/total*100));pc.innerHTML=('00'+p).slice(-3)+'<small>%</small>';bar.style.width=p+'%'}
+  var ci=0;
+  function cmd(){if(skip)return;if(ci>=CMD.length){lbl.textContent='Ready';dn=total;prog();setTimeout(done,500);return}
+    var c=CMD[ci++],k=0,row=document.createElement('div');row.innerHTML='<span class="p">tast@os</span> <span class="m">~ %</span> <span class="t"></span><span class="cur"></span>';term.appendChild(row);var t=row.querySelector('.t');lbl.textContent=c[0];
+    (function type(){if(skip)return;if(k<c[0].length){t.textContent+=c[0][k++];dn++;prog();setTimeout(type,28+Math.random()*40)}else{row.querySelector('.cur').remove();out(c[1],0)}})();}
+  function out(lines,n){if(skip)return;if(n>=lines.length){setTimeout(cmd,180);return}var d=document.createElement('div');d.innerHTML='<span class="p">'+lines[n][0]+'</span> <span class="m">'+lines[n][1]+'</span>';term.appendChild(d);dn+=4;prog();setTimeout(function(){out(lines,n+1)},110)}
+  setTimeout(cmd,250);
+  function sk(){if(ended)return;skip=true;done()}
+  ld.addEventListener('click',sk);document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!ended)sk()});
+}
+// ---------- hero, cats, editorial, journal ----------
+document.getElementById('heroImg').innerHTML=wrap(D.pad('Carbon'),false).replace('viewBox="0 0 400 500"','viewBox="40 120 320 280"');
+document.getElementById('editImg').innerHTML=wrap(D.kb('Carbon',{tkl:0}),true);
+document.getElementById('catGrid').innerHTML=CATS.map(function(c){var p=P.filter(function(x){return x.cat===c[0]})[0];return '<button type="button" data-cat="'+c[0]+'"><span class="cap">'+P.filter(function(x){return x.cat===c[0]}).length+' products</span>'+draw(p,p.c[0])+'<b class="disp">'+c[1]+'</b></button>'}).join('');
+var J=[['core','Concrete','Build log','A home media server on TAST Core','Twenty minutes, one Core Shell and a spare drive. What we installed and what we would skip.'],['kb65','Bone','Guide','Gasket mount, explained','Why a softer typing feel comes from what is under the plate, not the switches.'],['pocket','Carbon','Field notes','Two weeks with Pocket','Train rides, waiting rooms and one very long queue. Notes on battery and buttons.']];
+document.getElementById('jr').innerHTML=J.map(function(j){var p=byId[j[0]];return '<article><div class="ph">'+draw(p,j[1],true).replace('slice','slice')+'</div><p class="cap">'+j[2]+'</p><h3>'+j[3]+'</h3><p>'+j[4]+'</p></article>'}).join('');
+// ---------- shop ----------
+var grid=document.getElementById('grid'),cur='all',sort='feat';
+var fl=document.getElementById('filters');
+fl.innerHTML=[['all','All']].concat(CATS).map(function(c){return '<li><button type="button" data-f="'+c[0]+'" aria-pressed="'+(c[0]==='all')+'">'+c[1]+'</button></li>'}).join('');
+function render(){var list=P.filter(function(p){return cur==='all'||p.cat===cur}).slice();
+  if(sort==='lo')list.sort(function(a,b){return a.pr-b.pr});if(sort==='hi')list.sort(function(a,b){return b.pr-a.pr});if(sort==='az')list.sort(function(a,b){return a.n.localeCompare(b.n)});
+  grid.innerHTML=list.map(function(p){return '<li><button class="card" type="button" data-open="'+p.id+'" aria-label="'+p.n+', '+eur(p.pr)+'"><div class="ph">'+draw(p,p.c[0]).replace('<svg','<svg class="a"')+draw(p,p.c[1]||p.c[0],true,'#f4f4f2').replace('<svg','<svg class="b"')+(p.tag?'<span class="tg cap">'+p.tag+'</span>':'')+'</div><div class="in"><span>'+p.n+'</span><span>'+eur(p.pr)+'</span></div><div class="sw">'+p.c.map(function(c){return '<i style="background:'+COL[c]+'" title="'+c+'"></i>'}).join('')+'</div></button></li>'}).join('');
+  document.getElementById('count').textContent=list.length+' products';}
+fl.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;setF(b.dataset.f)});
+function setF(f){cur=f;fl.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.f===f)});render()}
+document.getElementById('sort').onchange=function(){sort=this.value;render()};
+document.getElementById('catGrid').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;setF(b.dataset.cat);document.getElementById('shop').scrollIntoView()});
+render();
+// ---------- quick view ----------
+var qv=document.getElementById('qv'),qp,qc,qa;
+function openQ(id){qp=byId[id];qc=qp.c[0];qa=false;
+  document.getElementById('qvC').textContent=CATS.filter(function(c){return c[0]===qp.cat})[0][1];
+  document.getElementById('qvT').textContent=qp.n;document.getElementById('qvTB').textContent=qp.id+'.info';document.getElementById('qvP').textContent=eur(qp.pr);document.getElementById('qvD').textContent=qp.ds;
+  document.getElementById('qvS').innerHTML=qp.sp.map(function(s){return '<div><dt>'+s[0]+'</dt><dd style="margin:0">'+s[1]+'</dd></div>'}).join('');
+  paintQ();qv.showModal();}
+function paintQ(){var ph=document.getElementById('qvPh');ph.querySelectorAll(':scope>svg').forEach(function(s){s.remove()});ph.insertAdjacentHTML('afterbegin',draw(qp,qc,qa));
+  document.getElementById('qvTh').innerHTML=[false,true].map(function(a,i){return '<button type="button" aria-label="View '+(i+1)+'" aria-pressed="'+(a===qa)+'" data-a="'+(a?1:0)+'">'+draw(qp,qc,a)+'</button>'}).join('');
+  document.getElementById('qvCol').textContent=qc;
+  document.getElementById('qvO').innerHTML=qp.c.map(function(c){return '<button type="button" data-c="'+c+'" aria-pressed="'+(c===qc)+'"><i style="background:'+COL[c]+'"></i>'+c+'</button>'}).join('');}
+document.getElementById('qvTh').addEventListener('click',function(e){var b=e.target.closest('button');if(b){qa=b.dataset.a==='1';paintQ()}});
+document.getElementById('qvO').addEventListener('click',function(e){var b=e.target.closest('button');if(b){qc=b.dataset.c;paintQ()}});
+document.getElementById('qvX').onclick=function(){qv.close()};
+qv.addEventListener('click',function(e){if(e.target===qv)qv.close()});
+document.addEventListener('click',function(e){var b=e.target.closest('[data-open]');if(b)openQ(b.dataset.open)});
+document.getElementById('qvAdd').onclick=function(){add(qp.id,qc);qv.close();openCart()};
+// ---------- cart (in-memory, no checkout) ----------
+var bag=[];try{bag=JSON.parse(sessionStorage.getItem('tast-bag')||'[]')}catch(e){bag=[]}
+function save(){try{sessionStorage.setItem('tast-bag',JSON.stringify(bag))}catch(e){}}
+function add(id,c){var it=bag.filter(function(x){return x.id===id&&x.c===c})[0];if(it)it.q++;else bag.push({id:id,c:c,q:1});save();paintCart();toast(byId[id].n+' ('+c+') added to bag')}
+function paintCart(){var n=0,s=0,ul=document.getElementById('cartList');
+  bag.forEach(function(x){n+=x.q;s+=x.q*byId[x.id].pr});
+  ul.innerHTML=bag.length?bag.map(function(x,i){var p=byId[x.id];return '<li><div class="t">'+draw(p,x.c)+'</div><div><b style="font-weight:500;text-transform:uppercase">'+p.n+'</b><div style="color:var(--mute);font-size:13px">'+x.c+'</div><div class="q"><button type="button" data-d="'+i+'" aria-label="Decrease quantity">−</button><span>'+x.q+'</span><button type="button" data-i="'+i+'" aria-label="Increase quantity">+</button></div></div><div style="text-align:right">'+eur(p.pr*x.q)+'<br><button class="rm" type="button" data-r="'+i+'">Remove</button></div></li>'}).join(''):'<li class="empty" style="display:block;border:0">Your bag is empty.</li>';
+  document.getElementById('cnt').textContent=n;document.getElementById('sub').textContent=eur(s);}
+document.getElementById('cartList').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+  if(b.dataset.i)bag[+b.dataset.i].q++;if(b.dataset.d){var i=+b.dataset.d;if(--bag[i].q<1)bag.splice(i,1)}if(b.dataset.r)bag.splice(+b.dataset.r,1);save();paintCart()});
+var cart=document.getElementById('cart'),scrim=document.getElementById('scrim'),cb=document.getElementById('cartBtn');
+function openCart(){cart.classList.add('open');scrim.classList.add('on');cart.setAttribute('aria-hidden','false');cb.setAttribute('aria-expanded','true');document.getElementById('cartClose').focus()}
+function closeCart(){cart.classList.remove('open');scrim.classList.remove('on');cart.setAttribute('aria-hidden','true');cb.setAttribute('aria-expanded','false');cb.focus()}
+cb.onclick=openCart;document.getElementById('cartClose').onclick=closeCart;scrim.onclick=closeCart;
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&cart.classList.contains('open'))closeCart()});
+var err=document.getElementById('err');document.getElementById('checkout').onclick=function(){err.showModal();document.getElementById('errOk').focus()};document.getElementById('errOk').onclick=document.getElementById('errX').onclick=function(){err.close()};
+paintCart();
+var tt;function toast(m){var t=document.getElementById('toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){t.classList.remove('on')},2600)}
+// ---------- newsletter (concept, nothing sent) ----------
+document.getElementById('nl').addEventListener('submit',function(e){e.preventDefault();var i=document.getElementById('nlm'),s=document.getElementById('nls');
+  if(!i.checkValidity()){s.textContent='Please enter a valid email address.';i.focus();return}
+  s.textContent='This is a concept store, so nothing was sent or saved. Thanks for testing it.';i.value='';});
+// ---------- TAST OS: dock, command prompt, clock, shutdown ----------
+function clock(){var d=new Date();document.getElementById('clock').textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)}clock();setInterval(clock,20000);
+var bye=document.getElementById('bye');
+function shutdown(){amp.stop();bye.innerHTML='<div><span class="p">tast@os</span> ~ % shutdown --now\n[ ok ] bag saved for this session\n[ ok ] session ended\n\nclick anywhere to reboot_</div>';bye.classList.add('on');bye.focus()}
+bye.onclick=function(){bye.classList.remove('on');try{sessionStorage.removeItem('tast-ld')}catch(e){}location.reload()};
+var CATN={};CATS.forEach(function(c){CATN[c[0]]=c[1]});
+var COMMANDS=[
+ ['open bag','bag cart koszyk',function(){openCart()}],
+ ['play music','tastamp music muzyka play',function(){amp.show();amp.play()}],
+ ['pause music','stop pause music',function(){amp.stop()}],
+ ['go controllers','pad kontroler',function(){go('controllers')}],
+ ['go keyboards','keyboard klawiatura',function(){go('keyboards')}],
+ ['go consoles','console konsola',function(){go('consoles')}],
+ ['go single-board','raspberry pi board core',function(){go('single-board')}],
+ ['go accessories','accessories akcesoria cable caps',function(){go('accessories')}],
+ ['open tast × nordvek','nordvek collab kolaboracja',function(){location.href='nordvek/'}],
+ ['sort price low','sort cheap',function(){document.getElementById('sort').value='lo';sort='lo';render();go(cur)}],
+ ['back to northcut','northcut home',function(){location.href='/#portfolio'}],
+ ['shutdown','shut down exit off',function(){shutdown()}]];
+function go(c){setF(c);document.getElementById('shop').scrollIntoView()}
+var cmdD=document.getElementById('cmd'),cin=document.getElementById('cmdIn'),cl=document.getElementById('cmdList'),res=[],sel=0;
+function search(){var q=cin.value.trim().toLowerCase(),out=[];
+  P.forEach(function(p){var h=(p.n+' '+p.cat+' '+p.c.join(' ')).toLowerCase();if(!q||h.indexOf(q)>-1)out.push({g:'Products',t:p.n,r:eur(p.pr),f:function(){openQ(p.id)}})});
+  COMMANDS.forEach(function(c){var h=(c[0]+' '+c[1]).toLowerCase();if(!q||h.indexOf(q)>-1)out.push({g:'Commands',t:c[0],r:'↵',f:c[2]})});
+  if(!q)out=out.filter(function(o,i){return o.g==='Commands'||i<4});
+  res=out;sel=0;paint();}
+function paint(){var h='',g='';if(!res.length){cl.innerHTML='<li class="empty">no match. try “help” or a product name.</li>';cin.removeAttribute('aria-activedescendant');return}
+  res.forEach(function(r,i){if(r.g!==g){g=r.g;h+='<li class="h" role="presentation">'+g+'</li>'}h+='<li role="option" id="co'+i+'" data-i="'+i+'" aria-selected="'+(i===sel)+'"><span>'+r.t+'</span><span>'+r.r+'</span></li>'});
+  cl.innerHTML=h;cin.setAttribute('aria-activedescendant','co'+sel);var a=document.getElementById('co'+sel);if(a)a.scrollIntoView({block:'nearest'})}
+function run(i){var r=res[i];if(!r)return;cmdD.close();r.f()}
+function openCmd(){cin.value='';search();cmdD.showModal();cin.focus()}
+cin.addEventListener('input',search);
+cin.addEventListener('keydown',function(e){if(e.key==='ArrowDown'){e.preventDefault();sel=Math.min(res.length-1,sel+1);paint()}else if(e.key==='ArrowUp'){e.preventDefault();sel=Math.max(0,sel-1);paint()}else if(e.key==='Enter'){e.preventDefault();run(sel)}});
+cl.addEventListener('click',function(e){var li=e.target.closest('[data-i]');if(li)run(+li.dataset.i)});
+cl.addEventListener('mousemove',function(e){var li=e.target.closest('[data-i]');if(li&&+li.dataset.i!==sel){sel=+li.dataset.i;paint()}});
+document.getElementById('cmdX').onclick=function(){cmdD.close()};cmdD.addEventListener('click',function(e){if(e.target===cmdD)cmdD.close()});
+document.getElementById('prBtn').onclick=openCmd;document.getElementById('osBtn').onclick=openCmd;
+document.addEventListener('keydown',function(e){var t=e.target.tagName;if(((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k')||(e.key==='/'&&t!=='INPUT'&&t!=='TEXTAREA'&&t!=='SELECT')){if(!ended)return;e.preventDefault();if(!cmdD.open)openCmd()}});
+var hints=['search products or type a command','try: play music','try: keyboard','try: open bag','try: raspberry','try: shutdown'],hi=0;
+setInterval(function(){hi=(hi+1)%hints.length;document.getElementById('prHint').textContent=hints[hi]},3200);
+// ---------- TASTamp: tiny chiptune player (Web Audio, starts only on click) ----------
+var amp=(function(){
+  var el=document.getElementById('amp'),cv=document.getElementById('ampVis'),cx=cv.getContext('2d'),ac,master,an,timer,step=0,next=0,cur=0,playing=false,t0=0,raf,task=document.getElementById('task');
+  var TR=[
+   {t:'TAST — Night Shift (chip mix)',bpm:118,b:[45,0,45,0,52,0,45,0,43,0,43,0,50,0,43,0,41,0,41,0,48,0,41,0,43,0,43,0,50,0,47,0],l:[69,0,72,0,76,74,72,0,67,0,71,0,74,72,71,0,65,0,69,0,72,71,69,0,67,0,71,74,79,0,76,0]},
+   {t:'TAST — Boot Sequence',bpm:132,b:[48,0,0,48,0,0,48,0,45,0,0,45,0,0,45,0,41,0,0,41,0,0,41,0,43,0,0,43,0,0,47,0],l:[72,76,79,84,79,76,72,76,69,72,76,81,76,72,69,72,65,69,72,77,72,69,65,69,67,71,74,79,74,71,67,71]},
+   {t:'NORDVEK — Field Desk',bpm:104,b:[38,0,0,0,45,0,0,0,41,0,0,0,43,0,0,0,38,0,0,0,45,0,0,0,46,0,0,0,45,0,0,0],l:[62,0,65,0,69,0,0,67,65,0,64,0,62,0,0,0,62,0,65,0,69,0,72,0,70,0,69,0,67,0,0,0]}];
+  var pl=document.getElementById('ampPl');
+  pl.innerHTML=TR.map(function(t,i){return '<li><button type="button" data-t="'+i+'" aria-current="'+(i===0)+'">0'+(i+1)+'  '+t.t+'</button></li>'}).join('');
+  function hz(n){return 440*Math.pow(2,(n-69)/12)}
+  function tone(n,t,d,type,g){var o=ac.createOscillator(),v=ac.createGain();o.type=type;o.frequency.value=hz(n);v.gain.setValueAtTime(g,t);v.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(v);v.connect(master);o.start(t);o.stop(t+d+.02)}
+  var nb;function hat(t){if(!nb){nb=ac.createBuffer(1,ac.sampleRate*.05,ac.sampleRate);var d=nb.getChannelData(0);for(var i=0;i<d.length;i++)d[i]=Math.random()*2-1}var s=ac.createBufferSource(),v=ac.createGain(),f=ac.createBiquadFilter();f.type='highpass';f.frequency.value=6000;s.buffer=nb;v.gain.setValueAtTime(.05,t);v.gain.exponentialRampToValueAtTime(.0001,t+.04);s.connect(f);f.connect(v);v.connect(master);s.start(t)}
+  function sched(){var tr=TR[cur],sp=60/tr.bpm/4;while(next<ac.currentTime+.12){var i=step%32;if(tr.b[i])tone(tr.b[i],next,sp*1.8,'triangle',.22);if(tr.l[i])tone(tr.l[i],next,sp*.9,'square',.05);if(i%2===1)hat(next);next+=sp;step++}}
+  function vis(){var d=new Uint8Array(an.frequencyBinCount);an.getByteFrequencyData(d);cx.clearRect(0,0,cv.width,cv.height);var n=24,w=cv.width/n;for(var i=0;i<n;i++){var v=Math.max(2,d[i*2]/255*cv.height);cx.fillStyle=v>cv.height*.8?'#c8ff3d':'#0b0b0b';cx.fillRect(i*w,cv.height-v,w-3,v)}
+    var s=Math.floor(ac.currentTime-t0);document.getElementById('ampTime').textContent=('0'+Math.floor(s/60)).slice(-2)+':'+('0'+s%60).slice(-2);raf=requestAnimationFrame(vis)}
+  function play(){if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();master=ac.createGain();an=ac.createAnalyser();an.fftSize=128;master.connect(an);an.connect(ac.destination)}
+    ac.resume();master.gain.value=document.getElementById('ampVol').value/100*.8;if(playing)return;playing=true;step=0;next=ac.currentTime+.05;t0=ac.currentTime;timer=setInterval(sched,25);vis();task.classList.add('playing');
+    var b=document.getElementById('ampPlay');b.textContent='❚❚';b.setAttribute('aria-label','Pause');b.classList.add('dn')}
+  function pause(){if(!playing)return;playing=false;clearInterval(timer);cancelAnimationFrame(raf);task.classList.remove('playing');var b=document.getElementById('ampPlay');b.textContent='▶';b.setAttribute('aria-label','Play');b.classList.remove('dn')}
+  function stop(){pause();cx.clearRect(0,0,cv.width,cv.height);document.getElementById('ampTime').textContent='00:00'}
+  function selT(i){var was=playing;stop();cur=(i+TR.length)%TR.length;document.getElementById('ampTitle').textContent=(cur+1)+'. '+TR[cur].t;pl.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-current',+b.dataset.t===cur)});if(was)play()}
+  document.getElementById('ampPlay').onclick=function(){playing?pause():play()};
+  document.getElementById('ampStop').onclick=stop;
+  document.getElementById('ampNext').onclick=function(){selT(cur+1)};document.getElementById('ampPrev').onclick=function(){selT(cur-1)};
+  pl.addEventListener('click',function(e){var b=e.target.closest('button');if(b){selT(+b.dataset.t);play()}});
+  document.getElementById('ampVol').oninput=function(){if(master)master.gain.value=this.value/100*.8};
+  function show(){el.classList.add('on');document.getElementById('ampPlay').focus()}
+  document.getElementById('ampTray').onclick=function(){el.classList.contains('on')?el.classList.remove('on'):show()};
+  document.getElementById('ampMin').onclick=function(){el.classList.remove('on');document.getElementById('ampTray').focus()};
+  document.getElementById('ampX').onclick=function(){stop();el.classList.remove('on');document.getElementById('ampTray').focus()};
+  var bar=document.getElementById('ampBar');bar.addEventListener('pointerdown',function(e){if(e.target.closest('button'))return;var r=el.getBoundingClientRect(),dx=e.clientX-r.left,dy=e.clientY-r.top;bar.setPointerCapture(e.pointerId);
+    function mv(ev){el.style.left=Math.max(0,Math.min(innerWidth-r.width,ev.clientX-dx))+'px';el.style.top=Math.max(0,Math.min(innerHeight-60,ev.clientY-dy))+'px';el.style.bottom='auto'}
+    function up(){bar.removeEventListener('pointermove',mv);bar.removeEventListener('pointerup',up)}bar.addEventListener('pointermove',mv);bar.addEventListener('pointerup',up)});
+  return {stop:stop,play:play,show:show};
+})();
+// ---------- reveal ----------
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:0,rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.rv').forEach(function(el){io.observe(el)})}else document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')});
+})();
+</script>
+</body>
+</html>
