@@ -18,35 +18,65 @@ We design and build exceptional websites for ambitious businesses, combining pre
 
 Selected work
 
-## Built for real industries.
+## Selected work.
 
-Concept projects for fictional brands, designed and built by Northcut to show how we approach each industry. Client projects are labelled separately in our [full portfolio](https://northcut.io/work/).
+Stores, websites and visual identities we have designed and built. Every project is labelled honestly: concept, prototype or client work.
+
+[Concept project
+
+### TAST
+
+E-commerce store](https://northcut.io/portfolio/tast/)[Concept project
+
+### Brzask
+
+One-page website for a kombucha](https://northcut.io/en/portfolio/brzask/)[Prototype
+
+### Szkółka Lubocześnica
+
+E-commerce prototype](https://northcut.io/en/portfolio/szkolka/)[Concept project
+
+### Pier
+
+Website with a booking demo](https://northcut.io/portfolio/pier/)[Client project
+
+### NIDOBOX
+
+Graphics and motion](https://northcut.io/en/portfolio/nidobox/)[Own project
+
+### Northcut Studio
+
+Website and identity](https://northcut.io/en/portfolio/northcut/)
+
+### Websites by industry
+
+Concept websites for fictional brands, showing how we approach each industry. Each has a case study and a live demo.
 
 [Concept project
 
 ### Architecture & Construction
 
-Web design · Development](https://northcut.io/work/halden-studio/)[Concept project
+Halden Studio](https://northcut.io/work/halden-studio/)[Concept project
 
 ### Automotive
 
-Web design · Branding](https://northcut.io/work/crossline-motors/)[Concept project
+Crossline Motors](https://northcut.io/work/crossline-motors/)[Concept project
 
 ### Real Estate
 
-Web design · Development](https://northcut.io/work/marlow-keys/)[Concept project
+Marlow & Keys](https://northcut.io/work/marlow-keys/)[Concept project
 
 ### Healthcare & Beauty
 
-Web design · Visual identity](https://northcut.io/work/solace-clinic/)[Concept project
+Solace Clinic](https://northcut.io/work/solace-clinic/)[Concept project
 
 ### Furniture & Interiors
 
-Web design · Art direction](https://northcut.io/work/oak-and-fold/)[Concept project
+Oak & Fold](https://northcut.io/work/oak-and-fold/)[Concept project
 
 ### Self-Storage & Services
 
-Web design · Digital experience](https://northcut.io/work/boxyard-storage/)
+Boxyard Storage](https://northcut.io/work/boxyard-storage/)
 
 [All work ↗](https://northcut.io/work/)
 
@@ -165,6 +195,8 @@ Pricing
 
 ## Clear starting prices.
 
+Show prices in
+
 Starter
 
 From £599
@@ -227,7 +259,7 @@ From £49/month
 
 [Get a quote ↗](https://northcut.io/contact/?package=website-care)
 
-Online shops start from £1,195 and, like custom functionality, are quoted individually. Brand identity from £249. Prices are starting prices for the scope listed; you always get a fixed quote before work starts. Payment: 50% upfront, 50% on completion. Hosting, domain and third-party subscriptions are paid by you directly. Currency conversions are rounded and indicative.
+Online shops start from £1,195 and, like custom functionality, are quoted individually. Brand identity from £249. Prices are starting prices for the scope listed; you always get a fixed quote before work starts. Payment: 50% upfront, 50% on completion. Hosting, domain and third-party subscriptions are paid by you directly. Prices in GBP, USD and EUR are set separately for each market.
 
 [Full pricing ↗](https://northcut.io/pricing/)
 
@@ -314,7 +346,7 @@ Hosting and the domain are registered in your name. Website Care plans from £49
 
 Do you work with international clients?
 
-Yes. We work remotely with businesses in the UK, the US and Europe. Prices can be shown in GBP, USD, EUR and PLN.
+Yes. We work remotely with businesses in the UK, the US and Europe. Prices are shown in GBP, USD and EUR.
 
 How does payment work?
 

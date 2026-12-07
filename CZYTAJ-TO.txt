@@ -114,3 +114,12 @@ Do uzupełnienia przed publikacją
 2. Rezerwacja rozmowy (Calendly): po wpisaniu linku w CALENDLY w site2.py pojawi się przycisk „Book a call”.
 3. About: dodaj zdjęcie i link do LinkedIn (LINKEDIN w site2.py). Sekcja referencji klientów zostanie dodana, gdy będą prawdziwe opinie.
 4. Przy wgrywaniu: plik index.html w katalogu głównym zastępuje starą polską stronę główną, która jest teraz w folderze pl/.
+
+AKTUALIZACJA 7.12 (wersja 2.1) — POPRAWKI PO PRZEGLĄDZIE
+- Identyfikacja jak w zatwierdzonym stylu: białe tło, czarne elementy, wordmark „northcut” bez kropki, bez czerwonych akcentów.
+- Prawdziwe realizacje na wierzchu: TAST, Brzask, Szkółka Lubocześnica, Pier, NIDOBOX i Northcut w hero i jako pierwsze w „Selected work”.
+  Koncepty branżowe są niżej jako „Websites by industry”.
+- Strona EN: ceny tylko w GBP, USD i EUR, z widocznym przełącznikiem „Show prices in”. Polska przeglądarka nie przełącza już EN na złotówki.
+- Nowa strona PL w tym samym układzie: /pl/, /pl/uslugi/, /pl/cennik/ (polski cennik w PLN), /pl/realizacje/, /pl/o-nas/, /pl/kontakt/, /pl/analiza-strony/.
+  Przełącznik EN/PL prowadzi do odpowiadającej podstrony. /strony-internetowe/ przekierowuje na /pl/uslugi/.
+- Podglądy firm pod losowymi adresami /p/<kod>/ (mapa kodów w osobnym pliku, nie wgrywać do repozytorium).

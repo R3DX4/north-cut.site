@@ -13,20 +13,22 @@
   if (hd) addEventListener('scroll', function () { hd.classList.toggle('sc', scrollY > 8); }, { passive: true });
   if (mb && nv) mb.addEventListener('click', function () { var o = nv.classList.toggle('op'); mb.setAttribute('aria-expanded', o); });
 
-  /* currency */
-  var cur = null;
-  try { cur = localStorage.getItem('nc-cur'); } catch (e) {}
-  if (!cur) {
-    var L = (navigator.language || '').toLowerCase();
-    cur = /^pl/.test(L) ? 'pln' : /-us$|^en-us/.test(L) ? 'usd' : /^(de|fr|es|it|nl|pt|ie)|-(ie|de|fr|es|it|nl|at|be|fi|pt)$/.test(L) ? 'eur' : 'gbp';
+  /* currency (EN pages only: GBP / USD / EUR; the Polish site has its own PLN price list) */
+  if (d.querySelector('.cur')) {
+    var cur = null;
+    try { cur = localStorage.getItem('nc-cur'); } catch (e) {}
+    if (cur !== 'gbp' && cur !== 'usd' && cur !== 'eur') {
+      var L = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).join(',').toLowerCase();
+      cur = /en-us|en-ca/.test(L) ? 'usd' : /(^|,)(de|fr|es|it|nl|pt|fi|el|sk|sl|et|lv|lt)|en-ie/.test(L) ? 'eur' : 'gbp';
+    }
+    var setCur = function (c) {
+      h.setAttribute('data-cur', c);
+      d.querySelectorAll('.cur button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-c') === c); });
+      try { localStorage.setItem('nc-cur', c); } catch (e) {}
+    };
+    setCur(cur);
+    d.querySelectorAll('.cur button').forEach(function (b) { b.addEventListener('click', function () { setCur(b.getAttribute('data-c')); }); });
   }
-  function setCur(c) {
-    h.setAttribute('data-cur', c);
-    d.querySelectorAll('.cur button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-c') === c); });
-    try { localStorage.setItem('nc-cur', c); } catch (e) {}
-  }
-  setCur(cur);
-  d.querySelectorAll('.cur button').forEach(function (b) { b.addEventListener('click', function () { setCur(b.getAttribute('data-c')); }); });
 
   /* before / after */
   d.querySelectorAll('.ba input').forEach(function (r) {
@@ -36,7 +38,15 @@
   });
 
   /* forms */
-  var T = {
+  var PL = (h.lang || '').slice(0, 2) === 'pl';
+  var T = PL ? {
+    sending: 'Wysyłamy…',
+    ok: 'Dziękujemy. Wiadomość dotarła do nas, odpowiemy na podany adres e-mail.',
+    fail: 'Nie udało się wysłać wiadomości. Spróbuj ponownie albo napisz bezpośrednio na hello@northcut.io.',
+    mail: 'Otworzyliśmy Twój program pocztowy z gotową wiadomością. Dotrze do nas dopiero po kliknięciu „Wyślij” w programie pocztowym. Jeśli nic się nie otworzyło, napisz na hello@northcut.io.',
+    invalid: 'Uzupełnij wymagane pola: ', email: 'Podaj poprawny adres e-mail.', url: 'Podaj pełny adres strony, zaczynając od https://',
+    fast: 'Coś poszło nie tak. Odczekaj chwilę i wyślij formularz ponownie.'
+  } : {
     sending: 'Sending…',
     ok: 'Thank you. Your message has reached us and we will reply to the email address you provided.',
     fail: 'Your message could not be sent. Please try again or write directly to hello@northcut.io.',

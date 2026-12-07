@@ -1,6 +1,6 @@
 ---
-title: "Work: websites and creative projects | Northcut Studio"
-description: "Concept websites for six industries, plus e-commerce prototypes, brand identities and visual content. Concept and client projects are clearly labelled."
+title: "Work: websites, stores and brands | Northcut Studio"
+description: "E-commerce stores, websites, concept websites for six industries, brand identities and visual content. Concept and client projects are clearly labelled."
 url: https://northcut.io/work/
 language: en
 updated: 2026-12-07
@@ -12,7 +12,35 @@ Work
 
 # Selected work.
 
-We label every project honestly: **Concept project** for work we created for fictional brands, **Client project** for commercial work.
+We label every project honestly: **Concept project** for work we created for fictional brands, **Prototype** for working prototypes and **Client project** for commercial work.
+
+## Websites & stores
+
+[Concept project
+
+### TAST
+
+E-commerce store](https://northcut.io/portfolio/tast/)[Concept project
+
+### Brzask
+
+One-page website for a kombucha](https://northcut.io/en/portfolio/brzask/)[Prototype
+
+### Szkółka Lubocześnica
+
+E-commerce prototype](https://northcut.io/en/portfolio/szkolka/)[Concept project
+
+### Pier
+
+Website with a booking demo](https://northcut.io/portfolio/pier/)[Client project
+
+### NIDOBOX
+
+Graphics and motion](https://northcut.io/en/portfolio/nidobox/)[Own project
+
+### Northcut Studio
+
+Website and identity](https://northcut.io/en/portfolio/northcut/)
 
 ## Websites by industry
 
@@ -44,25 +72,9 @@ Web design · Art direction](https://northcut.io/work/oak-and-fold/)[Concept pro
 
 Web design · Digital experience](https://northcut.io/work/boxyard-storage/)
 
-## More web, brand & creative work
+## Brand & creative
 
-[Client project
-
-### NIDOBOX
-
-Graphics and motion](https://northcut.io/en/portfolio/nidobox/)[Concept project
-
-### TAST
-
-E-commerce concept](https://northcut.io/portfolio/tast/)[Prototype
-
-### Szkółka Lubocześnica
-
-E-commerce prototype](https://northcut.io/en/portfolio/szkolka/)[Concept project
-
-### Brzask
-
-One-page website](https://northcut.io/en/portfolio/brzask/)[Concept project
+[Concept project
 
 ### FORMA
 

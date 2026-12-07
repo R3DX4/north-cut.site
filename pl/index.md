@@ -1,385 +1,366 @@
-<!-- Markdown version of https://northcut.io/ for AI assistants and LLM tools. lang=pl -->
-> Northcut to niezależne studio kreatywne i technologiczne. Projektujemy marki, budujemy strony internetowe z indywidualnym kodem i tworzymy materiały wizualne dla firm na całym świecie.
+---
+title: "Northcut Studio: strony internetowe i studio kreatywne"
+description: "Niezależne studio projektowania stron i treści wizualnych. Strony firmowe, modernizacje, landing page i sklepy internetowe. Strony od 2 990 zł."
+url: https://northcut.io/pl/
+language: pl
+updated: 2026-12-07
+---
 
-Source: https://northcut.io/
+Niezależne studio stron internetowych i treści wizualnych
 
-# Prosto do celu.
+# Twoja firma zasługuje na lepszą stronę.
 
-Northcut to niezależne studio kreatywne i technologiczne. Projektujemy marki, budujemy strony internetowe z indywidualnym kodem i tworzymy materiały wizualne dla firm na całym świecie.
+Projektujemy i budujemy dopracowane strony dla ambitnych firm. Łączymy dobry design, nowoczesną technologię i nastawienie na realne efekty dla biznesu.
 
-Realizujemy projekty zdalnie, dla klientów z całego świata.
+[Rozpocznij projekt ↗](https://northcut.io/pl/kontakt/)[Zobacz realizacje](#portfolio)
 
-[Rozpocznij projekt](https://northcut.io/#kontakt)[Zobacz realizacje](https://northcut.io/#portfolio)
+**Polska · UK · USA**Projektowanie i wdrażanie stronStrony od 2 990 zł
 
-## Co robimy
+Realizacje
 
-01 · Web Design & Development
+## Wybrane prace.
 
-### Strony internetowe
+Sklepy, strony i identyfikacje, które zaprojektowaliśmy i zbudowaliśmy. Każdy projekt jest uczciwie opisany: koncept, prototyp albo praca dla klienta.
 
-Projektujemy i wdrażamy strony z indywidualnym kodem źródłowym, dopasowane do Twojego biznesu, a nie do ograniczeń gotowego kreatora.
+[Projekt koncepcyjny
 
-- Landing pages i strony firmowe
-- Strony dla deweloperów i agencji nieruchomości
-- Katalogi produktowe i prezentacje inwestycji
-- Sklepy internetowe z dobranym systemem sprzedażowym
-- Indywidualne interfejsy i rozwiązania internetowe
-- Responsywność, wydajność i techniczne SEO
-- Formularze, Google Analytics i Search Console
-- Domena, hosting i certyfikat SSL
-- Przekazanie kodu źródłowego i dokumentacji
+### TAST
 
-Custom-coded. Built for performance. Designed around your business.
+Sklep e-commerce](https://northcut.io/portfolio/tast/)[Projekt koncepcyjny
 
-[Pełna oferta stron →](https://northcut.io/strony-internetowe/)
+### Brzask
 
-02 · Brand Identity
+Strona one-page kombuchy](https://northcut.io/portfolio/brzask/)[Prototyp
 
-### Identyfikacja wizualna
+### Szkółka Lubocześnica
 
-Kompletna identyfikacja dla nowych i istniejących firm, spisana tak, żeby zespół mógł z niej korzystać samodzielnie.
+Prototyp sklepu](https://northcut.io/portfolio/szkolka/)[Projekt koncepcyjny
 
-- Projekt logo
-- System identyfikacji wizualnej
-- Kolorystyka i typografia
-- Brand book
-- Kierunek artystyczny
-- Rebranding
-- Materiały firmowe i szablony graficzne
-- Spójność strony i pozostałych materiałów marki
+### Pier
 
-03 · Creative Content
+Strona z rezerwacjami](https://northcut.io/portfolio/pier/)[Projekt dla klienta
 
-### Content kreatywny
+### NIDOBOX
 
-Gotowe materiały wizualne w ramach pojedynczych projektów lub stałej współpracy. Publikację i kampanie prowadzi Twój zespół.
+Grafiki i animacje](https://northcut.io/portfolio/nidobox/)[Projekt własny
 
-- Grafiki reklamowe i bannery
-- Kreacje do social media i karuzele
-- Zdjęcia i wizualizacje produktowe
-- Materiały promocyjne
-- Materiały dla e-commerce
-- Kreacje gotowe do płatnych kampanii
+### Northcut Studio
 
-04 · Photography & Video
+Strona i identyfikacja](https://northcut.io/portfolio/northcut/)
 
-### Zdjęcia i wideo
+### Strony dla branż
 
-Produkcja z wykorzystaniem narzędzi AI i klasycznej postprodukcji. Kierunek, wybór i kontrola jakości należą do człowieka.
+Koncepcyjne strony dla fikcyjnych marek, które pokazują, jak podchodzimy do różnych branż. Każda ma opis (po angielsku) i działające demo.
 
-- Krótkie reklamy produktowe
-- Reels, Shorts i TikTok
-- Filmy wizerunkowe
-- Fotografia produktowa wspomagana AI
-- Wirtualni ambasadorzy marek
-- Materiały lifestyle
-- Montaż i postprodukcja
-- Wersje na różne kanały
+[Projekt koncepcyjny
 
-05 · Website Care
+### Architecture & Construction
 
-### Opieka nad stroną
+Halden Studio](https://northcut.io/work/halden-studio/)[Projekt koncepcyjny
 
-Stała opieka techniczna o jasno określonym zakresie. Bez obietnic nielimitowanych zmian i wsparcia 24/7.
+### Automotive
 
-- Aktualizacje treści w ustalonym limicie
-- Monitorowanie dostępności strony
-- Drobne modyfikacje kodu
-- Kontrola działania formularzy
-- Aktualizacje techniczne
-- Kopie zapasowe lub wersjonowanie kodu
-- Okresowa kontrola wydajności
-- Wsparcie w sprawie domeny i hostingu
+Crossline Motors](https://northcut.io/work/crossline-motors/)[Projekt koncepcyjny
 
-Nie prowadzimy kampanii Google Ads i Meta Ads, nie zarządzamy profilami w social mediach i nie kupujemy powierzchni reklamowej. Dostarczamy gotowe produkty cyfrowe i materiały wizualne.
+### Real Estate
 
-## Dlaczego Northcut
+Marlow & Keys](https://northcut.io/work/marlow-keys/)[Projekt koncepcyjny
 
-01
+### Healthcare & Beauty
 
-### Bezpośrednio ze studiem
+Solace Clinic](https://northcut.io/work/solace-clinic/)[Projekt koncepcyjny
 
-Rozmawiasz z osobą, która projektuje i koduje Twój projekt. Bez pośredników i przekazywania briefu dalej.
+### Furniture & Interiors
 
-02
+Oak & Fold](https://northcut.io/work/oak-and-fold/)[Projekt koncepcyjny
 
-### Indywidualny kod
+### Self-Storage & Services
 
-Strony piszemy od podstaw, bez uzależnienia od kreatorów. Kod źródłowy i dokumentację przekazujemy zgodnie z umową.
+Boxyard Storage](https://northcut.io/work/boxyard-storage/)
 
-03
+[Wszystkie realizacje ↗](https://northcut.io/pl/realizacje/)
 
-### Przejrzyste ceny
+Usługi
 
-Ceny startowe są jawne, a zakres spisujemy przed rozpoczęciem pracy. Rozliczamy się w PLN, EUR lub USD.
+## Co robimy.
 
-04
+Strony internetowe to nasza podstawa. Identyfikacja i treści wizualne sprawiają, że są jeszcze lepsze.
 
-### Zdalnie, bez granic
+* [01
 
-Cały proces, od briefu po wdrożenie, prowadzimy zdalnie, niezależnie od kraju, w którym działa Twoja firma.
+  ### Projektowanie i wdrażanie stron
 
-05
+  Kompletne, nowoczesne strony internetowe dla firm.
 
-### Po polsku i po angielsku
+  ↗](https://northcut.io/pl/uslugi/#strony)
+* [02
 
-Komunikacja, treści i strony w obu językach, także dla odbiorców za granicą.
+  ### Modernizacja stron
 
-06
+  Odświeżenie przestarzałych stron i lepsza wygoda użytkowników.
 
-### Gotowe na rozwój
+  ↗](https://northcut.io/pl/uslugi/#modernizacja)
+* [03
 
-Strukturę strony planujemy tak, żeby można ją było rozbudować o kolejne podstrony, języki i funkcje.
+  ### Landing page
 
-## Realizacje
+  Dedykowane strony sprzedażowe i produktowe.
 
-Projekty dla klientów, prototypy i projekty koncepcyjne. Każda praca ma oznaczony charakter, żeby było jasne, co powstało dla prawdziwej firmy, a co jest konceptem.
+  ↗](https://northcut.io/pl/uslugi/#landing)
+* [04
 
-[Klient![NIDOBOX: grafika self-storage z pomarańczowym kontenerem](https://northcut.io/portfolio/nidobox/cover.jpg)
+  ### Sklepy internetowe
 
-NIDOBOXGrafiki i animacje](https://northcut.io/portfolio/nidobox/)[Prototyp![Szkółka Lubocześnica: prototyp sklepu na komputerze i telefonie](https://northcut.io/portfolio/szkolka/img/mock-1.jpg)
+  Projektowanie i wdrażanie sklepów internetowych.
 
-Szkółka LubocześnicaPrototyp sklepu](https://northcut.io/portfolio/szkolka/)[Własny projekt![Strona Northcut Studio na komputerze i telefonie](https://northcut.io/portfolio/northcut/img/mock-1.jpg)
+  ↗](https://northcut.io/pl/uslugi/#sklepy)
+* [05
 
-Northcut StudioStrona i identyfikacja](https://northcut.io/portfolio/northcut/)[Koncept![TAST: koncept sklepu z kontrolerami i klawiaturami, czarne hero z jasnym padem](https://northcut.io/portfolio/tast/cover.jpg)
+  ### Identyfikacja wizualna
 
-TASTSklep e-commerce](https://northcut.io/portfolio/tast/)[Koncept![FORMA: modelka w brązowym komplecie sportowym](https://northcut.io/portfolio/sesje/img/forma-5.jpg)
+  Logo, kolory, typografia i spójny wizerunek marki.
 
-Sesje zdjęcioweZdjęcia](https://northcut.io/portfolio/sesje/)[Koncept![Brzask: strona one-page napoju](https://northcut.io/portfolio/brzask/card.jpg)
+  ↗](https://northcut.io/pl/uslugi/#identyfikacja)
+* [06
 
-BrzaskStrona one-page](https://northcut.io/portfolio/brzask/)[Koncept![FORMA: znak marki na tle w kolorze mokki](https://northcut.io/portfolio/forma/cover.jpg)
+  ### Treści wizualne
 
-FORMABrand book](https://northcut.io/portfolio/forma/)[Koncept![Halv Meble: fotel z dębu i wełny w pustym wnętrzu, strona księgi znaku](https://northcut.io/portfolio/halv/img/13.jpg)
+  Grafiki, zdjęcia produktowe i krótkie wideo.
 
-Halv MebleIdentyfikacja](https://northcut.io/portfolio/halv/)[Koncept![Pier: strona z działającym demo rezerwacji terminów](https://northcut.io/portfolio/pier/img/pier-hero.png)
+  ↗](https://northcut.io/pl/uslugi/#content)
+* [07
 
-PierStrona www](https://northcut.io/portfolio/pier/)[Koncept![CrunchFit: modelka z srebrnym workiem krakersów na żółtym tle](https://northcut.io/portfolio/crunchfit/cover.jpg)
+  ### Opieka nad stroną
 
-CrunchFitWideo i zdjęcia](https://northcut.io/portfolio/crunchfit/)
+  Hosting, aktualizacje, utrzymanie i rozwój stron.
 
-## Jak pracujemy
+  ↗](https://northcut.io/pl/uslugi/#opieka)
+* [08
+
+  ### White label dla agencji
+
+  Podwykonawstwo dla agencji marketingowych i kreatywnych.
+
+  ↗](https://northcut.io/pl/uslugi/#white-label)
+
+Przed i po
+
+## Z przestarzałej w dopracowaną.
+
+Zamiast mówić, że strona jest słaba, pokazujemy, jak profesjonalnie mogłaby wyglądać. Przeciągnij suwak, żeby porównać.
+
+Przykład kierunku, a nie strona klienta: obie wersje należą do fikcyjnej marki.
+
+Dlaczego Northcut
+
+## Dlaczego warto.
 
 1
 
-### Discovery & Brief
+### Indywidualny projekt
 
-Poznajemy Twój biznes, odbiorców i cele. Rozmowa i krótki brief.
+Strony projektowane pod Twoją firmę, nie z szablonu.
 
 2
 
-### Creative Direction
+### Szybkie i responsywne
 
-Ustalamy koncepcję wizualną i spisujemy zakres projektu.
+Szybko się ładują i dobrze działają na telefonie.
 
 3
 
-### Design & Development
+### Nastawione na klientów
 
-Projektujemy i programujemy, pokazując postępy na bieżąco.
+Każda podstrona ma prowadzić do zapytania.
 
 4
 
-### Testing & Optimisation
+### Przejrzyste ceny
 
-Testy funkcjonalne, na urządzeniach mobilnych i wydajnościowe.
+Jasny zakres i stała cena ustalone na piśmie.
 
 5
 
-### Revisions
+### Bezpośredni kontakt
 
-Maksymalnie dwie rundy poprawek w standardowym zakresie.
+Rozmawiasz z osobą, która projektuje i buduje stronę.
 
 6
 
-### Launch & Handover
+### Polska i zagranica
 
-Wdrożenie, przekazanie kodu i opcjonalna opieka techniczna.
+Pracujemy zdalnie z firmami w Polsce, UK, USA i UE.
 
-Cały proces może odbyć się zdalnie: rozmowy wideo, wspólne dokumenty i podgląd projektu online.
+Cennik
 
-## Cennik
+## Jasne ceny startowe.
 
-### Strony internetowe
-
-#### Essential Website
-
-- Jednostronicowa witryna
-- Indywidualny projekt
-- Responsywność
-- Formularz kontaktowy
-- Podstawowe techniczne SEO
-- Wdrożenie i przekazanie kodu
+Starter
 
 od 2 990 zł
 
-#### Business Website
+### Landing page i strona one-page
 
-- Do pięciu podstron
-- Indywidualny projekt i kod
-- Optymalizacja wydajności
-- Techniczne SEO
-- Formularze kontaktowe
-- Integracja analityki
-- Wdrożenie na domenie klienta
+* Indywidualny projekt
+* Responsywna strona
+* Podstawowe techniczne SEO
+* Formularz kontaktowy
+* Podłączenie domeny
+* Dwie rundy poprawek
+
+[Zapytaj o wycenę ↗](https://northcut.io/pl/kontakt/)
+
+Business
 
 od 5 490 zł
 
-#### Advanced Website
+### Strona firmowa
 
-- Rozbudowana struktura
-- Katalog produktów lub usług
-- Wyszukiwarka i filtrowanie
-- Indywidualne interakcje
-- Dodatkowe integracje w ustalonym zakresie
-- Rozbudowana optymalizacja techniczna
+* Do 5 podstron
+* Indywidualny projekt UI/UX
+* Responsywność na wszystkich urządzeniach
+* Optymalizacja wydajności
+* Techniczne SEO
+* Integracja formularzy
+* Podstawowa analityka
+* Wdrożenie i przekazanie
+
+[Zapytaj o wycenę ↗](https://northcut.io/pl/kontakt/)
+
+Premium
 
 od 8 990 zł
 
-#### E-commerce
+### Rozbudowana strona
 
-- Projekt sklepu internetowego
-- Katalog produktów
-- Koszyk i obsługa zamówień
-- Integracja płatności i dostaw
-- Panel produktów w dobranym systemie
-- Cena zależy od liczby produktów, integracji i platformy
+* Rozbudowana strona firmowa
+* Zaawansowany indywidualny projekt
+* Animacje i interakcje
+* System zarządzania treścią (CMS)
+* Integracje z usługami zewnętrznymi
+* Dedykowane materiały wizualne
+* Priorytetowe wsparcie w ustalonych godzinach
 
-od 12 990 zł
+[Zapytaj o wycenę ↗](https://northcut.io/pl/kontakt/)
 
-### Branding i content
-
-#### Brand & Website
-
-- Kompleksowa identyfikacja wizualna
-- Logo, kolorystyka i typografia
-- Brand book
-- Indywidualna strona internetowa
-- Podstawowy zestaw materiałów wizualnych
-
-od 10 990 zł
-
-#### Start
-
-- Identyfikacja wizualna
-- Zestaw szablonów na start
-- Pliki gotowe do użycia
-
-od 1 200 zł
-
-#### Social
-
-- Stała produkcja materiałów do social media
-- Posty, karuzele i stories w stylu marki
-- Pliki gotowe do publikacji przez Twój zespół
-
-od 2 000 zł / mies.
-
-#### Pro
-
-- Wszystko z pakietu Social
-- Wideo w każdym miesiącu
-- Wersje na różne formaty
-
-od 3 000 zł / mies.
-
-### Opieka miesięczna
-
-#### Website Care
-
-- Stała opieka techniczna
-- Do jednej godziny drobnych zmian w miesiącu
-- Kontrola działania strony
-- Wersjonowanie kodu lub kopie zapasowe
-- Dodatkowe prace rozliczane osobno
+Opieka
 
 od 349 zł / mies.
 
-Podane kwoty to ceny początkowe. Ostateczną wycenę przygotowujemy po briefie. Koszty hostingu, domeny, płatnych licencji i usług zewnętrznych nie są automatycznie wliczone.
+### Miesięczna opieka nad stroną
 
-## Przyjmujemy wybrane nowe projekty.
+* Pomoc z hostingiem i domeną
+* Kontrola działania strony
+* Aktualizacje techniczne
+* Drobne zmiany w ramach planu
+* Zakres ustalony na piśmie
 
-Northcut to niezależne studio. Bierzemy na raz tylko tyle projektów, żeby każdemu poświęcić pełną uwagę i być w bezpośrednim kontakcie z klientem.
+[Zapytaj o wycenę ↗](https://northcut.io/pl/kontakt/)
 
-[Opisz swój projekt](https://northcut.io/#kontakt)
+Sklepy internetowe od 12 990 zł i niestandardowe funkcje wyceniamy indywidualnie. Identyfikacja wizualna od 1 200 zł. Podane kwoty to ceny początkowe; przed startem dostajesz stałą wycenę i zakres na piśmie. Płatność: 50% na start, 50% po wykonaniu. Hosting, domena i płatne usługi zewnętrzne nie są wliczone.
 
-## Jak używamy AI
+[Pełny cennik ↗](https://northcut.io/pl/cennik/)
 
-Pracujemy z narzędziami AI do tworzenia obrazu i wideo. Kierunek, wybór i jakość zawsze należą do człowieka, a każdy materiał przechodzi kontrolę przed publikacją.
+Proces
 
-## Najczęstsze pytania
+## Jak wygląda współpraca.
+
+Całość może przebiegać zdalnie: rozmowy wideo, wspólne dokumenty i podgląd strony online.
+
+1. 01
+
+   ### Poznanie firmy
+
+   Poznajemy firmę, klientów i konkurencję.
+2. 02
+
+   ### Oferta i plan
+
+   Dostajesz zakres prac, stałą wycenę i harmonogram.
+3. 03
+
+   ### Projekt
+
+   Przygotowujemy koncepcję wizualną i pokazujemy ją Tobie.
+4. 04
+
+   ### Wdrożenie
+
+   Budujemy zaakceptowany projekt i jego funkcje.
+5. 05
+
+   ### Testy i start
+
+   Sprawdzamy telefon, szybkość i formularze, potem publikujemy.
+6. 06
+
+   ### Dalsza opieka
+
+   Opcjonalna opieka, żeby strona działała i rosła.
+
+Bezpłatna analiza strony
+
+## Czy Twoja strona hamuje firmę?
+
+Otrzymaj bezpłatną, indywidualną analizę strony. Zobacz, jak Twoja obecność w sieci może wyglądać i działać lepiej.
+
+O Northcut
+
+## Niezależne studio, nie anonimowa agencja.
+
+Northcut to niezależne studio specjalizujące się w projektowaniu i wdrażaniu stron oraz treściach wizualnych dla nowoczesnych firm. Łączymy kreatywność, nowoczesną technologię i podejście biznesowe, żeby strony nie tylko dobrze wyglądały, ale też spełniały swoje zadanie.
+
+Pracujesz bezpośrednio z założycielem, który projektuje i buduje Twoją stronę.
+
+[Więcej o nas ↗](https://northcut.io/pl/o-nas/)
+
+FAQ
+
+## Pytania i odpowiedzi.
 
 Ile kosztuje strona internetowa?
 
-Essential od 2 990 zł, Business od 5 490 zł, Advanced od 8 990 zł, sklep internetowy od 12 990 zł. Ostateczną wycenę przygotowujemy po briefie. Hosting, domena, płatne licencje i usługi zewnętrzne nie są automatycznie wliczone.
+Strona one-page od 2 990 zł, strona firmowa do 5 podstron od 5 490 zł, rozbudowana strona od 8 990 zł. Sklepy od 12 990 zł, wyceniane indywidualnie. Przed rozpoczęciem prac dostajesz stałą wycenę.
+
+Ile trwa zrobienie strony?
+
+Zwykle 1–2 tygodnie przy stronie one-page i 2–4 tygodnie przy stronie firmowej, licząc od dnia otrzymania materiałów.
+
+Czy możecie zmodernizować moją obecną stronę?
+
+Tak. Przeglądamy obecną stronę, zostawiamy to, co działa, i budujemy ją na nowo z czytelniejszą strukturą.
+
+Czy strona będzie działać na telefonie?
+
+Tak. Każdą stronę projektujemy i testujemy na telefonach, tabletach i komputerach.
+
+Czy strona będzie moja?
+
+Tak. Po pełnej płatności projekt i treści przygotowane dla Ciebie należą do Ciebie, a pliki i dostępy przekazujemy na życzenie.
+
+Czy zajmujecie się hostingiem i opieką?
+
+Hosting i domena są zarejestrowane na Ciebie. Opieka nad stroną od 349 zł miesięcznie obejmuje kontrolę działania, aktualizacje i drobne zmiany.
 
 Czy pracujecie z firmami z zagranicy?
 
-Tak. Cały proces prowadzimy zdalnie, po polsku lub po angielsku. Rozliczenia są możliwe w PLN, EUR lub USD.
+Tak. Pracujemy zdalnie z firmami z Polski, Wielkiej Brytanii, USA i UE. Angielska wersja strony ma ceny w GBP, USD i EUR.
 
-Czy strony powstają w kreatorze?
+Jak wyglądają płatności?
 
-Nie. Piszemy indywidualny kod dopasowany do projektu. Przy sklepach internetowych dobieramy system sprzedażowy do zakresu, liczby produktów i integracji.
+50% na start, żeby zarezerwować termin, i 50% po przygotowaniu strony, przed publikacją na Twojej domenie.
 
-Czy dostanę kod źródłowy?
+Czy współpracujecie z agencjami?
 
-Tak. Dedykowany kod źródłowy przekazujemy zgodnie z umową, z uwzględnieniem licencji komponentów zewnętrznych.
+Tak. Robimy strony w modelu white label, pod marką agencji.
 
-Gdzie będzie działać strona?
+Rozpocznij projekt
 
-Pomagamy dobrać hosting, który dopuszcza działalność komercyjną, na przykład Cloudflare. Projekt nie jest uzależniony od jednego dostawcy. Koszty hostingu i domeny pokrywa klient.
+## Porozmawiajmy o Twojej stronie.
 
-Ile trwa realizacja?
-
-To zależy od zakresu. Konkretny termin podajemy po briefie, przed rozpoczęciem pracy.
-
-Ile jest rund poprawek?
-
-Dwie rundy w standardowym zakresie. Kolejne zmiany wyceniamy osobno.
-
-Czy prowadzicie kampanie reklamowe i social media?
-
-Nie. Przygotowujemy materiały gotowe do kampanii i publikacji, ale nie prowadzimy kampanii Google Ads ani Meta Ads, nie zarządzamy profilami i nie kupujemy powierzchni reklamowej.
-
-Co obejmuje Website Care?
-
-Abonament od 349 zł miesięcznie obejmuje stałą opiekę techniczną, do jednej godziny drobnych zmian w miesiącu, kontrolę działania strony oraz wersjonowanie kodu lub kopie zapasowe. Dodatkowe prace rozliczamy osobno. Nie oferujemy wsparcia całodobowego.
-
-Czy używacie AI?
-
-Tak, przy tworzeniu obrazu i wideo. Kierunek, wybór i jakość zawsze należą do człowieka, a każdy materiał przechodzi kontrolę przed przekazaniem. O użyciu AI mówimy otwarcie.
-
-Co z prawami do materiałów?
-
-Zakres praw ustalamy w umowie przed rozpoczęciem pracy.
-
-Jak zacząć?
-
-Wypełnij formularz na dole strony albo napisz na hello@northcut.io. Odpowiemy z pytaniami do briefu i propozycją dalszych kroków.
-
-## Z bloga
-
-1 grudnia 2026
-
-### [Ile kosztuje identyfikacja wizualna dla małej firmy?](https://northcut.io/blog/ile-kosztuje-identyfikacja-wizualna/)
-
-Od czego zależy cena identyfikacji wizualnej, co powinna zawierać i na co uważać przy wycenie. Z cennikiem Northcut: pakiet Start od 1 200 zł.
-
-1 grudnia 2026
-
-### [Jak przygotować brief dla studia kreatywnego: 7 pytań](https://northcut.io/blog/brief-dla-studia-kreatywnego/)
-
-Dobry brief mieści się na jednej stronie. Sprawdź 7 pytań, które pomogą Ci dostać od studia kreatywnego dokładnie to, czego potrzebujesz.
-
-1 grudnia 2026
-
-### [AI w reklamie: co robi człowiek, a co narzędzia](https://northcut.io/blog/ai-w-reklamie-co-robi-czlowiek/)
-
-Jak studio kreatywne wykorzystuje narzędzia AI do obrazu i wideo, za co odpowiada człowiek i na co uważać w prawach i jakości.
-
-[Wszystkie wpisy →](https://northcut.io/blog/)
-
-## Porozmawiajmy o Twoim projekcie.
+Napisz kilka słów o firmie. Odpowiemy w ciągu 2 dni roboczych, zwykle z pierwszymi pomysłami.
 
 [hello@northcut.io](mailto:hello@northcut.io)
 
-Northcut Studio[Polityka prywatności](https://northcut.io/polityka-prywatnosci/)Ustawienia cookies© 2026 Northcut Studio
+---
+Northcut Studio · hello@northcut.io · https://northcut.io/

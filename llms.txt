@@ -4,7 +4,7 @@
 
 Key facts:
 - Main language of the site: English (Polish version at https://northcut.io/pl/).
-- Pricing (starting prices, fixed quote before work starts): Starter one-page website from £599; Business website (up to 5 pages) from £999; Premium website from £1,999; Website Care from £49/month; online shops from £1,195, quoted individually; brand identity from £249. Prices are also shown in USD, EUR and PLN.
+- Pricing (starting prices, fixed quote before work starts): Starter one-page website from £599; Business website (up to 5 pages) from £999; Premium website from £1,999; Website Care from £49/month; online shops from £1,195, quoted individually; brand identity from £249. Prices are also shown in USD and EUR. The Polish site (/pl/) has its own PLN price list: one-page website from 2 990 zł, business website from 5 490 zł, advanced website from 8 990 zł, online shop from 12 990 zł, Website Care from 349 zł/month.
 - Payment: 50% upfront, 50% on completion. Hosting and domain registered in the client's name.
 - Support: email replies within 2 working days, Monday–Friday. No 24/7 support and no unlimited updates.
 - Northcut does not run paid advertising, social media management or media buying.
@@ -37,6 +37,12 @@ Key facts:
 - [Automotive](https://northcut.io/industries/automotive/): Websites for garages, MOT centres and car services.
 - [Healthcare & Beauty](https://northcut.io/industries/healthcare/): Websites for clinics, salons and therapists.
 
+## Websites and stores
+- [TAST]({SITE}/portfolio/tast/): e-commerce store concept
+- [Brzask]({SITE}/en/portfolio/brzask/): one-page website for a kombucha (concept)
+- [Szkółka Lubocześnica]({SITE}/en/portfolio/szkolka/): e-commerce prototype
+- [Pier]({SITE}/portfolio/pier/): website with a booking demo (concept)
+
 ## Concept projects (fictional brands)
 - [Halden Studio](https://northcut.io/work/halden-studio/): Architecture & Construction website concept
 - [Crossline Motors](https://northcut.io/work/crossline-motors/): Automotive website concept
@@ -60,6 +66,8 @@ Key facts:
 - [Terms of Service](https://northcut.io/en/terms/)
 - [Privacy policy](https://northcut.io/en/privacy-policy/)
 
+## Polish version (wersja polska)
+- [Strona główna](https://northcut.io/pl/), [Usługi](https://northcut.io/pl/uslugi/), [Cennik w PLN](https://northcut.io/pl/cennik/), [Realizacje](https://northcut.io/pl/realizacje/), [O nas](https://northcut.io/pl/o-nas/), [Kontakt](https://northcut.io/pl/kontakt/), [Bezpłatna analiza strony](https://northcut.io/pl/analiza-strony/), [Blog](https://northcut.io/blog/)
+
 ## Optional
-- [Polish version](https://northcut.io/pl/)
 - [Sitemap](https://northcut.io/sitemap.xml)

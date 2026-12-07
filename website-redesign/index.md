@@ -41,13 +41,13 @@ Related work
 
 [Concept project
 
-### Architecture & Construction
+### Pier
 
-Web design · Development](https://northcut.io/work/halden-studio/)[Concept project
+Website with a booking demo](https://northcut.io/portfolio/pier/)[Own project
 
-### Automotive
+### Northcut Studio
 
-Web design · Branding](https://northcut.io/work/crossline-motors/)
+Website and identity](https://northcut.io/en/portfolio/northcut/)
 
 FAQ
 

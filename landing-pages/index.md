@@ -41,13 +41,13 @@ Related work
 
 [Concept project
 
-### Architecture & Construction
+### Brzask
 
-Web design · Development](https://northcut.io/work/halden-studio/)[Concept project
+One-page website for a kombucha](https://northcut.io/en/portfolio/brzask/)[Concept project
 
-### Automotive
+### Pier
 
-Web design · Branding](https://northcut.io/work/crossline-motors/)
+Website with a booking demo](https://northcut.io/portfolio/pier/)
 
 FAQ
 

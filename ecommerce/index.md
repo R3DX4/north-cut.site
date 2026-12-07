@@ -41,15 +41,13 @@ Related work
 
 [Concept project
 
-### Furniture & Interiors
+### TAST
 
-Web design · Art direction](https://northcut.io/work/oak-and-fold/)[Concept project
+E-commerce store](https://northcut.io/portfolio/tast/)[Prototype
 
-### Self-Storage & Services
+### Szkółka Lubocześnica
 
-Web design · Digital experience](https://northcut.io/work/boxyard-storage/)
-
-See also our e-commerce concept [TAST](https://northcut.io/portfolio/tast/) and the [Szkółka Lubocześnica](https://northcut.io/en/portfolio/szkolka/) store prototype.
+E-commerce prototype](https://northcut.io/en/portfolio/szkolka/)
 
 FAQ
 

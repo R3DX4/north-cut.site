@@ -1,6 +1,6 @@
 ---
 title: "Pricing: websites from £599 | Northcut Studio"
-description: "Starter one-page websites from £599, business websites from £999, premium websites from £1,999 and Website Care from £49 a month. Prices in GBP, USD, EUR and PLN."
+description: "Starter one-page websites from £599, business websites from £999, premium websites from £1,999 and Website Care from £49 a month. Prices in GBP, USD and EUR."
 url: https://northcut.io/pricing/
 language: en
 updated: 2026-12-07
@@ -15,6 +15,8 @@ Pricing
 Clear starting prices, so you know what to expect before we talk. Every project gets a fixed quote and a written scope.
 
 ## Websites
+
+Show prices in
 
 Starter
 
@@ -78,7 +80,7 @@ From £49/month
 
 [Get a quote ↗](https://northcut.io/contact/?package=website-care)
 
-Online shops start from £1,195 and, like custom functionality, are quoted individually. Brand identity from £249. Prices are starting prices for the scope listed; you always get a fixed quote before work starts. Payment: 50% upfront, 50% on completion. Hosting, domain and third-party subscriptions are paid by you directly. Currency conversions are rounded and indicative.
+Online shops start from £1,195 and, like custom functionality, are quoted individually. Brand identity from £249. Prices are starting prices for the scope listed; you always get a fixed quote before work starts. Payment: 50% upfront, 50% on completion. Hosting, domain and third-party subscriptions are paid by you directly. Prices in GBP, USD and EUR are set separately for each market.
 
 Add-ons & custom work
 
@@ -115,7 +117,7 @@ Hosting, domain and third-party subscriptions are paid by you directly. Copywrit
 
 Can I pay in my currency?
 
-Yes. We invoice in GBP, USD, EUR or PLN. Bank transfer is preferred; card payment is available on request.
+Yes. We invoice in GBP, USD or EUR. Bank transfer is preferred; card payment is available on request.
 
 ## Have a project in mind?
 

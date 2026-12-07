@@ -41,13 +41,21 @@ Related work
 
 [Concept project
 
-### Architecture & Construction
+### TAST
 
-Web design · Development](https://northcut.io/work/halden-studio/)[Concept project
+E-commerce store](https://northcut.io/portfolio/tast/)[Concept project
 
-### Automotive
+### Brzask
 
-Web design · Branding](https://northcut.io/work/crossline-motors/)
+One-page website for a kombucha](https://northcut.io/en/portfolio/brzask/)[Prototype
+
+### Szkółka Lubocześnica
+
+E-commerce prototype](https://northcut.io/en/portfolio/szkolka/)[Concept project
+
+### Pier
+
+Website with a booking demo](https://northcut.io/portfolio/pier/)
 
 FAQ
 
