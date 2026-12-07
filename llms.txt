@@ -1,0 +1,65 @@
+# Northcut Studio
+
+> Independent web design and creative studio. Northcut designs and builds custom websites, redesigns, landing pages and online shops for businesses in the UK, the US and worldwide, with brand identity and visual content as supporting services. Founded and run by Szymon Nowak, based in Poznań, Poland, working remotely in English and Polish.
+
+Key facts:
+- Main language of the site: English (Polish version at https://northcut.io/pl/).
+- Pricing (starting prices, fixed quote before work starts): Starter one-page website from £599; Business website (up to 5 pages) from £999; Premium website from £1,999; Website Care from £49/month; online shops from £1,195, quoted individually; brand identity from £249. Prices are also shown in USD, EUR and PLN.
+- Payment: 50% upfront, 50% on completion. Hosting and domain registered in the client's name.
+- Support: email replies within 2 working days, Monday–Friday. No 24/7 support and no unlimited updates.
+- Northcut does not run paid advertising, social media management or media buying.
+- Portfolio honesty: projects are labelled "Concept project" (fictional brands created by Northcut) or "Client project". The six industry websites at /work/ are concept projects for fictional brands.
+- Contact: hello@northcut.io. Business: Szymon Nowak, trading as Northcut Studio, ul. Józefa Łukaszewicza 27/9, 60-729 Poznań, Poland, VAT/NIP PL7792597341.
+
+## Main pages
+- [Home](https://northcut.io/): overview, selected work, services, pricing, process, FAQ ([Markdown](https://northcut.io/index.md))
+- [Services](https://northcut.io/services/)
+- [Pricing](https://northcut.io/pricing/)
+- [Work](https://northcut.io/work/)
+- [About](https://northcut.io/about/)
+- [Contact](https://northcut.io/contact/)
+- [Free website review](https://northcut.io/website-review/)
+- [Insights](https://northcut.io/insights/)
+
+## Services
+- [Website Design & Development](https://northcut.io/web-design/): Complete, modern websites for businesses.
+- [Website Redesign](https://northcut.io/website-redesign/): Modernising outdated websites and improving user experience.
+- [Landing Pages](https://northcut.io/landing-pages/): Dedicated sales and product pages.
+- [E-commerce](https://northcut.io/ecommerce/): Designing and building online stores.
+- [Website Care & Maintenance](https://northcut.io/website-care/): Hosting, updates, maintenance and development of websites.
+- [White Label Development](https://northcut.io/white-label/): Subcontracting for marketing and creative agencies.
+- [Brand Identity](https://northcut.io/services/#brand): logo, colours, typography, guidelines
+- [Creative Content](https://northcut.io/services/#creative): graphics, product photos, short video
+
+## Industries
+- [Construction](https://northcut.io/industries/construction/): Websites for construction companies and architects.
+- [Real Estate](https://northcut.io/industries/real-estate/): Websites for estate and letting agents.
+- [Automotive](https://northcut.io/industries/automotive/): Websites for garages, MOT centres and car services.
+- [Healthcare & Beauty](https://northcut.io/industries/healthcare/): Websites for clinics, salons and therapists.
+
+## Concept projects (fictional brands)
+- [Halden Studio](https://northcut.io/work/halden-studio/): Architecture & Construction website concept
+- [Crossline Motors](https://northcut.io/work/crossline-motors/): Automotive website concept
+- [Marlow & Keys](https://northcut.io/work/marlow-keys/): Real Estate website concept
+- [Solace Clinic](https://northcut.io/work/solace-clinic/): Healthcare & Beauty website concept
+- [Oak & Fold](https://northcut.io/work/oak-and-fold/): Furniture & Interiors website concept
+- [Boxyard Storage](https://northcut.io/work/boxyard-storage/): Self-Storage & Services website concept
+
+## Other work
+- [NIDOBOX](https://northcut.io/en/portfolio/nidobox/): client project, graphics and motion
+- [TAST](https://northcut.io/portfolio/tast/): e-commerce concept
+- [Szkółka Lubocześnica](https://northcut.io/en/portfolio/szkolka/): e-commerce prototype
+- [FORMA](https://northcut.io/en/portfolio/forma/), [Halv Meble](https://northcut.io/en/portfolio/halv/), [Brzask](https://northcut.io/en/portfolio/brzask/), [Photo shoots](https://northcut.io/en/portfolio/sesje/), [CrunchFit](https://northcut.io/en/portfolio/crunchfit/)
+
+## Articles
+- [How much does a brand identity cost?](https://northcut.io/en/blog/how-much-does-brand-identity-cost/)
+- [How to write a brief for a creative studio](https://northcut.io/en/blog/creative-brief-7-questions/)
+- [AI in advertising: human vs tools](https://northcut.io/en/blog/ai-in-advertising-human-vs-tools/)
+
+## Legal
+- [Terms of Service](https://northcut.io/en/terms/)
+- [Privacy policy](https://northcut.io/en/privacy-policy/)
+
+## Optional
+- [Polish version](https://northcut.io/pl/)
+- [Sitemap](https://northcut.io/sitemap.xml)
