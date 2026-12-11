@@ -6,19 +6,13 @@ language: en
 updated: 2026-12-11
 ---
 
-[Home](https://northcut.io/) / Contact
-
-Start a project
+[Home](https://northcut.io/) / Start a project
 
 # Tell us what you are making.
 
 The more you tell us, the better our first reply. You will get a written quote or first questions within 2 working days.
 
-## Direct contact
-
 [hello@northcut.io](mailto:hello@northcut.io)
-
-Replies Monday to Friday, within 2 working days.
 
 Szymon Nowak, trading as Northcut Studio  
 ul. Józefa Łukaszewicza 27/9, 60-729 Poznań, Poland  

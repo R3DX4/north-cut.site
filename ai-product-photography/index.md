@@ -8,17 +8,13 @@ updated: 2026-12-11
 
 [Home](https://northcut.io/) / [Services](https://northcut.io/services/) / AI Product Photography & Visuals
 
-AI Product Photography & Visuals
-
 # Premium product imagery, from the photos you already have.
 
 Send us existing photos of your product and we create new scenes, compositions and campaign visuals around it: studio packshots, lifestyle settings, seasonal campaigns and marketplace-ready images. Every image is checked against the real product before it reaches you.
 
-[Start a project ↗](https://northcut.io/contact/)[How we work](https://northcut.io/how-we-work/)
+[Start a project](https://northcut.io/contact/)[How we work](https://northcut.io/how-we-work/)
 
-What we make
-
-## Deliverables.
+## Deliverables
 
 * Premium product imagery
 * Virtual product photography
@@ -30,9 +26,7 @@ What we make
 * Seasonal campaign visuals
 * Amazon, Shopify and marketplace product imagery
 
-Details
-
-## Good to know.
+## Good to know
 
 ### What we need
 
@@ -50,9 +44,7 @@ High-resolution JPG or PNG in the sizes you need: marketplace squares, website b
 
 Main images can be delivered on a pure white background where a marketplace requires it.
 
-Related work
-
-## Examples.
+## Examples
 
 Concept and client projects, labelled as such.
 
@@ -70,18 +62,14 @@ Activewear campaign](https://northcut.io/en/portfolio/sesje/)[Concept Project
 
 Streetwear campaign](https://northcut.io/en/portfolio/sesje/)
 
-A good fit for
-
-## Who it’s for.
+## Who it’s for
 
 * Shopify and Amazon sellers
 * Cosmetics, skincare, fashion and lifestyle brands
 * Food and beverage brands
 * Manufacturers who need catalogue imagery without a photo studio
 
-FAQ
-
-## Questions.
+## Questions
 
 Will the images match my real product?
 
@@ -95,11 +83,9 @@ Can the images be used on Amazon and in print?
 
 Yes. We deliver in the sizes and backgrounds each channel requires. Marketplace rules change, so we follow the current guidelines you are working with.
 
-## Have a project in mind?
+Have something to make?
 
-Tell us about the product, the brand and where the material will run. You will get a reply within 2 working days.
-
-[Start a project ↗](https://northcut.io/contact/)
+[Start a project](https://northcut.io/contact/)
 
 ---
 Northcut Studio · hello@northcut.io · https://northcut.io/

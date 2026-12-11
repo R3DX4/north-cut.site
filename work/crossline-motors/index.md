@@ -1,5 +1,5 @@
 ---
-title: "Crossline Motors: Automotive website concept | Northcut Studio"
+title: "Crossline Motors: Automotive website concept | Northcut"
 description: "Concept website for Crossline Motors, a fictional automotive business. Design approach, colours, typography and features."
 url: https://northcut.io/work/crossline-motors/
 language: en
@@ -8,27 +8,17 @@ updated: 2026-12-11
 
 [Home](https://northcut.io/) / [Work](https://northcut.io/work/) / Crossline Motors
 
-Concept project · Automotive
-
 # Crossline Motors
 
 An independent garage for all makes: MOT, servicing, diagnostics, tyres and brakes.
 
-[Open live demo ↗](https://northcut.io/demos/crossline-motors/)[Want something similar?](https://northcut.io/contact/)
+[Open live demo](https://northcut.io/demos/crossline-motors/)[Want something similar?](https://northcut.io/contact/)
 
-Crossline Motors is a fictional brand. We designed and built this website as a concept project to show how we would approach a automotive business. All content on the demo is sample content.
-
-The business
+Concept Project. Crossline Motors is a fictional brand; all content on the demo is sample content.
 
 ## Brief
 
-An independent garage for all makes: MOT, servicing, diagnostics, tyres and brakes.
-
-### What the website needed to do
-
 Cut phone calls for simple bookings, show prices up front and make the garage look as reliable as the work it does.
-
-Design approach
 
 ## Idea
 
@@ -48,8 +38,6 @@ Dark, bold and fast: heavy grotesque headlines, signal yellow and a clear bookin
 
 Archivo Black (headings), Inter (text)
 
-Functionality
-
 ## Features
 
 * Online service booking flow
@@ -57,15 +45,11 @@ Functionality
 * Step-by-step "how it works"
 * Mobile-first call to action
 
-Full page
+[Open live demo](https://northcut.io/demos/crossline-motors/)[Next: Marlow & Keys](https://northcut.io/work/marlow-keys/)
 
-[Open live demo ↗](https://northcut.io/demos/crossline-motors/)[Next: Real Estate →](https://northcut.io/work/marlow-keys/)
+Want a website like this?
 
-## Want a website like this?
-
-Tell us about your brand and what the website should do. You will get a reply within 2 working days.
-
-[Start a project ↗](https://northcut.io/contact/)
+[Start a project](https://northcut.io/contact/)
 
 ---
 Northcut Studio · hello@northcut.io · https://northcut.io/

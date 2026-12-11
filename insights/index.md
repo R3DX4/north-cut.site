@@ -1,6 +1,6 @@
 ---
-title: "Insights: articles on websites and branding | Northcut Studio"
-description: "Practical articles about websites, briefs, branding and creative work for small businesses."
+title: "Insights | Northcut creative production studio"
+description: "Practical articles about creative production, AI in advertising, briefs and branding."
 url: https://northcut.io/insights/
 language: en
 updated: 2026-12-11
@@ -8,31 +8,21 @@ updated: 2026-12-11
 
 [Home](https://northcut.io/) / Insights
 
-Insights
-
 # Insights.
 
-Practical, plain-English articles about websites, branding and working with a studio.
+Plain-English articles about creative production, AI in advertising and working with a studio.
 
-[### How much does a brand identity cost for a small business?
+[### AI in advertising: what the human does and what the tools do
 
-What drives the price of a visual identity, what it should include and what to watch for in a quote.
+How a creative studio uses AI tools for image and video, what a human is responsible for, and what to watch for on rights and quality.](https://northcut.io/en/blog/ai-in-advertising-human-vs-tools/)[### How to write a brief for a creative studio: 7 questions
 
-↗](https://northcut.io/en/blog/how-much-does-brand-identity-cost/)[### How to write a brief for a creative studio: 7 questions
+A good brief fits on one page. Here are 7 questions that help you get exactly what you need.](https://northcut.io/en/blog/creative-brief-7-questions/)[### How much does a brand identity cost for a small business?
 
-A good brief fits on one page. Here are 7 questions that help you get exactly what you need from a creative studio.
+What drives the price of a visual identity, what it should include and what to watch for in a quote.](https://northcut.io/en/blog/how-much-does-brand-identity-cost/)
 
-↗](https://northcut.io/en/blog/creative-brief-7-questions/)[### AI in advertising: what the human does and what the tools do
+Have something to make?
 
-How a creative studio uses AI tools for image and video, what a human is responsible for, and what to watch for on rights and quality.
-
-↗](https://northcut.io/en/blog/ai-in-advertising-human-vs-tools/)
-
-## Want a website like this?
-
-Tell us about your brand and what the website should do. You will get a reply within 2 working days.
-
-[Start a project ↗](https://northcut.io/contact/)
+[Start a project](https://northcut.io/contact/)
 
 ---
 Northcut Studio · hello@northcut.io · https://northcut.io/

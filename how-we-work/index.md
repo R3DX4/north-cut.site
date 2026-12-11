@@ -8,70 +8,48 @@ updated: 2026-12-11
 
 [Home](https://northcut.io/) / How we work
 
-How we work
-
-# Quoted on scope. Delivered as agreed.
+# Quoted on scope.
 
 There is no fixed public price list. Tell us what you need and you will get a written quote with the deliverables, review rounds and delivery date within 2 working days.
 
-[Request a quote ↗](https://northcut.io/contact/)
+[Request a quote](https://northcut.io/contact/)
 
-Ways to work together
-
-## Three models.
-
-01
+## Three ways to work together
 
 ### Single Projects
 
 One-off production: a product commercial, a virtual photoshoot, a launch campaign or a set of creatives. Fixed scope, fixed quote, agreed delivery date.
 
-[Request a quote ↗](https://northcut.io/contact/)
-
-02
+[Request a quote](https://northcut.io/contact/)
 
 ### Monthly Creative Production
 
 A regular monthly flow of new videos, product images and ad creatives for brands and online stores that need fresh material every month.
 
-[Request a quote ↗](https://northcut.io/contact/)
-
-03
+[Request a quote](https://northcut.io/contact/)
 
 ### Agency Partnerships
 
 Long-term white-label collaboration for agencies that need a reliable external production partner, under their own brand.
 
-[Request a quote ↗](https://northcut.io/contact/)
+[Request a quote](https://northcut.io/contact/)
 
-Process
+## Four steps
 
-## Four steps.
-
-1. 01
-
-   ### Share Your Vision
+1. ### Share Your Vision
 
    You tell us about the product, the brand, the audience and where the material will run. Send reference photos and anything you already have.
-2. 02
-
-   ### Creative Direction
+2. ### Creative Direction
 
    We develop the concept, the visual style and the shot list, and agree the direction with you before production.
-3. 03
-
-   ### Production
+3. ### Production
 
    We create the material with AI tools, graphic design, editing and post-production, with review rounds agreed in the quote.
-4. 04
-
-   ### Delivery
+4. ### Delivery
 
    You receive the final files in the agreed formats, prepared for commercial use.
 
-FAQ
-
-## Quotes, payment and rights.
+## Quotes, payment and rights
 
 How much does a project cost?
 
@@ -97,11 +75,9 @@ Do you run advertising campaigns?
 
 No. We produce the creatives. We do not run Google Ads, Meta Ads or other paid campaigns, and we do not promise sales results or ad performance.
 
-## Have a project in mind?
+Have something to make?
 
-Tell us about the product, the brand and where the material will run. You will get a reply within 2 working days.
-
-[Start a project ↗](https://northcut.io/contact/)
+[Start a project](https://northcut.io/contact/)
 
 ---
 Northcut Studio · hello@northcut.io · https://northcut.io/

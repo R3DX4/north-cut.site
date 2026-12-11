@@ -8,17 +8,13 @@ updated: 2026-12-11
 
 [Home](https://northcut.io/) / [Services](https://northcut.io/services/) / Web Design & Development
 
-Web Design & Development
-
 # Websites that show your work at its best.
 
 Alongside creative production we design and build websites, landing pages and online stores. They are the natural home for the films and imagery we produce: custom-coded, fast and responsive.
 
-[Start a project ↗](https://northcut.io/contact/)[How we work](https://northcut.io/how-we-work/)
+[Start a project](https://northcut.io/contact/)[How we work](https://northcut.io/how-we-work/)
 
-What we make
-
-## Deliverables.
+## Deliverables
 
 * Custom website design and development
 * Landing pages for launches and campaigns
@@ -27,9 +23,7 @@ What we make
 * Integration of your video and product imagery
 * Ongoing care and small updates by arrangement
 
-Details
-
-## Good to know.
+## Good to know
 
 ### Custom, not a template
 
@@ -47,9 +41,7 @@ Hosting and domain in your name; you receive the files and access.
 
 We can produce the imagery and video the site needs in the same project.
 
-Related work
-
-## Examples.
+## Examples
 
 Concept and client projects, labelled as such.
 
@@ -71,17 +63,13 @@ Website with a booking demo](https://northcut.io/portfolio/pier/)[Concept Projec
 
 One-page website](https://northcut.io/en/portfolio/brzask/)
 
-A good fit for
-
-## Who it’s for.
+## Who it’s for
 
 * Brands launching a product and its website together
 * Online stores that want their own site next to marketplaces
 * Businesses whose site no longer matches the quality of their work
 
-FAQ
-
-## Questions.
+## Questions
 
 Do you still build websites?
 
@@ -91,11 +79,9 @@ How long does a website take?
 
 Most websites take two to four weeks from the day we receive the content. The timeline is agreed in the quote.
 
-## Have a project in mind?
+Have something to make?
 
-Tell us about the product, the brand and where the material will run. You will get a reply within 2 working days.
-
-[Start a project ↗](https://northcut.io/contact/)
+[Start a project](https://northcut.io/contact/)
 
 ---
 Northcut Studio · hello@northcut.io · https://northcut.io/

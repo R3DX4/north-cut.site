@@ -8,19 +8,17 @@ updated: 2026-12-11
 
 [Home](https://northcut.io/) / Work
 
-Work
+# The work.
 
-# Selected work.
-
-Films, imagery, creatives, brands and websites. Every project carries a label: **Client Project** for commercial work, **Concept Project** for spec work with fictional brands, **Prototype** and **Own Project**.
+Films, imagery, creatives, brands and websites. Client Project marks commercial work, Concept Project marks spec work with fictional brands, plus Prototype and Own Project.
 
 [All](#all)[Commercial Films](#films)[Product Photography](#photo)[Advertising Creatives](#creatives)[Brand Visuals](#brand)[Web Experiences](#web)
 
-[![](https://northcut.io/portfolio/crunchfit/poster.jpg)▶Concept Project
+[![](https://northcut.io/portfolio/crunchfit/poster.jpg)Concept Project
 
 ### CrunchFit
 
-15-second product commercial](https://northcut.io/en/portfolio/crunchfit/)[![](https://northcut.io/portfolio/nidobox/poster.jpg)▶Client Project
+15-second product commercial](https://northcut.io/en/portfolio/crunchfit/)[![](https://northcut.io/portfolio/nidobox/poster.jpg)Client Project
 
 ### NIDOBOX
 
@@ -28,7 +26,7 @@ Ad creatives and motion series](https://northcut.io/en/portfolio/nidobox/)[Conce
 
 ### FORMA
 
-Activewear campaign](https://northcut.io/en/portfolio/sesje/)[![](https://northcut.io/portfolio/tast/nordvek/media/film-poster.jpg)▶Concept Project
+Activewear campaign](https://northcut.io/en/portfolio/sesje/)[![](https://northcut.io/portfolio/tast/nordvek/media/film-poster.jpg)Concept Project
 
 ### TAST × NORDVEK
 
@@ -52,7 +50,9 @@ Visual identity](https://northcut.io/en/portfolio/halv/)[Own Project
 
 ### Northcut Studio
 
-Identity and website](https://northcut.io/en/portfolio/northcut/)[Concept Project
+Identity and website](https://northcut.io/en/portfolio/northcut/)
+
+[Concept Project
 
 ### TAST
 
@@ -96,11 +96,9 @@ Self-Storage & Services website](https://northcut.io/work/boxyard-storage/)
 
 Brands marked Concept Project are fictional and were created by Northcut to show our approach. Products, people and places in them are AI-generated. NIDOBOX is a client project; its brand identity belongs to the client.
 
-## Want work like this for your brand?
+Want work like this for your brand?
 
-Tell us about the product, the brand and where the material will run. You will get a reply within 2 working days.
-
-[Start a project ↗](https://northcut.io/contact/)
+[Start a project](https://northcut.io/contact/)
 
 ---
 Northcut Studio · hello@northcut.io · https://northcut.io/

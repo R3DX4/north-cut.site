@@ -8,17 +8,13 @@ updated: 2026-12-11
 
 [Home](https://northcut.io/) / [Services](https://northcut.io/services/) / Graphic Design & Advertising Creatives
 
-Graphic Design & Advertising Creatives
-
 # Advertising creatives that look like your brand, not like a template.
 
 Static and animated ad creatives, campaign key visuals and social graphics, designed as consistent series and delivered in every size your channels need. We design the creatives; we do not buy media or run campaigns.
 
-[Start a project ↗](https://northcut.io/contact/)[How we work](https://northcut.io/how-we-work/)
+[Start a project](https://northcut.io/contact/)[How we work](https://northcut.io/how-we-work/)
 
-What we make
-
-## Deliverables.
+## Deliverables
 
 * Digital advertising creatives
 * Social media graphics
@@ -29,9 +25,7 @@ What we make
 * Marketing materials
 * Product launch assets
 
-Details
-
-## Good to know.
+## Good to know
 
 ### Series, not one-offs
 
@@ -49,13 +43,11 @@ Source files on request, so your team can adapt copy and offers later.
 
 We work within your guidelines. If you do not have any yet, we can create them.
 
-Related work
-
-## Examples.
+## Examples
 
 Concept and client projects, labelled as such.
 
-[![](https://northcut.io/portfolio/nidobox/poster.jpg)▶Client Project
+[![](https://northcut.io/portfolio/nidobox/poster.jpg)Client Project
 
 ### NIDOBOX
 
@@ -69,18 +61,14 @@ Brand book](https://northcut.io/en/portfolio/forma/)[Concept Project
 
 Visual identity](https://northcut.io/en/portfolio/halv/)
 
-A good fit for
-
-## Who it’s for.
+## Who it’s for
 
 * Brands that need regular fresh creatives
 * Local businesses with a clear offer to communicate
 * Agencies that need design capacity
 * Product launches
 
-FAQ
-
-## Questions.
+## Questions
 
 Do you manage our ads or social media accounts?
 
@@ -90,11 +78,9 @@ Can you work with our existing brand guidelines?
 
 Yes. Most of our creative work is produced inside an existing brand system.
 
-## Have a project in mind?
+Have something to make?
 
-Tell us about the product, the brand and where the material will run. You will get a reply within 2 working days.
-
-[Start a project ↗](https://northcut.io/contact/)
+[Start a project](https://northcut.io/contact/)
 
 ---
 Northcut Studio · hello@northcut.io · https://northcut.io/
