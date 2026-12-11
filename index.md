@@ -1,318 +1,223 @@
 ---
-title: "Northcut Studio: web design & creative studio for UK and US businesses"
-description: "Independent web design and creative studio. Custom websites, redesigns, landing pages and online shops for businesses in the UK, the US and worldwide. Websites from £599."
+title: "Northcut: AI creative production studio for product brands & agencies"
+description: "Independent creative production studio. Product commercials, AI product photography, advertising creatives and brand visuals for e-commerce brands, product companies and agencies in the UK, the US and worldwide."
 url: https://northcut.io/
 language: en
-updated: 2026-12-07
+updated: 2026-12-11
 ---
 
-Independent web design & creative studio
+Northcut · Creative production studio
 
-# Your business deserves a better website.
+# Creative production. Reimagined.
 
-We design and build exceptional websites for ambitious businesses, combining premium design, modern technology and a focus on real business results.
+Premium product visuals, cinematic commercials and digital creatives for ambitious brands, online stores and agencies. Directed by people, produced with AI, delivered ready to publish.
 
-[Start your project ↗](https://northcut.io/contact/)[Explore our work](#work)
+[Start a project ↗](https://northcut.io/contact/)[Explore our work](#work)
 
-**UK · US · Worldwide**Web design & developmentWebsites from £599
+**UK · US · Worldwide**Commercials · Product imagery · CreativesAgency partnerships
 
 Selected work
 
 ## Selected work.
 
-Stores, websites and visual identities we have designed and built. Every project is labelled honestly: concept, prototype or client work.
+Films, product imagery and creatives from the studio. Every project is labelled honestly: Client Project, Concept Project or Own Project.
 
-[Concept project
+[![](https://northcut.io/portfolio/crunchfit/poster.jpg)▶Concept Project
 
-### TAST
+### CrunchFit
 
-E-commerce store](https://northcut.io/portfolio/tast/)[Concept project
-
-### Brzask
-
-One-page website for a kombucha](https://northcut.io/en/portfolio/brzask/)[Prototype
-
-### Szkółka Lubocześnica
-
-E-commerce prototype](https://northcut.io/en/portfolio/szkolka/)[Concept project
-
-### Pier
-
-Website with a booking demo](https://northcut.io/portfolio/pier/)[Client project
+15-second product commercial](https://northcut.io/en/portfolio/crunchfit/)[![](https://northcut.io/portfolio/nidobox/poster.jpg)▶Client Project
 
 ### NIDOBOX
 
-Graphics and motion](https://northcut.io/en/portfolio/nidobox/)[Own project
+Ad creatives and motion series](https://northcut.io/en/portfolio/nidobox/)[Concept Project
 
-### Northcut Studio
+### FORMA
 
-Website and identity](https://northcut.io/en/portfolio/northcut/)
+Activewear campaign](https://northcut.io/en/portfolio/sesje/)[![](https://northcut.io/portfolio/tast/nordvek/media/film-poster.jpg)▶Concept Project
 
-### Websites by industry
+### TAST × NORDVEK
 
-Concept websites for fictional brands, showing how we approach each industry. Each has a case study and a live demo.
+Launch film](https://northcut.io/portfolio/tast/nordvek/)[Concept Project
 
-[Concept project
+### CrunchFit
 
-### Architecture & Construction
+Product photography](https://northcut.io/en/portfolio/crunchfit/)[Concept Project
 
-Halden Studio](https://northcut.io/work/halden-studio/)[Concept project
+### SKOV
 
-### Automotive
+Streetwear campaign](https://northcut.io/en/portfolio/sesje/)
 
-Crossline Motors](https://northcut.io/work/crossline-motors/)[Concept project
-
-### Real Estate
-
-Marlow & Keys](https://northcut.io/work/marlow-keys/)[Concept project
-
-### Healthcare & Beauty
-
-Solace Clinic](https://northcut.io/work/solace-clinic/)[Concept project
-
-### Furniture & Interiors
-
-Oak & Fold](https://northcut.io/work/oak-and-fold/)[Concept project
-
-### Self-Storage & Services
-
-Boxyard Storage](https://northcut.io/work/boxyard-storage/)
+[Commercial Films](https://northcut.io/work/#films)[Product Photography](https://northcut.io/work/#photo)[Advertising Creatives](https://northcut.io/work/#creatives)[Brand Visuals](https://northcut.io/work/#brand)[Web Experiences](https://northcut.io/work/#web)
 
 [All work ↗](https://northcut.io/work/)
 
 Services
 
-## What we do.
+## What we make.
 
-Websites are our core. Branding and visual content are there to make them better.
+Video and product imagery are the core of the studio. Graphic design, white-label production and websites complete the offer.
 
 * [01
 
-  ### Website Design & Development
+  ### AI Commercial Video Production
 
-  Complete, modern websites for businesses.
+  Product commercials, brand films and short-form ads for every channel.
 
-  ↗](https://northcut.io/web-design/)
+  ↗](https://northcut.io/ai-video-production/)
 * [02
 
-  ### Website Redesign
+  ### AI Product Photography & Visuals
 
-  Modernising outdated websites and improving user experience.
+  Virtual product photography, lifestyle scenes and e-commerce imagery.
 
-  ↗](https://northcut.io/website-redesign/)
+  ↗](https://northcut.io/ai-product-photography/)
 * [03
 
-  ### Landing Pages
+  ### Graphic Design & Advertising Creatives
 
-  Dedicated sales and product pages.
+  Ad creatives, key visuals, social graphics and campaign assets.
 
-  ↗](https://northcut.io/landing-pages/)
+  ↗](https://northcut.io/advertising-creatives/)
 * [04
 
-  ### E-commerce
+  ### White-Label Creative Production
 
-  Designing and building online stores.
-
-  ↗](https://northcut.io/ecommerce/)
-* [05
-
-  ### Brand Identity
-
-  Logo, visual identity, typography and a consistent brand image.
-
-  ↗](https://northcut.io/services/#brand)
-* [06
-
-  ### Creative Content
-
-  Graphics, product photos and short video content.
-
-  ↗](https://northcut.io/services/#creative)
-* [07
-
-  ### Website Care & Maintenance
-
-  Hosting, updates, maintenance and development of websites.
-
-  ↗](https://northcut.io/website-care/)
-* [08
-
-  ### White Label Development
-
-  Subcontracting for marketing and creative agencies.
+  An external production partner for marketing and creative agencies.
 
   ↗](https://northcut.io/white-label/)
+* [05
 
-Before & after
+  ### Web Design & Development
 
-## From outdated to outstanding.
+  Websites and online stores that present your products well.
 
-Instead of telling you your website is weak, we show you how professional it could look. Drag the handle to compare.
-
-An example of the direction, not a real client site: both versions belong to a fictional brand.
+  ↗](https://northcut.io/web-design/)
 
 Why Northcut
 
-## Why work with us.
+## The craft of a studio, without the overhead.
+
+AI is how we produce. Taste, direction and quality control are why clients work with us.
 
 1
 
-### Tailored Design
+### Premium creative quality
 
-Websites designed around your business, not a template.
+Work that stands next to traditional production, reviewed shot by shot by a person.
 
 2
 
-### Fast & Responsive
+### Faster production cycles
 
-Quick to load and built for phones first.
+No location scouting, no set build, no reshoot days. Concepts move to final in days, not weeks.
 
 3
 
-### Business-Focused
+### Reduced production overhead
 
-Every page is planned to bring you enquiries.
+You pay for the creative and the result, not for crews, studios and logistics.
 
 4
 
-### Transparent Pricing
+### Human creative direction
 
-Clear scope and fixed costs agreed in writing.
+People write, direct, select, edit and retouch. AI is the production tool, not the idea.
 
 5
 
-### Direct Communication
+### Consistent brand aesthetics
 
-You talk to the person who designs and builds your site.
+Recurring characters, sets and styles keep every piece recognisably yours.
 
 6
 
-### Worldwide Service
+### Flexible creative output
 
-We work remotely with businesses in the UK, the US and beyond.
+New angles, seasons, formats and variations without starting from scratch.
 
-Pricing
+7
 
-## Clear starting prices.
+### Scalable content production
 
-Show prices in
+From a single launch film to a monthly flow of creatives for several channels.
 
-Starter
+8
 
-From £599
+### Global remote collaboration
 
-### Landing Page & One Page
+Briefs, reviews and delivery run online, for clients in the UK, the US and worldwide.
 
-* Individual design
-* Responsive website
-* Basic technical SEO
-* Contact form
-* Domain connection
-* Two rounds of revisions
+9
 
-[Get a quote ↗](https://northcut.io/contact/?package=starter)
+### Commercial-ready deliverables
 
-Business
+Files prepared for the platforms they will run on, ready for your team to publish.
 
-From £999
+Ways to work together
 
-### Professional Business Website
+## One project or a steady flow.
 
-* Up to 5 pages
-* Individual UI/UX design
-* Responsive on all devices
-* Performance optimisation
-* Technical SEO
-* Form integration
-* Basic analytics
-* Launch and handover
+No fixed public price list: every project is quoted on its scope, so you only pay for what you need.
 
-[Get a quote ↗](https://northcut.io/contact/?package=business)
+01
 
-Premium
+### Single Projects
 
-From £1,999
+One-off production: a product commercial, a virtual photoshoot, a launch campaign or a set of creatives. Fixed scope, fixed quote, agreed delivery date.
 
-### Advanced Digital Experience
+[Request a quote ↗](https://northcut.io/contact/)
 
-* Extended company website
-* Advanced individual design
-* Animations and interactions
-* Content management system (CMS)
-* Integrations with external services
-* Dedicated visual assets
-* Priority support within agreed hours
+02
 
-[Get a quote ↗](https://northcut.io/contact/?package=premium)
+### Monthly Creative Production
 
-Website Care
+A regular monthly flow of new videos, product images and ad creatives for brands and online stores that need fresh material every month.
 
-From £49/month
+[Request a quote ↗](https://northcut.io/contact/)
 
-### Monthly maintenance
+03
 
-* Help with hosting and domain
-* Uptime monitoring
-* Technical updates
-* Small content changes within the plan
-* Scope agreed in writing
+### Agency Partnerships
 
-[Get a quote ↗](https://northcut.io/contact/?package=website-care)
+Long-term white-label collaboration for agencies that need a reliable external production partner, under their own brand.
 
-Online shops start from £1,195 and, like custom functionality, are quoted individually. Brand identity from £249. Prices are starting prices for the scope listed; you always get a fixed quote before work starts. Payment: 50% upfront, 50% on completion. Hosting, domain and third-party subscriptions are paid by you directly. Prices in GBP, USD and EUR are set separately for each market.
+[Request a quote ↗](https://northcut.io/contact/)
 
-[Full pricing ↗](https://northcut.io/pricing/)
+Process
 
-Our process
+## How a project runs.
 
-## How we work together.
-
-The whole process runs remotely: video calls, shared documents and an online preview of your website.
+Everything runs remotely: briefs, reviews and delivery online, wherever you are.
 
 1. 01
 
-   ### Discovery
+   ### Share Your Vision
 
-   We learn about your business, your customers and your competitors.
+   You tell us about the product, the brand, the audience and where the material will run. Send reference photos and anything you already have.
 2. 02
 
-   ### Proposal & Strategy
+   ### Creative Direction
 
-   You get the scope, a fixed quote and a schedule.
+   We develop the concept, the visual style and the shot list, and agree the direction with you before production.
 3. 03
 
-   ### Design
+   ### Production
 
-   We design the visual concept and present it to you.
+   We create the material with AI tools, graphic design, editing and post-production, with review rounds agreed in the quote.
 4. 04
 
-   ### Development
+   ### Delivery
 
-   We build the approved design and its features.
-5. 05
-
-   ### Testing & Launch
-
-   We test responsiveness, speed and forms, then launch.
-6. 06
-
-   ### Ongoing Support
-
-   Optional Website Care to keep the site working and growing.
-
-Free website review
-
-## Is your website holding your business back?
-
-Get a free, personalised website review. Discover how your online presence could look, feel and perform better.
+   You receive the final files in the agreed formats, prepared for commercial use.
 
 About Northcut
 
 ## An independent studio, not a faceless agency.
 
-Northcut is an independent digital studio specialising in web design, development and visual experiences for modern businesses worldwide. We combine creative thinking, modern technology and a business-first approach to build websites that don’t just look good — they serve a purpose.
+Northcut is a small, independent creative production studio. We combine art direction, design and editing with AI production tools to make commercial-grade visuals faster and with fewer constraints than a traditional shoot.
 
-You work directly with the founder who designs and builds your site. No account managers, no hand-offs.
+You work directly with the founder who directs and produces your project. We make the creative work; we do not run ad campaigns or promise sales figures.
 
 [More about us ↗](https://northcut.io/about/)
 
@@ -320,47 +225,47 @@ FAQ
 
 ## Questions, answered.
 
-How much does a website cost?
+What does Northcut produce?
 
-A one-page website starts from £599, a business website with up to five pages from £999, and an advanced website from £1,999. Online shops start from £1,195 and are quoted individually. You get a fixed quote before any work starts.
+Product commercials and short-form video ads, product photography and lifestyle visuals, advertising creatives and brand visuals. We also design and build websites.
 
-How long does it take to build a website?
+How do you use AI?
 
-Usually 1–2 weeks for a one-page site and 2–4 weeks for a business website, counted from the day we receive your content.
+AI tools generate and extend imagery and footage. People handle the concept, direction, selection, editing, retouching and quality control. Nothing reaches you without being reviewed by a person.
 
-Can you redesign my existing website?
+Will the product look like my actual product?
 
-Yes. We review your current site, keep what works and rebuild it with a clearer structure and modern design.
+We work from your reference photos and check every image and shot against them. If a detail cannot be reproduced faithfully, we tell you instead of delivering something misleading.
 
-Will my website work on mobile devices?
+Who are the people in your videos and photos?
 
-Yes. Every site is designed and tested for phones, tablets and desktops.
+They are fictional, AI-generated characters. We do not create content depicting real, identifiable people without their written consent.
 
-Will I own my website?
+Who owns the final materials?
 
-Yes. After full payment you own the design and content created for you, and you receive the files and access details.
+After full payment you receive the right to use the final deliverables commercially, as set out in our Terms. Copyright protection for AI-generated material differs between countries; we explain what that means for your project before you commit.
 
-Do you provide hosting and maintenance?
+How much does a project cost?
 
-Hosting and the domain are registered in your name. Website Care plans from £49 a month cover monitoring, updates and small changes.
+Every project is quoted individually, based on the scope, the number of deliverables and the timeline. Tell us what you need and you will get a written quote within 2 working days.
 
-Do you work with international clients?
+How long does production take?
 
-Yes. We work remotely with businesses in the UK, the US and Europe. Prices are shown in GBP, USD and EUR.
+The timeline is agreed in the quote. A typical single project takes one to three weeks, depending on scope and review rounds.
 
-How does payment work?
+Do you run advertising campaigns?
 
-50% upfront to reserve your slot and 50% when the website is ready, before it goes live on your domain.
+No. We produce the creatives. We do not run Google Ads, Meta Ads or other paid campaigns, and we do not promise sales results or ad performance.
 
-Can you work with marketing agencies?
+Do you work with agencies?
 
-Yes. We offer white label development for agencies, under your brand.
+Yes. We offer white-label production under your brand, per project or as a monthly package, with an NDA on request.
 
 Start a project
 
-## Let’s talk about your website.
+## Tell us what you are making.
 
-Tell us about your business. You will get a reply within 2 working days, usually with first ideas.
+Share the product, the brand and where the material will run. You will get a reply within 2 working days.
 
 [hello@northcut.io](mailto:hello@northcut.io)
 

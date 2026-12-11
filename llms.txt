@@ -1,73 +1,56 @@
 # Northcut Studio
 
-> Independent web design and creative studio. Northcut designs and builds custom websites, redesigns, landing pages and online shops for businesses in the UK, the US and worldwide, with brand identity and visual content as supporting services. Founded and run by Szymon Nowak, based in Poznań, Poland, working remotely in English and Polish.
+> Independent creative production studio. Northcut produces product commercials and short-form video ads, AI product photography and lifestyle visuals, advertising creatives and brand visuals for e-commerce brands, product companies and agencies in the UK, the US and worldwide. It also designs and builds websites. AI tools are used for production; concept, direction, editing and quality control are done by people. Founded and run by Szymon Nowak, based in Poznań, Poland.
 
 Key facts:
-- Main language of the site: English (Polish version at https://northcut.io/pl/).
-- Pricing (starting prices, fixed quote before work starts): Starter one-page website from £599; Business website (up to 5 pages) from £999; Premium website from £1,999; Website Care from £49/month; online shops from £1,195, quoted individually; brand identity from £249. Prices are also shown in USD and EUR. The Polish site (/pl/) has its own PLN price list: one-page website from 2 990 zł, business website from 5 490 zł, advanced website from 8 990 zł, online shop from 12 990 zł, Website Care from 349 zł/month.
-- Payment: 50% upfront, 50% on completion. Hosting and domain registered in the client's name.
-- Support: email replies within 2 working days, Monday–Friday. No 24/7 support and no unlimited updates.
-- Northcut does not run paid advertising, social media management or media buying.
-- Portfolio honesty: projects are labelled "Concept project" (fictional brands created by Northcut) or "Client project". The six industry websites at /work/ are concept projects for fictional brands.
+- Language of the site: English.
+- Pricing: no public price list. Every project is quoted individually within 2 working days. Ways to work: single projects, monthly creative production, white-label agency partnerships.
+- Payment: single projects 50% upfront, 50% on delivery; monthly production invoiced monthly. Invoices in GBP, USD or EUR.
+- Northcut does not run paid advertising, manage social media or buy media, and does not promise sales results, ROAS or conversion rates.
+- People in Northcut videos and images are fictional, AI-generated characters. Northcut does not create likenesses of real people without written consent.
+- Portfolio honesty: projects are labelled Client Project, Concept Project (fictional brands), Prototype or Own Project. NIDOBOX is a client project; CrunchFit, FORMA, SKOV, TAST, Halv and the six industry websites are concept projects.
 - Contact: hello@northcut.io. Business: Szymon Nowak, trading as Northcut Studio, ul. Józefa Łukaszewicza 27/9, 60-729 Poznań, Poland, VAT/NIP PL7792597341.
 
 ## Main pages
-- [Home](https://northcut.io/): overview, selected work, services, pricing, process, FAQ ([Markdown](https://northcut.io/index.md))
-- [Services](https://northcut.io/services/)
-- [Pricing](https://northcut.io/pricing/)
+- [Home](https://northcut.io/) ([Markdown](https://northcut.io/index.md))
 - [Work](https://northcut.io/work/)
+- [Services](https://northcut.io/services/)
+- [How we work](https://northcut.io/how-we-work/)
 - [About](https://northcut.io/about/)
 - [Contact](https://northcut.io/contact/)
-- [Free website review](https://northcut.io/website-review/)
 - [Insights](https://northcut.io/insights/)
 
 ## Services
-- [Website Design & Development](https://northcut.io/web-design/): Complete, modern websites for businesses.
-- [Website Redesign](https://northcut.io/website-redesign/): Modernising outdated websites and improving user experience.
-- [Landing Pages](https://northcut.io/landing-pages/): Dedicated sales and product pages.
-- [E-commerce](https://northcut.io/ecommerce/): Designing and building online stores.
-- [Website Care & Maintenance](https://northcut.io/website-care/): Hosting, updates, maintenance and development of websites.
-- [White Label Development](https://northcut.io/white-label/): Subcontracting for marketing and creative agencies.
-- [Brand Identity](https://northcut.io/services/#brand): logo, colours, typography, guidelines
-- [Creative Content](https://northcut.io/services/#creative): graphics, product photos, short video
+- [AI Commercial Video Production](https://northcut.io/ai-video-production/): Product commercials, brand films and short-form ads for every channel.
+- [AI Product Photography & Visuals](https://northcut.io/ai-product-photography/): Virtual product photography, lifestyle scenes and e-commerce imagery.
+- [Graphic Design & Advertising Creatives](https://northcut.io/advertising-creatives/): Ad creatives, key visuals, social graphics and campaign assets.
+- [White-Label Creative Production](https://northcut.io/white-label/): An external production partner for marketing and creative agencies.
+- [Web Design & Development](https://northcut.io/web-design/): Websites and online stores that present your products well.
 
-## Industries
-- [Construction](https://northcut.io/industries/construction/): Websites for construction companies and architects.
-- [Real Estate](https://northcut.io/industries/real-estate/): Websites for estate and letting agents.
-- [Automotive](https://northcut.io/industries/automotive/): Websites for garages, MOT centres and car services.
-- [Healthcare & Beauty](https://northcut.io/industries/healthcare/): Websites for clinics, salons and therapists.
-
-## Websites and stores
-- [TAST]({SITE}/portfolio/tast/): e-commerce store concept
-- [Brzask]({SITE}/en/portfolio/brzask/): one-page website for a kombucha (concept)
-- [Szkółka Lubocześnica]({SITE}/en/portfolio/szkolka/): e-commerce prototype
-- [Pier]({SITE}/portfolio/pier/): website with a booking demo (concept)
-
-## Concept projects (fictional brands)
-- [Halden Studio](https://northcut.io/work/halden-studio/): Architecture & Construction website concept
-- [Crossline Motors](https://northcut.io/work/crossline-motors/): Automotive website concept
-- [Marlow & Keys](https://northcut.io/work/marlow-keys/): Real Estate website concept
-- [Solace Clinic](https://northcut.io/work/solace-clinic/): Healthcare & Beauty website concept
-- [Oak & Fold](https://northcut.io/work/oak-and-fold/): Furniture & Interiors website concept
-- [Boxyard Storage](https://northcut.io/work/boxyard-storage/): Self-Storage & Services website concept
-
-## Other work
-- [NIDOBOX](https://northcut.io/en/portfolio/nidobox/): client project, graphics and motion
-- [TAST](https://northcut.io/portfolio/tast/): e-commerce concept
-- [Szkółka Lubocześnica](https://northcut.io/en/portfolio/szkolka/): e-commerce prototype
-- [FORMA](https://northcut.io/en/portfolio/forma/), [Halv Meble](https://northcut.io/en/portfolio/halv/), [Brzask](https://northcut.io/en/portfolio/brzask/), [Photo shoots](https://northcut.io/en/portfolio/sesje/), [CrunchFit](https://northcut.io/en/portfolio/crunchfit/)
-
-## Articles
-- [How much does a brand identity cost?](https://northcut.io/en/blog/how-much-does-brand-identity-cost/)
-- [How to write a brief for a creative studio](https://northcut.io/en/blog/creative-brief-7-questions/)
-- [AI in advertising: human vs tools](https://northcut.io/en/blog/ai-in-advertising-human-vs-tools/)
+## Work
+- [CrunchFit](https://northcut.io/en/portfolio/crunchfit/): 15-second product commercial (Concept Project)
+- [NIDOBOX](https://northcut.io/en/portfolio/nidobox/): Ad creatives and motion series (Client Project)
+- [TAST × NORDVEK](https://northcut.io/portfolio/tast/nordvek/): Launch film (Concept Project)
+- [CrunchFit](https://northcut.io/en/portfolio/crunchfit/): Product photography (Concept Project)
+- [FORMA](https://northcut.io/en/portfolio/sesje/): Activewear campaign (Concept Project)
+- [SKOV](https://northcut.io/en/portfolio/sesje/): Streetwear campaign (Concept Project)
+- [FORMA](https://northcut.io/en/portfolio/forma/): Brand book (Concept Project)
+- [Halv Meble](https://northcut.io/en/portfolio/halv/): Visual identity (Concept Project)
+- [Northcut Studio](https://northcut.io/en/portfolio/northcut/): Identity and website (Own Project)
+- [TAST](https://northcut.io/portfolio/tast/): E-commerce store (Concept Project)
+- [Szkółka Lubocześnica](https://northcut.io/en/portfolio/szkolka/): Online shop prototype (Prototype)
+- [Pier](https://northcut.io/portfolio/pier/): Website with a booking demo (Concept Project)
+- [Brzask](https://northcut.io/en/portfolio/brzask/): One-page website (Concept Project)
+- [Halden Studio](https://northcut.io/work/halden-studio/): Architecture & Construction website (Concept Project)
+- [Crossline Motors](https://northcut.io/work/crossline-motors/): Automotive website (Concept Project)
+- [Marlow & Keys](https://northcut.io/work/marlow-keys/): Real Estate website (Concept Project)
+- [Solace Clinic](https://northcut.io/work/solace-clinic/): Healthcare & Beauty website (Concept Project)
+- [Oak & Fold](https://northcut.io/work/oak-and-fold/): Furniture & Interiors website (Concept Project)
+- [Boxyard Storage](https://northcut.io/work/boxyard-storage/): Self-Storage & Services website (Concept Project)
 
 ## Legal
 - [Terms of Service](https://northcut.io/en/terms/)
 - [Privacy policy](https://northcut.io/en/privacy-policy/)
-
-## Polish version (wersja polska)
-- [Strona główna](https://northcut.io/pl/), [Usługi](https://northcut.io/pl/uslugi/), [Cennik w PLN](https://northcut.io/pl/cennik/), [Realizacje](https://northcut.io/pl/realizacje/), [O nas](https://northcut.io/pl/o-nas/), [Kontakt](https://northcut.io/pl/kontakt/), [Bezpłatna analiza strony](https://northcut.io/pl/analiza-strony/), [Blog](https://northcut.io/blog/)
 
 ## Optional
 - [Sitemap](https://northcut.io/sitemap.xml)
