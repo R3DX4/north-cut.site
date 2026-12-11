@@ -1,77 +1,99 @@
 ---
-title: "Website Design & Development | Northcut Studio"
-description: "We design and build websites that explain what you do in seconds, look as good as your work and turn visitors into enquiries. Every site is custom-coded, r"
+title: "Web design & development | Northcut creative studio"
+description: "Custom websites, landing pages and online stores designed and built by Northcut, the natural home for your product films and imagery. Fast, responsive and handed over to you."
 url: https://northcut.io/web-design/
 language: en
-updated: 2026-12-07
+updated: 2026-12-11
 ---
 
-[Home](https://northcut.io/) / [Services](https://northcut.io/services/) / Website Design & Development
+[Home](https://northcut.io/) / [Services](https://northcut.io/services/) / Web Design & Development
 
-Website Design & Development
+Web Design & Development
 
-# Custom websites, designed for your business and built to load fast.
+# Websites that show your work at its best.
 
-We design and build websites that explain what you do in seconds, look as good as your work and turn visitors into enquiries. Every site is custom-coded, responsive and handed over to you.
+Alongside creative production we design and build websites, landing pages and online stores. They are the natural home for the films and imagery we produce: custom-coded, fast and responsive.
 
-[Start a project ↗](https://northcut.io/contact/)[From £999](https://northcut.io/pricing/)
+[Start a project ↗](https://northcut.io/contact/)[How we work](https://northcut.io/how-we-work/)
 
-What’s included
+What we make
 
-## Everything you need, nothing you don’t.
+## Deliverables.
 
-* Individual design, not a template
-* Responsive on phones, tablets and desktops
-* Fast loading and technical SEO
-* Contact and enquiry forms
-* Analytics set-up
-* Launch on your domain and full handover
+* Custom website design and development
+* Landing pages for launches and campaigns
+* Online stores on a proven platform such as Shopify
+* Website redesigns
+* Integration of your video and product imagery
+* Ongoing care and small updates by arrangement
 
-Who it’s for
+Details
 
-## A good fit if…
+## Good to know.
 
-* Small and medium businesses that need a professional first impression
-* Companies whose current site no longer reflects their quality
-* New brands launching a product or service
+### Custom, not a template
+
+Every site is designed for the brand and built to load fast.
+
+### Responsive
+
+Designed and tested for phones, tablets and desktops.
+
+### Ownership
+
+Hosting and domain in your name; you receive the files and access.
+
+### Content
+
+We can produce the imagery and video the site needs in the same project.
 
 Related work
 
 ## Examples.
 
-[Concept project
+Concept and client projects, labelled as such.
+
+[Concept Project
 
 ### TAST
 
-E-commerce store](https://northcut.io/portfolio/tast/)[Concept project
-
-### Brzask
-
-One-page website for a kombucha](https://northcut.io/en/portfolio/brzask/)[Prototype
+E-commerce store](https://northcut.io/portfolio/tast/)[Prototype
 
 ### Szkółka Lubocześnica
 
-E-commerce prototype](https://northcut.io/en/portfolio/szkolka/)[Concept project
+Online shop prototype](https://northcut.io/en/portfolio/szkolka/)[Concept Project
 
 ### Pier
 
-Website with a booking demo](https://northcut.io/portfolio/pier/)
+Website with a booking demo](https://northcut.io/portfolio/pier/)[Concept Project
+
+### Brzask
+
+One-page website](https://northcut.io/en/portfolio/brzask/)
+
+A good fit for
+
+## Who it’s for.
+
+* Brands launching a product and its website together
+* Online stores that want their own site next to marketplaces
+* Businesses whose site no longer matches the quality of their work
 
 FAQ
 
-## Good to know.
+## Questions.
+
+Do you still build websites?
+
+Yes. Web design is part of the studio, next to creative production.
 
 How long does a website take?
 
-Most business websites take 2–4 weeks from the day we receive your content.
-
-Do I need to provide the text?
-
-You provide the facts about your business. We can write or edit the copy as an add-on.
+Most websites take two to four weeks from the day we receive the content. The timeline is agreed in the quote.
 
 ## Have a project in mind?
 
-Tell us about your business and what the website should achieve. You will get a reply within 2 working days.
+Tell us about the product, the brand and where the material will run. You will get a reply within 2 working days.
 
 [Start a project ↗](https://northcut.io/contact/)
 

@@ -1,5 +1,5 @@
 <!-- Markdown version of https://northcut.io/en/blog/how-much-does-brand-identity-cost/ for AI assistants and LLM tools. lang=en -->
-> What drives the price of a visual identity, what it should include and what to watch for in a quote. With Northcut pricing: the Start package from $320 / €280.
+> What drives the price of a visual identity, what it should include and what to watch for in a quote. And how Northcut quotes brand work.
 
 Source: https://northcut.io/en/blog/how-much-does-brand-identity-cost/
 
@@ -7,7 +7,7 @@ Source: https://northcut.io/en/blog/how-much-does-brand-identity-cost/
 
 By Szymon Nowak, Northcut Studio · Published: 5 December 2026
 
-**Short answer.** The price of a visual identity depends mostly on scope: a simple set (logo, colours, typefaces) costs much less than a full system with templates and usage rules for many channels. Prices vary widely, so compare scope, not just the figure. At Northcut, the Start package (visual identity and a starter template set) begins at $320 / €280.
+**Short answer.** The price of a visual identity depends mostly on scope: a simple set (logo, colours, typefaces) costs much less than a full system with templates and usage rules for many channels. Prices vary widely, so compare scope, not just the figure. At Northcut, every brand project is quoted individually after a short brief.
 
 ## What drives the price
 
@@ -34,14 +34,7 @@ By Szymon Nowak, Northcut Studio · Published: 5 December 2026
 
 ## How we price at Northcut
 
-We work in packages, so it is clear from the start what the price covers:
-
-- **Start, from $320 / €280:** visual identity and a starter template set.
-- **Social, from $540 / €470 per month:** ongoing production of social media content: posts, carousels and stories, ready for your team to publish.
-- **Pro, from $800 / €700 per month:** everything in Social plus video every month.
-- **Brand & Website, from $2,990 / €2,590:** a complete identity, brand book and a custom-coded website.
-
-We set the final price after the brief. Hosting, domains and paid licences are not included. See the full [pricing](https://northcut.io/en/#pakiety).
+We do not use a fixed public price list. After a short brief you get a written quote with the scope, the number of revision rounds and the delivery date. See [how we work](https://northcut.io/how-we-work/).
 
 ## Frequently asked questions
 
@@ -57,13 +50,8 @@ With a brief: who you are, who you work for and where you will use the brand. Se
 
 We agree the revision scope before work begins; in the Northcut process there are two rounds of revisions. Whichever studio you work with, ask about this directly.
 
-### Can I start with Start and move to a monthly plan later?
-
-Yes. The Social and Pro packages are a natural next step once the identity and templates are in place.
-
-Questions about pricing or your brief?
-
-[Send an enquiry](https://northcut.io/en/#kontakt) or email [hello@northcut.io](mailto:hello@northcut.io).
+Can identity work lead into regular content production?
+Yes. Once the identity is in place, we can produce imagery, video and ad creatives in that style, per project or as monthly production.
 
 ## Read next
 

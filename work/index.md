@@ -1,9 +1,9 @@
 ---
-title: "Work: websites, stores and brands | Northcut Studio"
-description: "E-commerce stores, websites, concept websites for six industries, brand identities and visual content. Concept and client projects are clearly labelled."
+title: "Work: commercial films, product photography & creatives | Northcut"
+description: "Portfolio of Northcut creative studio: commercial films, product photography, advertising creatives, brand visuals and web experiences. Client and concept projects clearly labelled."
 url: https://northcut.io/work/
 language: en
-updated: 2026-12-07
+updated: 2026-12-11
 ---
 
 [Home](https://northcut.io/) / Work
@@ -12,89 +12,93 @@ Work
 
 # Selected work.
 
-We label every project honestly: **Concept project** for work we created for fictional brands, **Prototype** for working prototypes and **Client project** for commercial work.
+Films, imagery, creatives, brands and websites. Every project carries a label: **Client Project** for commercial work, **Concept Project** for spec work with fictional brands, **Prototype** and **Own Project**.
 
-## Websites & stores
+[All](#all)[Commercial Films](#films)[Product Photography](#photo)[Advertising Creatives](#creatives)[Brand Visuals](#brand)[Web Experiences](#web)
 
-[Concept project
-
-### TAST
-
-E-commerce store](https://northcut.io/portfolio/tast/)[Concept project
-
-### Brzask
-
-One-page website for a kombucha](https://northcut.io/en/portfolio/brzask/)[Prototype
-
-### Szkółka Lubocześnica
-
-E-commerce prototype](https://northcut.io/en/portfolio/szkolka/)[Concept project
-
-### Pier
-
-Website with a booking demo](https://northcut.io/portfolio/pier/)[Client project
-
-### NIDOBOX
-
-Graphics and motion](https://northcut.io/en/portfolio/nidobox/)[Own project
-
-### Northcut Studio
-
-Website and identity](https://northcut.io/en/portfolio/northcut/)
-
-## Websites by industry
-
-Six concept websites, each with its own case study, live demo, colours and typography.
-
-[Concept project
-
-### Architecture & Construction
-
-Web design · Development](https://northcut.io/work/halden-studio/)[Concept project
-
-### Automotive
-
-Web design · Branding](https://northcut.io/work/crossline-motors/)[Concept project
-
-### Real Estate
-
-Web design · Development](https://northcut.io/work/marlow-keys/)[Concept project
-
-### Healthcare & Beauty
-
-Web design · Visual identity](https://northcut.io/work/solace-clinic/)[Concept project
-
-### Furniture & Interiors
-
-Web design · Art direction](https://northcut.io/work/oak-and-fold/)[Concept project
-
-### Self-Storage & Services
-
-Web design · Digital experience](https://northcut.io/work/boxyard-storage/)
-
-## Brand & creative
-
-[Concept project
-
-### FORMA
-
-Brand book](https://northcut.io/en/portfolio/forma/)[Concept project
-
-### Halv Meble
-
-Visual identity](https://northcut.io/en/portfolio/halv/)[Concept project
-
-### Photo shoots
-
-Photography](https://northcut.io/en/portfolio/sesje/)[Concept project
+[![](https://northcut.io/portfolio/crunchfit/poster.jpg)▶Concept Project
 
 ### CrunchFit
 
-Video and photo](https://northcut.io/en/portfolio/crunchfit/)
+15-second product commercial](https://northcut.io/en/portfolio/crunchfit/)[![](https://northcut.io/portfolio/nidobox/poster.jpg)▶Client Project
 
-## Have a project in mind?
+### NIDOBOX
 
-Tell us about your business and what the website should achieve. You will get a reply within 2 working days.
+Ad creatives and motion series](https://northcut.io/en/portfolio/nidobox/)[Concept Project
+
+### FORMA
+
+Activewear campaign](https://northcut.io/en/portfolio/sesje/)[![](https://northcut.io/portfolio/tast/nordvek/media/film-poster.jpg)▶Concept Project
+
+### TAST × NORDVEK
+
+Launch film](https://northcut.io/portfolio/tast/nordvek/)[Concept Project
+
+### CrunchFit
+
+Product photography](https://northcut.io/en/portfolio/crunchfit/)[Concept Project
+
+### SKOV
+
+Streetwear campaign](https://northcut.io/en/portfolio/sesje/)[Concept Project
+
+### FORMA
+
+Brand book](https://northcut.io/en/portfolio/forma/)[Concept Project
+
+### Halv Meble
+
+Visual identity](https://northcut.io/en/portfolio/halv/)[Own Project
+
+### Northcut Studio
+
+Identity and website](https://northcut.io/en/portfolio/northcut/)[Concept Project
+
+### TAST
+
+E-commerce store](https://northcut.io/portfolio/tast/)[Prototype
+
+### Szkółka Lubocześnica
+
+Online shop prototype](https://northcut.io/en/portfolio/szkolka/)[Concept Project
+
+### Pier
+
+Website with a booking demo](https://northcut.io/portfolio/pier/)[Concept Project
+
+### Brzask
+
+One-page website](https://northcut.io/en/portfolio/brzask/)[Concept Project
+
+### Halden Studio
+
+Architecture & Construction website](https://northcut.io/work/halden-studio/)[Concept Project
+
+### Crossline Motors
+
+Automotive website](https://northcut.io/work/crossline-motors/)[Concept Project
+
+### Marlow & Keys
+
+Real Estate website](https://northcut.io/work/marlow-keys/)[Concept Project
+
+### Solace Clinic
+
+Healthcare & Beauty website](https://northcut.io/work/solace-clinic/)[Concept Project
+
+### Oak & Fold
+
+Furniture & Interiors website](https://northcut.io/work/oak-and-fold/)[Concept Project
+
+### Boxyard Storage
+
+Self-Storage & Services website](https://northcut.io/work/boxyard-storage/)
+
+Brands marked Concept Project are fictional and were created by Northcut to show our approach. Products, people and places in them are AI-generated. NIDOBOX is a client project; its brand identity belongs to the client.
+
+## Want work like this for your brand?
+
+Tell us about the product, the brand and where the material will run. You will get a reply within 2 working days.
 
 [Start a project ↗](https://northcut.io/contact/)
 

@@ -3,7 +3,7 @@ title: "Crossline Motors: Automotive website concept | Northcut Studio"
 description: "Concept website for Crossline Motors, a fictional automotive business. Design approach, colours, typography and features."
 url: https://northcut.io/work/crossline-motors/
 language: en
-updated: 2026-12-07
+updated: 2026-12-11
 ---
 
 [Home](https://northcut.io/) / [Work](https://northcut.io/work/) / Crossline Motors
@@ -63,7 +63,7 @@ Full page
 
 ## Want a website like this?
 
-Tell us about your business and what the website should achieve. You will get a reply within 2 working days.
+Tell us about your brand and what the website should do. You will get a reply within 2 working days.
 
 [Start a project ↗](https://northcut.io/contact/)
 

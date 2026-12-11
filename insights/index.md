@@ -3,7 +3,7 @@ title: "Insights: articles on websites and branding | Northcut Studio"
 description: "Practical articles about websites, briefs, branding and creative work for small businesses."
 url: https://northcut.io/insights/
 language: en
-updated: 2026-12-07
+updated: 2026-12-11
 ---
 
 [Home](https://northcut.io/) / Insights
@@ -28,9 +28,9 @@ How a creative studio uses AI tools for image and video, what a human is respons
 
 ↗](https://northcut.io/en/blog/ai-in-advertising-human-vs-tools/)
 
-## Have a project in mind?
+## Want a website like this?
 
-Tell us about your business and what the website should achieve. You will get a reply within 2 working days.
+Tell us about your brand and what the website should do. You will get a reply within 2 working days.
 
 [Start a project ↗](https://northcut.io/contact/)
 

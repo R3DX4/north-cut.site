@@ -1,18 +1,18 @@
 ---
-title: "Contact: start a project | Northcut Studio"
-description: "Tell us about your business and your website project. Reply within 2 working days."
+title: "Start a project | Northcut creative production studio"
+description: "Tell us about your product, brand and project: commercial video, product photography, ad creatives, white-label production or a website. Reply within 2 working days."
 url: https://northcut.io/contact/
 language: en
-updated: 2026-12-07
+updated: 2026-12-11
 ---
 
 [Home](https://northcut.io/) / Contact
 
 Start a project
 
-# Let’s talk about your website.
+# Tell us what you are making.
 
-The more you tell us, the better our first reply. You will hear from us within 2 working days.
+The more you tell us, the better our first reply. You will get a written quote or first questions within 2 working days.
 
 ## Direct contact
 

@@ -1,66 +1,66 @@
 ---
-title: "About Northcut Studio"
-description: "Northcut is an independent digital studio specialising in web design, development and visual experiences for modern businesses worldwide."
+title: "About Northcut: independent creative production studio"
+description: "Northcut is an independent creative production studio combining human creative direction with AI production tools, for brands, online stores and agencies worldwide."
 url: https://northcut.io/about/
 language: en
-updated: 2026-12-07
+updated: 2026-12-11
 ---
 
 [Home](https://northcut.io/) / About
 
 About
 
-# An independent digital studio.
+# An independent creative production studio.
 
-Northcut is an independent digital studio specialising in web design, development and visual experiences for modern businesses worldwide. We combine creative thinking, modern technology and a business-first approach to build websites that don’t just look good — they serve a purpose.
+Northcut makes product films, imagery and creatives for brands, online stores and agencies. We use AI as a production tool, the way a studio uses cameras and lights. The ideas, the direction and the final say stay human.
 
 Founder
 
 ## Szymon Nowak
 
-Northcut is run by its founder, Szymon Nowak, from Poznań, Poland, working remotely with businesses in the UK, the US and Europe.
+Northcut is run by its founder, Szymon Nowak, from Poznań, Poland, working remotely with clients in the UK, the US and Europe.
 
-When you work with Northcut, you talk directly to the person who designs and builds your website. That keeps communication simple and decisions fast. For larger projects we work with trusted specialists, and you always know who is involved.
+Szymon has a background in IT and data science, and directs, designs and produces Northcut’s work himself. You talk directly to the person making your project. For larger productions we bring in trusted specialists, and you always know who is involved.
 
-How we work
+What you can expect
 
-## What you can expect.
+## How we work.
 
 1
 
-### Tailored Design
+### Premium creative quality
 
-Websites designed around your business, not a template.
+Work that stands next to traditional production, reviewed shot by shot by a person.
 
 2
 
-### Fast & Responsive
+### Faster production cycles
 
-Quick to load and built for phones first.
+No location scouting, no set build, no reshoot days. Concepts move to final in days, not weeks.
 
 3
 
-### Business-Focused
+### Reduced production overhead
 
-Every page is planned to bring you enquiries.
+You pay for the creative and the result, not for crews, studios and logistics.
 
 4
 
-### Transparent Pricing
+### Human creative direction
 
-Clear scope and fixed costs agreed in writing.
+People write, direct, select, edit and retouch. AI is the production tool, not the idea.
 
 5
 
-### Direct Communication
+### Consistent brand aesthetics
 
-You talk to the person who designs and builds your site.
+Recurring characters, sets and styles keep every piece recognisably yours.
 
 6
 
-### Worldwide Service
+### Flexible creative output
 
-We work remotely with businesses in the UK, the US and beyond.
+New angles, seasons, formats and variations without starting from scratch.
 
 Company details
 
@@ -76,7 +76,7 @@ Company details
 
 ## Have a project in mind?
 
-Tell us about your business and what the website should achieve. You will get a reply within 2 working days.
+Tell us about the product, the brand and where the material will run. You will get a reply within 2 working days.
 
 [Start a project ↗](https://northcut.io/contact/)
 

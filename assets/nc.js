@@ -30,6 +30,40 @@
     d.querySelectorAll('.cur button').forEach(function (b) { b.addEventListener('click', function () { setCur(b.getAttribute('data-c')); }); });
   }
 
+
+  /* v3: lazy video tiles: load and play muted when visible, pause when not (no autoplay with reduced motion) */
+  var vids = d.querySelectorAll('.md video[data-src]');
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function load(v) {
+    if (v.getAttribute('data-ok')) return; v.setAttribute('data-ok', '1');
+    var wb = v.getAttribute('data-webm');
+    if (wb) { var s1 = d.createElement('source'); s1.src = wb; s1.type = 'video/webm'; v.appendChild(s1); }
+    var s2 = d.createElement('source'); s2.src = v.getAttribute('data-src'); s2.type = 'video/mp4'; v.appendChild(s2); v.load();
+  }
+  if (vids.length && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var v = e.target;
+        if (e.isIntersecting) { load(v); if (!still) { var p = v.play(); if (p && p.catch) p.catch(function () {}); v.parentNode.classList.add('on'); } }
+        else if (!v.paused) { v.pause(); v.parentNode.classList.remove('on'); }
+      });
+    }, { threshold: 0.35 });
+    vids.forEach(function (v) { io.observe(v); if (still) v.setAttribute('controls', ''); });
+  }
+
+  /* v3: work filter (tabs with data-f, tiles with data-cat); deep links like /work/#films */
+  var tabs = d.querySelector('[data-filter]');
+  if (tabs) {
+    var tiles = d.querySelectorAll('.ct[data-cat]');
+    var setF = function (f) {
+      if (!tabs.querySelector('[data-f="' + f + '"]')) f = 'all';
+      tabs.querySelectorAll('[data-f]').forEach(function (a) { a.setAttribute('aria-pressed', a.getAttribute('data-f') === f); });
+      tiles.forEach(function (t) { t.hidden = !(f === 'all' || (' ' + t.getAttribute('data-cat') + ' ').indexOf(' ' + f + ' ') > -1); });
+    };
+    tabs.addEventListener('click', function (e) { var a = e.target.closest('[data-f]'); if (!a) return; e.preventDefault(); var f = a.getAttribute('data-f'); setF(f); history.replaceState(null, '', f === 'all' ? location.pathname : '#' + f); });
+    setF((location.hash || '#all').slice(1));
+  }
+
   /* before / after */
   d.querySelectorAll('.ba input').forEach(function (r) {
     var ba = r.closest('.ba');
