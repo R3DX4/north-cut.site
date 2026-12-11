@@ -1,125 +1,57 @@
-NORTHCUT: AKTUALIZACJA "INDEPENDENT WEB & CREATIVE STUDIO"
-==========================================================
-
-Nie publikuj przed akceptacją. Najpierw obejrzyj zmiany lokalnie albo na osobnej gałęzi.
+NORTHCUT v3: AI-POWERED CREATIVE PRODUCTION STUDIO
+==================================================
+Nie publikuj na produkcji przed akceptacją. Najpierw wgraj na osobną gałąź i obejrzyj.
 
 JAK WGRAĆ (GitHub, osobna gałąź)
-1. W repozytorium strony: przełącznik gałęzi › wpisz "update-web-studio" › Create branch.
-2. Na tej gałęzi: Add file › Upload files › przeciągnij CAŁĄ zawartość tego folderu (nie sam folder).
-3. Commit: "Rozszerzenie oferty: strony www, cennik, portfolio, formularz".
-4. Po akceptacji: Pull request do main › Merge. Dopiero wtedy zmiany trafią na northcut.io.
-Pliki assets/site.css i assets/consent.js NIE są w paczce: zostają Twoje obecne.
+1. W repozytorium: przełącznik gałęzi › wpisz "v3-creative" › Create branch.
+2. Na tej gałęzi: Add file › Upload files › przeciągnij CAŁĄ zawartość rozpakowanej paczki
+   northcut-v3-creative.zip (foldery i pliki, nie sam folder). 69 plików, jeden upload.
+3. Commit: "v3: repozycjonowanie na creative production studio".
+4. (Opcjonalnie) usuń 17 starych plików .md z listy do-usuniecia.txt
+   (to markdownowe kopie stron, które teraz są przekierowaniami).
+5. Po akceptacji: Pull request do main › Merge. Dopiero wtedy zmiany trafią na northcut.io.
 
-ZMIENIONE PLIKI
-- index.html, en/index.html
-  hero (nowy opis, CTA, "dostępni na całym świecie"), 5 usług, sekcja "czego nie robimy",
-  Dlaczego Northcut (6 punktów), Realizacje z filtrami i oznaczeniami (Klient/Prototyp/Koncept/Własny projekt),
-  proces w 6 etapach, cennik w 3 kategoriach (PL: PLN, EN: przełącznik USD/EUR),
-  "Przyjmujemy wybrane nowe projekty" zamiast pilotażu, nowe FAQ, rozszerzony formularz,
-  meta, Open Graph, dane strukturalne (ProfessionalService + FAQPage), hreflang z x-default,
-  w animacji hero "Social media" zmienione na "Kreacje / Creatives",
-  w przewijanej galerii dodane NIDOBOX (wideo) i Szkółka Lubocześnica.
-- assets/contact.js  nowa obsługa formularza (opis niżej)
+CO SIĘ ZMIENIŁO
+- Design bez zmian: te same kolory, czcionki, logo, przyciski, animacje (przewijana galeria w hero
+  pokazuje teraz zdjęcia i kadry z prac kreatywnych w pionie 4:5).
+- Nowe pozycjonowanie: hero "Creative production. Reimagined.", CTA Start a project / Explore our work.
+- Nowa hierarchia usług (5 podstron):
+  /ai-video-production/      AI Commercial Video Production (główna)
+  /ai-product-photography/   AI Product Photography & Visuals (główna)
+  /advertising-creatives/    Graphic Design & Advertising Creatives
+  /white-label/              White-Label Creative Production (dla agencji)
+  /web-design/               Web Design & Development (usługa dodatkowa)
+- Portfolio /work/ z filtrami: Commercial Films, Product Photography, Advertising Creatives,
+  Brand Visuals, Web Experiences (działają też linki typu /work/#films).
+  Każda praca ma etykietę: Client Project (NIDOBOX), Concept Project, Prototype, Own Project.
+  Wideo (CrunchFit, NIDOBOX, TAST) ładuje się dopiero, gdy jest widoczne, gra wyciszone w pętli,
+  zatrzymuje się po zjechaniu z ekranu; przy "ograniczonym ruchu" w systemie nie gra samo.
+- /how-we-work/ zamiast /pricing/: 3 modele współpracy (Single Projects, Monthly Creative Production,
+  Agency Partnerships), proces 4 kroki, brak publicznego cennika, wycena indywidualna.
+- Formularz: Name, Company, Email, Website or product URL, Type of creative project (8 typów),
+  Estimated budget, Expected delivery date, Project description (+ opcjonalny link do plików).
+  Działa jak dotąd: bez data-endpoint otwiera program pocztowy i mówi wprost, że wiadomość
+  dotrze dopiero po kliknięciu "Wyślij". Nigdy nie pokazuje "wysłano" bez potwierdzenia serwera.
+- Sekcje: Why Northcut (9 przewag), FAQ (AI, zgodność z produktem, prawa, postacie AI, ceny,
+  brak prowadzenia kampanii), O nas, kontakt.
+- SEO: nowe tytuły, opisy, Open Graph, nowy og-image.png, dane strukturalne (ProfessionalService,
+  Service, FAQPage, ItemList, BreadcrumbList), sitemap.xml, llms.txt, wersje .md stron.
+- Strona jest po angielsku. Stare strony PL (/pl/...) i usunięte podstrony
+  (pricing, website-review, website-redesign, landing-pages, ecommerce, website-care, industries/*)
+  przekierowują na nowe odpowiedniki. Polskie opisy realizacji (/portfolio/...) i blog PL zostały.
+- Artykuł "How much does a brand identity cost" nie podaje już starych cen pakietów.
 
-NOWE PLIKI
-- assets/ui.js                         filtry portfolio + przełącznik waluty
-- strony-internetowe/index.html        podstrona usług webowych PL
-- en/web-design-development/index.html podstrona usług webowych EN
-- portfolio/nidobox/index.html, en/portfolio/nidobox/index.html
-- portfolio/nidobox/nidobox-reel.mp4, poster.jpg (animowana seria 4:5, 19 s)
-- portfolio/szkolka/index.html, en/portfolio/szkolka/index.html, portfolio/szkolka/img/mock-1..3.jpg
-- portfolio/tast/index.html, draw.js, cover.jpg  koncept sklepu TAST (ładowanie, katalog, filtry, podgląd, koszyk bez płatności)
-- portfolio/tast/nordvek/  strona kolaboracji TAST × NORDVEK (film, zakładki, filtry, kampania); media/ to tymczasowe grafiki do podmiany z Higgsfield
-- portfolio/northcut/index.html, en/portfolio/northcut/index.html, portfolio/northcut/img/mock-1..3.jpg
-- sitemap.xml, robots.txt
-- _headers                             nagłówki bezpieczeństwa (działa na Cloudflare Pages)
-- functions/api/contact.js             opcjonalny backend formularza dla Cloudflare Pages
-(+ wcześniejsze: portfolio/sesje, brzask, forma, nidobox/img)
+CZEGO NIE MA (świadomie)
+- Żadnych wymyślonych klientów, opinii, wyników, liczb. Jedyny projekt klienta: NIDOBOX.
+- Brak obietnic sprzedaży, ROAS, konwersji. Jasno: nie prowadzimy kampanii Ads.
+- Brak losowych zdjęć stockowych: tylko Twoje prace.
 
-FORMULARZ: WAŻNE
-Statyczna strona sama nie wysyła e-maili. Obecnie (data-endpoint="" w formularzu):
-- formularz waliduje pola i otwiera program pocztowy z gotową wiadomością,
-- komunikat mówi wprost, że wiadomość dotrze dopiero po kliknięciu "Wyślij" w programie pocztowym,
-- NIGDY nie pokazuje "wysłano", jeśli serwer nie potwierdził odbioru.
-Żeby wysyłka działała bezpośrednio ze strony, wybierz jedno:
-A) Cloudflare Pages: ustaw w panelu zmienne RESEND_API_KEY, CONTACT_TO, CONTACT_FROM
-   i wpisz data-endpoint="/api/contact" w formularzach (index.html, en/index.html, obie podstrony www).
-B) Zewnętrzna usługa formularzy (np. Formspree): wpisz jej adres w data-endpoint.
-Klucze trzymaj tylko w panelu hostingu, nigdy w repozytorium.
+DO DECYZJI / PRZED PUBLIKACJĄ
+- Regulamin (/en/terms/) nadal opisuje głównie strony WWW. Przed sprzedażą produkcji wideo
+  i zdjęć warto go uzupełnić o licencję na materiały, materiały generowane przez AI,
+  postacie fikcyjne i zgodność z produktem.
+- Prawa autorskie do materiałów AI: w FAQ jest uczciwa informacja, że ochrona zależy od kraju.
+- Calendly i LinkedIn: puste (przyciski pojawią się po uzupełnieniu w site3.py / site2.py).
+- Wysyłka formularza: patrz poprzednia instrukcja (Formspree albo Cloudflare Pages + /api/contact).
 
-DO POTWIERDZENIA PRZED PUBLIKACJĄ
-- NIDOBOX: zgoda klienta na publikację grafik w portfolio. Rozwiązania cyfrowe (CRM itp.)
-  celowo NIE są opisane: dodamy je po potwierdzeniu zakresu i zgody.
-- Ceny USD pakietów Start/Social/Pro ($320 / $540 / $800 mies.) to moja propozycja,
-  bo dotąd były tylko w EUR (€280 / €470 / €700). Popraw, jeśli chcesz inne.
-- Polityka prywatności: dopisz nowe pola formularza (firma, kraj, budżet, termin)
-  i ewentualnego dostawcę wysyłki (np. Resend/Formspree).
-- Wpisy bloga, starsze strony portfolio (sesje, brzask, forma, halv, pier, crunchfit)
-  są tylko po polsku; wersja EN kieruje do nich bez tłumaczenia.
-- Jeśli masz już sitemap.xml/robots.txt w repozytorium, te pliki je zastąpią.
-
-AKTUALIZACJA 5.12: WERSJE ANGIELSKIE
-- en/portfolio/sesje, brzask, forma (z angielskim brand bookiem i PDF), halv, crunchfit: angielskie wersje realizacji
-- en/blog/ + 3 wpisy po angielsku
-- blog/ (PL): poprawione opisy pakietów Start/Social/Pro zgodnie z nowym cennikiem
-  (bez "jednej kampanii", "planu treści" i "raportu"), nowe menu i przełącznik EN.
-  Te pliki zastąpią Twoje obecne wpisy bloga.
-- portfolio/sesje, brzask, forma, halv, crunchfit (PL): dodany przełącznik EN i hreflang
-
-AKTUALIZACJA 5.12: CZYTELNOŚĆ DLA AI
-- llms.txt w katalogu głównym: streszczenie studia, usług, cennika i realizacji dla asystentów AI
-- index.md obok najważniejszych stron (strona główna PL/EN, strony www, realizacje, blog):
-  czyste wersje Markdown; w HTML dodane linki rel="alternate" type="text/markdown" i rel="describedby"
-- robots.txt: wprost dopuszczone wyszukiwarki i asystenci AI (OpenAI, Anthropic, Perplexity, Google, Apple, Bing i in.)
-- .nojekyll: wyłącza Jekyll na GitHub Pages, żeby pliki .md były serwowane jako tekst, a nie zamieniane na HTML.
-  UWAGA: plik zaczyna się od kropki; przy przeciąganiu w przeglądarce macOS może go ukryć.
-  Jeśli go nie widać na GitHubie, utwórz go ręcznie: Add file > Create new file > nazwa ".nojekyll" > Commit.
-
-AKTUALIZACJA 6.12 — WERSJA EN JAKO PIERWSZA
-- Kto wchodzi na northcut.io z przegladarka ustawiona na inny jezyk niz polski, trafia od razu na /en/.
-- Osoba z polska przegladarka nadal widzi wersje PL.
-- Wybor jezyka jest zapamietywany: klikniecie PL na stronie angielskiej zostawia na stronie polskiej takze przy kolejnych wizytach (i odwrotnie).
-- Wyszukiwarki i boty AI widza obie wersje bez przekierowania; hreflang x-default wskazuje /en/.
-- Polska strona glowna zawsze otworzy sie pod adresem northcut.io/?lang=pl
-- Zmienione pliki: index.html, en/index.html
-
-AKTUALIZACJA 6.12 — TERMS I POLITYKA PRYWATNOSCI POD POZYSKIWANIE KLIENTOW
-- Nowa strona: /en/terms/ (Terms of Service v1.1, tylko B2B). Krotkie adresy: northcut.io/terms i northcut.io/privacy przekierowuja na wersje EN.
-- Polityka prywatnosci PL i EN (aktualizacja 6.12): kontakt z firmami z publicznych zrodel, koncepcje stron (podglady), dane klientow i faktury, prawo sprzeciwu (5a), ICO dla UK, Stripe/Wise/biuro rachunkowe jako odbiorcy.
-- Link "Terms of Service" / "Warunki wspolpracy (EN)" dodany w stopkach.
-- Do sprawdzenia z prawnikiem: czy przy systematycznym kontakcie z firmami w UK potrzebny jest przedstawiciel w UK (art. 27 UK GDPR).
-- Zmienione/nowe pliki: en/terms/, terms/, privacy/, en/privacy-policy/, polityka-prywatnosci/, stopki stron, sitemap.xml, llms.txt.
-
-AKTUALIZACJA 7.12 — NOWA STRUKTURA, ANGIELSKI JAKO GŁÓWNY JĘZYK
-Co się zmieniło
-- northcut.io/ to teraz angielska strona główna (Independent web design & creative studio). Polska strona główna jest pod /pl/.
-  Osoba z polską przeglądarką trafia automatycznie na /pl/; wybór języka jest zapamiętywany.
-- Nowe podstrony EN: /services/, /web-design/, /website-redesign/, /landing-pages/, /ecommerce/, /website-care/, /white-label/,
-  /industries/construction|real-estate|automotive|healthcare/, /pricing/, /work/ (+ 6 case studies /work/<nazwa>/),
-  /about/, /contact/, /website-review/, /insights/.
-- 6 stron demonstracyjnych pod /demos/ (fikcyjne marki, oznaczone jako Concept Project, noindex).
-- Cennik: Starter od £599, Business od £999, Premium od £1,999, Website Care od £49/mies., sklepy od £1,195 (indywidualnie),
-  identyfikacja od £249. Przełącznik GBP / USD / EUR / PLN (zapamiętuje wybór, domyślnie wg języka przeglądarki).
-- Terms of Service w wersji 1.2 dopasowane do nowego cennika.
-- Prywatne podglądy dla firm z list przeniesione pod northcut.io/p/<nazwa>/ (noindex, poza mapą strony).
-  Linki w arkuszach list 1 i 2 zaktualizowane.
-- /en/ i /en/web-design-development/ przekierowują na nowe adresy. Stare podstrony EN (portfolio, blog, polityka, terms) zostają.
-- Warstwa AI: nowy /llms.txt, wersja .md każdej nowej podstrony, dane strukturalne (organizacja, cennik, usługi, FAQ,
-  breadcrumbs, case studies), nowa sitemap.xml, hreflang EN/PL, robots.txt bez blokad.
-- Nowe pliki stylów i skryptów: assets/nc.css, assets/nc.js (stare site.css i consent.js nadal obsługują podstrony PL i portfolio).
-
-Do uzupełnienia przed publikacją
-1. Formularze (projekt i bezpłatna analiza): bez podłączonego serwera otwierają program pocztowy i mówią, że wiadomość trzeba jeszcze wysłać.
-   Aby wysyłały same: wpisz adres serwera formularzy w assets/nc.js (ENDPOINT) albo w atrybucie data-endpoint formularza.
-2. Rezerwacja rozmowy (Calendly): po wpisaniu linku w CALENDLY w site2.py pojawi się przycisk „Book a call”.
-3. About: dodaj zdjęcie i link do LinkedIn (LINKEDIN w site2.py). Sekcja referencji klientów zostanie dodana, gdy będą prawdziwe opinie.
-4. Przy wgrywaniu: plik index.html w katalogu głównym zastępuje starą polską stronę główną, która jest teraz w folderze pl/.
-
-AKTUALIZACJA 7.12 (wersja 2.1) — POPRAWKI PO PRZEGLĄDZIE
-- Identyfikacja jak w zatwierdzonym stylu: białe tło, czarne elementy, wordmark „northcut” bez kropki, bez czerwonych akcentów.
-- Prawdziwe realizacje na wierzchu: TAST, Brzask, Szkółka Lubocześnica, Pier, NIDOBOX i Northcut w hero i jako pierwsze w „Selected work”.
-  Koncepty branżowe są niżej jako „Websites by industry”.
-- Strona EN: ceny tylko w GBP, USD i EUR, z widocznym przełącznikiem „Show prices in”. Polska przeglądarka nie przełącza już EN na złotówki.
-- Nowa strona PL w tym samym układzie: /pl/, /pl/uslugi/, /pl/cennik/ (polski cennik w PLN), /pl/realizacje/, /pl/o-nas/, /pl/kontakt/, /pl/analiza-strony/.
-  Przełącznik EN/PL prowadzi do odpowiadającej podstrony. /strony-internetowe/ przekierowuje na /pl/uslugi/.
-- Podglądy firm pod losowymi adresami /p/<kod>/ (mapa kodów w osobnym pliku, nie wgrywać do repozytorium).
+JAK DODAWAĆ NOWE PRACE: patrz DODAWANIE-PRAC.txt

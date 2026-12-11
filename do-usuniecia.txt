@@ -1,0 +1,17 @@
+/ecommerce/index.md
+/industries/automotive/index.md
+/industries/construction/index.md
+/industries/healthcare/index.md
+/industries/real-estate/index.md
+/landing-pages/index.md
+/pl/analiza-strony/index.md
+/pl/cennik/index.md
+/pl/index.md
+/pl/kontakt/index.md
+/pl/o-nas/index.md
+/pl/realizacje/index.md
+/pl/uslugi/index.md
+/pricing/index.md
+/website-care/index.md
+/website-redesign/index.md
+/website-review/index.md

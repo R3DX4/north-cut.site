@@ -1,0 +1,37 @@
+JAK DODAĆ NOWĄ PRACĘ (wideo, zdjęcia, galeria, case study)
+=========================================================
+Najprościej: wyślij mi pliki i opis, dopiszę je do generatora i dam nową paczkę.
+Ręcznie (w HTML) wygląda to tak:
+
+1) Kafel w portfolio (/work/ i strona główna)
+<a class="ct" href="/en/portfolio/nazwa/" data-cat="films photo">
+  <div class="md r916">
+    <video muted loop playsinline preload="none" poster="/portfolio/nazwa/poster.jpg"
+      data-webm="/portfolio/nazwa/film.webm" data-src="/portfolio/nazwa/film.mp4"
+      aria-label="Krótki opis wideo"></video>
+    <span class="pl" aria-hidden="true">▶</span><span class="lb">Concept Project</span>
+  </div>
+  <div class="mt"><h3>Nazwa marki</h3><p>Rodzaj pracy</p></div>
+</a>
+- data-cat: films | photo | creatives | brand | web (może być kilka, po spacji)
+- proporcje: r916 (pion 9:16), r45 (4:5), r34, r11, r43, r169 (poziom 16:9), r1610
+  (w siatce /work/ najlepiej trzymać r45, żeby rzędy były równe)
+- etykieta: Client Project (klasa "lb cl" = czarna) / Concept Project / Spec Work / Prototype / Own Project
+- data-webm opcjonalnie; MP4 (H.264) zawsze. Poster = pierwsza klatka JPG.
+- Zdjęcie zamiast wideo: <img src="..." alt="..." loading="lazy" decoding="async"> w miejscu <video>.
+
+2) Galeria na stronie projektu
+<div class="gl">
+  <div class="md r45"><img src="1.jpg" alt="" loading="lazy"></div>
+  <div class="md r169 wide"><video ...></video></div>   (wide = szerokość 2 kolumn)
+</div>
+
+3) Before / after (suwak)
+<div class="ba"><img src="przed.jpg" alt="Przed"><img class="af" src="po.jpg" alt="Po">
+<span class="hd2"></span><span class="t l">BEFORE</span><span class="t r">AFTER</span>
+<input type="range" min="0" max="100" value="50" aria-label="Porównaj"></div>
+
+4) Wideo: optymalizacja
+- Pętla do kafla: 6–15 s, bez dźwięku, 1080 px na dłuższym boku, ok. 1–4 MB.
+- Pełna wersja z dźwiękiem: osobny plik na stronie projektu (z kontrolkami).
+- Projekty koncepcyjne oznaczaj zawsze jako Concept Project lub Spec Work.
