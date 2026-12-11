@@ -6,27 +6,25 @@ language: en
 updated: 2026-12-11
 ---
 
-Northcut · Creative production studio
+[![](https://northcut.io/assets/hero/hero-crunchfit.jpg)](https://northcut.io/assets/hero/hero-crunchfit.mp4)[![](https://northcut.io/assets/hero/hero-nidobox.jpg)](https://northcut.io/assets/hero/hero-nidobox.mp4)[![](https://northcut.io/assets/hero/hero-tast.jpg)](https://northcut.io/assets/hero/hero-tast.mp4)
 
-# Creative production. Reimagined.
+# Made to stop the scroll.Made to stop the scroll.
 
-Premium product visuals, cinematic commercials and digital creatives for ambitious brands, online stores and agencies. Directed by people, produced with AI, delivered ready to publish.
+Product films, imagery and ad creatives for brands, online stores and agencies. Directed by people, produced with AI.
 
-[Start a project ↗](https://northcut.io/contact/)[Explore our work](#work)
+[Start a project](https://northcut.io/contact/)[See the work](#work)
 
-**UK · US · Worldwide**Commercials · Product imagery · CreativesAgency partnerships
+Northcut is an independent creative production studio. We make the visuals that sell products, without the crews, sets and reshoots of a traditional production.
 
-Selected work
+## Work
 
-## Selected work.
+Films, product imagery and creatives. Each piece is labelled: Client Project, Concept Project or Own Project.
 
-Films, product imagery and creatives from the studio. Every project is labelled honestly: Client Project, Concept Project or Own Project.
-
-[![](https://northcut.io/portfolio/crunchfit/poster.jpg)▶Concept Project
+[![](https://northcut.io/portfolio/crunchfit/poster.jpg)Concept Project
 
 ### CrunchFit
 
-15-second product commercial](https://northcut.io/en/portfolio/crunchfit/)[![](https://northcut.io/portfolio/nidobox/poster.jpg)▶Client Project
+15-second product commercial](https://northcut.io/en/portfolio/crunchfit/)[![](https://northcut.io/portfolio/nidobox/poster.jpg)Client Project
 
 ### NIDOBOX
 
@@ -34,7 +32,7 @@ Ad creatives and motion series](https://northcut.io/en/portfolio/nidobox/)[Conce
 
 ### FORMA
 
-Activewear campaign](https://northcut.io/en/portfolio/sesje/)[![](https://northcut.io/portfolio/tast/nordvek/media/film-poster.jpg)▶Concept Project
+Activewear campaign](https://northcut.io/en/portfolio/sesje/)[![](https://northcut.io/portfolio/tast/nordvek/media/film-poster.jpg)Concept Project
 
 ### TAST × NORDVEK
 
@@ -46,184 +44,118 @@ Product photography](https://northcut.io/en/portfolio/crunchfit/)[Concept Projec
 
 ### SKOV
 
-Streetwear campaign](https://northcut.io/en/portfolio/sesje/)
+Streetwear campaign](https://northcut.io/en/portfolio/sesje/)[Concept Project
 
-[Commercial Films](https://northcut.io/work/#films)[Product Photography](https://northcut.io/work/#photo)[Advertising Creatives](https://northcut.io/work/#creatives)[Brand Visuals](https://northcut.io/work/#brand)[Web Experiences](https://northcut.io/work/#web)
+### FORMA
 
-[All work ↗](https://northcut.io/work/)
+Brand book](https://northcut.io/en/portfolio/forma/)[Concept Project
 
-Services
+### Halv Meble
 
-## What we make.
+Visual identity](https://northcut.io/en/portfolio/halv/)
 
-Video and product imagery are the core of the studio. Graphic design, white-label production and websites complete the offer.
+[All work](https://northcut.io/work/)
 
-* [01
+## What we make
 
-  ### AI Commercial Video Production
+Commercial video and product imagery come first. Graphic design, white-label production and websites complete the studio.
 
-  Product commercials, brand films and short-form ads for every channel.
+* [### Commercial Video Production
 
-  ↗](https://northcut.io/ai-video-production/)
-* [02
+  Product commercials, brand films and short-form ads for every channel.](https://northcut.io/ai-video-production/)
+* [### Product Photography & Visuals
 
-  ### AI Product Photography & Visuals
+  Virtual product photography, lifestyle scenes and e-commerce imagery.](https://northcut.io/ai-product-photography/)
+* [### Graphic Design & Advertising Creatives
 
-  Virtual product photography, lifestyle scenes and e-commerce imagery.
+  Ad creatives, key visuals, social graphics and campaign assets.](https://northcut.io/advertising-creatives/)
+* [### White-Label Creative Production
 
-  ↗](https://northcut.io/ai-product-photography/)
-* [03
+  An external production partner for marketing and creative agencies.](https://northcut.io/white-label/)
+* [### Web Design & Development
 
-  ### Graphic Design & Advertising Creatives
+  Websites and online stores that present your products well.](https://northcut.io/web-design/)
 
-  Ad creatives, key visuals, social graphics and campaign assets.
-
-  ↗](https://northcut.io/advertising-creatives/)
-* [04
-
-  ### White-Label Creative Production
-
-  An external production partner for marketing and creative agencies.
-
-  ↗](https://northcut.io/white-label/)
-* [05
-
-  ### Web Design & Development
-
-  Websites and online stores that present your products well.
-
-  ↗](https://northcut.io/web-design/)
-
-Why Northcut
-
-## The craft of a studio, without the overhead.
+## Why it works
 
 AI is how we produce. Taste, direction and quality control are why clients work with us.
-
-1
 
 ### Premium creative quality
 
 Work that stands next to traditional production, reviewed shot by shot by a person.
 
-2
-
 ### Faster production cycles
 
 No location scouting, no set build, no reshoot days. Concepts move to final in days, not weeks.
-
-3
 
 ### Reduced production overhead
 
 You pay for the creative and the result, not for crews, studios and logistics.
 
-4
-
 ### Human creative direction
 
 People write, direct, select, edit and retouch. AI is the production tool, not the idea.
-
-5
 
 ### Consistent brand aesthetics
 
 Recurring characters, sets and styles keep every piece recognisably yours.
 
-6
-
 ### Flexible creative output
 
 New angles, seasons, formats and variations without starting from scratch.
-
-7
 
 ### Scalable content production
 
 From a single launch film to a monthly flow of creatives for several channels.
 
-8
-
 ### Global remote collaboration
 
 Briefs, reviews and delivery run online, for clients in the UK, the US and worldwide.
-
-9
 
 ### Commercial-ready deliverables
 
 Files prepared for the platforms they will run on, ready for your team to publish.
 
-Ways to work together
+## Work with us
 
-## One project or a steady flow.
-
-No fixed public price list: every project is quoted on its scope, so you only pay for what you need.
-
-01
+No fixed public price list. Every project is quoted on its scope within 2 working days.
 
 ### Single Projects
 
 One-off production: a product commercial, a virtual photoshoot, a launch campaign or a set of creatives. Fixed scope, fixed quote, agreed delivery date.
 
-[Request a quote ↗](https://northcut.io/contact/)
-
-02
+[Request a quote](https://northcut.io/contact/)
 
 ### Monthly Creative Production
 
 A regular monthly flow of new videos, product images and ad creatives for brands and online stores that need fresh material every month.
 
-[Request a quote ↗](https://northcut.io/contact/)
-
-03
+[Request a quote](https://northcut.io/contact/)
 
 ### Agency Partnerships
 
 Long-term white-label collaboration for agencies that need a reliable external production partner, under their own brand.
 
-[Request a quote ↗](https://northcut.io/contact/)
+[Request a quote](https://northcut.io/contact/)
 
-Process
+## How it runs
 
-## How a project runs.
+Briefs, reviews and delivery happen online, wherever you are.
 
-Everything runs remotely: briefs, reviews and delivery online, wherever you are.
-
-1. 01
-
-   ### Share Your Vision
+1. ### Share Your Vision
 
    You tell us about the product, the brand, the audience and where the material will run. Send reference photos and anything you already have.
-2. 02
-
-   ### Creative Direction
+2. ### Creative Direction
 
    We develop the concept, the visual style and the shot list, and agree the direction with you before production.
-3. 03
-
-   ### Production
+3. ### Production
 
    We create the material with AI tools, graphic design, editing and post-production, with review rounds agreed in the quote.
-4. 04
-
-   ### Delivery
+4. ### Delivery
 
    You receive the final files in the agreed formats, prepared for commercial use.
 
-About Northcut
-
-## An independent studio, not a faceless agency.
-
-Northcut is a small, independent creative production studio. We combine art direction, design and editing with AI production tools to make commercial-grade visuals faster and with fewer constraints than a traditional shoot.
-
-You work directly with the founder who directs and produces your project. We make the creative work; we do not run ad campaigns or promise sales figures.
-
-[More about us ↗](https://northcut.io/about/)
-
-FAQ
-
-## Questions, answered.
+## Questions, answered
 
 What does Northcut produce?
 
@@ -261,11 +193,9 @@ Do you work with agencies?
 
 Yes. We offer white-label production under your brand, per project or as a monthly package, with an NDA on request.
 
-Start a project
+## Let’s make something.
 
-## Tell us what you are making.
-
-Share the product, the brand and where the material will run. You will get a reply within 2 working days.
+Tell us about the product, the brand and where the material will run. You will get a reply within 2 working days.
 
 [hello@northcut.io](mailto:hello@northcut.io)
 
